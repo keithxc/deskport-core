@@ -5877,7 +5877,10 @@
     "pl": "Zrównoważony",
     "uk": "Збалансований",
     "hi": "संतुलित",
-    "ms": "Seimbang"
+    "ms": "Seimbang",
+    "_web": [
+      "Browser"
+    ]
   },
   "Limit frame rate": {
     "en": "Limit frame rate",
@@ -6153,7 +6156,10 @@
     "pl": "Oszczędzaj dane",
     "uk": "Зберегти дані",
     "hi": "डेटा सहेजें",
-    "ms": "Jimat data"
+    "ms": "Jimat data",
+    "_web": [
+      "Browser"
+    ]
   },
   "Advanced streaming settings": {
     "en": "Advanced streaming settings",
@@ -9256,7 +9262,10 @@
       "desktop": [],
       "apple": true,
       "android": true
-    }
+    },
+    "_web": [
+      "Browser"
+    ]
   },
   "Send to computer": {
     "en": "Send to computer",
@@ -9285,7 +9294,10 @@
       "desktop": [],
       "apple": true,
       "android": true
-    }
+    },
+    "_web": [
+      "Browser"
+    ]
   },
   "Copy from computer": {
     "en": "Copy from computer",
@@ -9314,7 +9326,10 @@
       "desktop": [],
       "apple": true,
       "android": true
-    }
+    },
+    "_web": [
+      "Browser"
+    ]
   },
   "Text only. While connected in the foreground, copies from the computer are available here, even when this panel is closed.": {
     "en": "Text only. While connected in the foreground, copies from the computer are available here, even when this panel is closed.",
@@ -9430,7 +9445,10 @@
       "desktop": [],
       "apple": true,
       "android": true
-    }
+    },
+    "_web": [
+      "Browser"
+    ]
   },
   "Computer text is ready to copy.": {
     "en": "Computer text is ready to copy.",
@@ -9459,7 +9477,10 @@
       "desktop": [],
       "apple": true,
       "android": true
-    }
+    },
+    "_web": [
+      "Browser"
+    ]
   },
   "Copied to this device.": {
     "en": "Copied to this device.",
@@ -9488,7 +9509,10 @@
       "desktop": [],
       "apple": true,
       "android": true
-    }
+    },
+    "_web": [
+      "Browser"
+    ]
   },
   "Sending to computer…": {
     "en": "Sending to computer…",
@@ -9546,7 +9570,10 @@
       "desktop": [],
       "apple": true,
       "android": true
-    }
+    },
+    "_web": [
+      "Browser"
+    ]
   },
   "Computer copied new text. Send again if needed.": {
     "en": "Computer copied new text. Send again if needed.",
@@ -9604,7 +9631,10 @@
       "desktop": [],
       "apple": true,
       "android": true
-    }
+    },
+    "_web": [
+      "Browser"
+    ]
   },
   "Could not send. Check the connection or 1 MiB text limit.": {
     "en": "Could not send. Check the connection or 1 MiB text limit.",
@@ -10131,7 +10161,10 @@
     "pl": "Zamknij",
     "uk": "Закрити",
     "hi": "बंद करना",
-    "ms": "tutup"
+    "ms": "tutup",
+    "_web": [
+      "Browser"
+    ]
   },
   "Connect": {
     "en": "Connect",
@@ -39451,5 +39484,290 @@
     "uk": "На складаному iPhone розгорніть телефон і виберіть «Портретний режим + повна клавіатура». Клавіатура заповнить нижню половину, а робочий стіл — верхню.",
     "hi": "फ़ोल्ड होने वाले iPhone पर फ़ोन खोलें और “पोर्ट्रेट + पूर्ण कीबोर्ड” चुनें। कीबोर्ड निचले आधे हिस्से में और डेस्कटॉप ऊपरी आधे हिस्से में भरकर दिखेगा।",
     "ms": "Pada iPhone boleh lipat, buka lipatan telefon lalu pilih “Potret + papan kekunci penuh”. Papan kekunci memenuhi separuh bawah dan desktop memenuhi separuh atas skrin."
+  },
+  "Sharp": {
+    "_platforms": {
+      "desktop": false,
+      "apple": false,
+      "android": false
+    },
+    "_web": [
+      "Browser"
+    ],
+    "en": "Sharp",
+    "zh-Hans": "清晰",
+    "zh-Hant": "清晰",
+    "ja": "シャープ",
+    "fr": "Nette",
+    "de": "Scharf",
+    "ar": "واضح",
+    "ko": "선명함",
+    "pt": "Nítido",
+    "es": "Nítida",
+    "bo": "རྣོ་བ།",
+    "it": "Nitido",
+    "ru": "Четкое",
+    "id": "Tajam",
+    "tr": "Keskin",
+    "vi": "Sắc nét",
+    "th": "คมชัด",
+    "nl": "Scherp",
+    "pl": "Ostry",
+    "uk": "Чітке",
+    "hi": "तीव्र",
+    "ms": "Tajam"
+  },
+  "Clipboard is unavailable.": {
+    "_platforms": {
+      "desktop": false,
+      "apple": false,
+      "android": false
+    },
+    "_web": [
+      "Browser"
+    ],
+    "en": "Clipboard is unavailable.",
+    "zh-Hans": "剪贴板不可用。",
+    "zh-Hant": "剪貼簿不可用。",
+    "ja": "クリップボードは利用できません。",
+    "fr": "Le presse-papiers n’est pas disponible.",
+    "de": "Die Zwischenablage ist nicht verfügbar.",
+    "ar": "الحافظة غير متوفرة.",
+    "ko": "클립보드를 사용할 수 없습니다.",
+    "pt": "A área de transferência não está disponível.",
+    "es": "El portapapeles no está disponible.",
+    "bo": "བཤུད་སྒྲོམ་སྤྱོད་ཐབས་མེད།",
+    "it": "Gli appunti non sono disponibili.",
+    "ru": "Буфер обмена недоступен.",
+    "id": "Papan klip tidak tersedia.",
+    "tr": "Pano kullanılamıyor.",
+    "vi": "Bảng tạm không khả dụng.",
+    "th": "คลิปบอร์ดไม่พร้อมใช้งาน",
+    "nl": "Het klembord is niet beschikbaar.",
+    "pl": "Schowek jest niedostępny.",
+    "uk": "Буфер обміну недоступний.",
+    "hi": "क्लिपबोर्ड उपलब्ध नहीं है।",
+    "ms": "Papan klip tidak tersedia."
+  },
+  "Clipboard text is too large.": {
+    "_platforms": {
+      "desktop": false,
+      "apple": false,
+      "android": false
+    },
+    "_web": [
+      "Browser"
+    ],
+    "en": "Clipboard text is too large.",
+    "zh-Hans": "剪贴板文本过大。",
+    "zh-Hant": "剪貼簿文字過大。",
+    "ja": "クリップボードのテキストが大きすぎます。",
+    "fr": "Le texte du presse-papiers est trop volumineux.",
+    "de": "Der Text in der Zwischenablage ist zu groß.",
+    "ar": "نص الحافظة كبير جدًا.",
+    "ko": "클립보드 텍스트가 너무 큽니다.",
+    "pt": "O texto da área de transferência é muito grande.",
+    "es": "El texto del portapapeles es demasiado grande.",
+    "bo": "བཤུད་སྒྲོམ་གྱི་ཡིག་ཆ་ཆེ་དྲགས་འདུག",
+    "it": "Il testo negli appunti è troppo grande.",
+    "ru": "Текст в буфере обмена слишком большой.",
+    "id": "Teks papan klip terlalu besar.",
+    "tr": "Pano metni çok büyük.",
+    "vi": "Văn bản bảng tạm quá lớn.",
+    "th": "ข้อความในคลิปบอร์ดมีขนาดใหญ่เกินไป",
+    "nl": "De tekst op het klembord is te groot.",
+    "pl": "Tekst w schowku jest za duży.",
+    "uk": "Текст у буфері обміну занадто великий.",
+    "hi": "क्लिपबोर्ड टेक्स्ट बहुत बड़ा है।",
+    "ms": "Teks papan klip terlalu besar."
+  },
+  "The computer could not change picture quality. The current stream is kept.": {
+    "_platforms": {
+      "desktop": false,
+      "apple": false,
+      "android": false
+    },
+    "_web": [
+      "Browser"
+    ],
+    "en": "The computer could not change picture quality. The current stream is kept.",
+    "zh-Hans": "电脑暂时无法切换画面质量，已保持当前画面。",
+    "zh-Hant": "電腦暫時無法切換畫面品質，已保持目前畫面。",
+    "ja": "コンピュータは画質を変更できませんでした。現在のストリームを維持します。",
+    "fr": "L’ordinateur n’a pas pu modifier la qualité d’image. Le flux actuel est conservé.",
+    "de": "Die Bildqualität konnte nicht geändert werden. Der aktuelle Stream bleibt erhalten.",
+    "ar": "تعذّر تغيير جودة الصورة على الكمبيوتر. تم الإبقاء على البث الحالي.",
+    "ko": "컴퓨터에서 화질을 변경할 수 없습니다. 현재 스트림이 유지됩니다.",
+    "pt": "O computador não conseguiu alterar a qualidade de imagem. A transmissão atual foi mantida.",
+    "es": "La computadora no pudo cambiar la calidad de imagen. Se mantiene la transmisión actual.",
+    "bo": "གློག་ཀླད་ཀྱིས་པར་རིས་སྤུས་ཚད་བསྒྱུར་མི་ཐུབ། ད་ལྟའི་རྒྱུན་ཉར་ཚགས་བྱས་ཡོད།",
+    "it": "Il computer non è riuscito a cambiare la qualità dell’immagine. Il flusso corrente viene mantenuto.",
+    "ru": "Компьютеру не удалось изменить качество изображения. Текущий поток сохранен.",
+    "id": "Komputer tidak dapat mengubah kualitas gambar. Aliran saat ini dipertahankan.",
+    "tr": "Bilgisayar resim kalitesini değiştiremedi. Mevcut yayın korunuyor.",
+    "vi": "Máy tính không thể thay đổi chất lượng hình ảnh. Luồng hiện tại được giữ lại.",
+    "th": "คอมพิวเตอร์ไม่สามารถเปลี่ยนคุณภาพของภาพได้ สตรีมปัจจุบันยังคงอยู่",
+    "nl": "De computer kon de beeldkwaliteit niet wijzigen. De huidige stream blijft behouden.",
+    "pl": "Komputer nie mógł zmienić jakości obrazu. Bieżący strumień został zachowany.",
+    "uk": "Комп’ютеру не вдалося змінити якість зображення. Поточний потік збережено.",
+    "hi": "कंप्यूटर चित्र गुणवत्ता नहीं बदल सका। वर्तमान स्ट्रीम रखी गई है।",
+    "ms": "Komputer tidak dapat menukar kualiti gambar. Strim semasa dikekalkan."
+  },
+  "Hold modifiers to combine with clicks or keys": {
+    "_platforms": {
+      "desktop": false,
+      "apple": false,
+      "android": false
+    },
+    "_web": [
+      "Browser"
+    ],
+    "en": "Hold modifiers to combine with clicks or keys",
+    "zh-Hans": "锁定修饰键以配合点击或按键使用",
+    "zh-Hant": "鎖定修飾鍵以配合點擊或按鍵使用",
+    "ja": "修飾キーを保持してクリックやキーと組み合わせる",
+    "fr": "Maintenez des touches de modification pour les combiner avec des clics ou des touches",
+    "de": "Sondertasten halten, um sie mit Klicks oder Tasten zu kombinieren",
+    "ar": "تثبيت مفاتيح التعديل لدمجها مع النقرات أو المفاتيح",
+    "ko": "보조 키를 유지해 클릭이나 키와 조합",
+    "pt": "Mantenha modificadores ativos para combinar com cliques ou teclas",
+    "es": "Mantén teclas modificadoras para combinarlas con clics o teclas",
+    "bo": "གནོན་མཐེབ་བསྒྱུར་ཆས་བཟུང་ནས་མནན་པའམ་མཐེབ་གཞན་དང་མཉམ་སྤྱོད་བྱེད།",
+    "it": "Tieni attivi i modificatori per combinarli con clic o tasti",
+    "ru": "Удерживайте клавиши-модификаторы для сочетания с кликами или клавишами",
+    "id": "Tahan tombol pengubah untuk digabungkan dengan klik atau tombol",
+    "tr": "Tıklamalar veya tuşlarla birleştirmek için değiştirici tuşları basılı tutun",
+    "vi": "Giữ phím bổ trợ để kết hợp với thao tác nhấp hoặc phím khác",
+    "th": "ค้างปุ่มปรับเปลี่ยนเพื่อใช้ร่วมกับการคลิกหรือปุ่มอื่น",
+    "nl": "Houd modificatietoetsen vast om ze te combineren met klikken of toetsen",
+    "pl": "Przytrzymaj klawisze modyfikujące, aby łączyć je z kliknięciami lub klawiszami",
+    "uk": "Утримуйте клавіші-модифікатори для поєднання з кліками або клавішами",
+    "hi": "क्लिक या कुंजियों के साथ जोड़ने के लिए मॉडिफ़ायर कुंजियाँ होल्ड करें",
+    "ms": "Tahan kekunci pengubah suai untuk digabungkan dengan klik atau kekunci"
+  },
+  "Type or paste clipboard text for the computer": {
+    "_platforms": {
+      "desktop": false,
+      "apple": false,
+      "android": false
+    },
+    "_web": [
+      "Browser"
+    ],
+    "en": "Type or paste clipboard text for the computer",
+    "zh-Hans": "在此输入或粘贴要发送到电脑剪贴板的文本",
+    "zh-Hant": "在此輸入或貼上要傳送到電腦剪貼簿的文字",
+    "ja": "コンピュータのクリップボードへ送るテキストを入力または貼り付け",
+    "fr": "Saisissez ou collez le texte du presse-papiers pour l’ordinateur",
+    "de": "Text für die Zwischenablage des Computers eingeben oder einfügen",
+    "ar": "اكتب أو الصق نص الحافظة لإرساله إلى الكمبيوتر",
+    "ko": "컴퓨터 클립보드로 보낼 텍스트를 입력하거나 붙여넣으세요",
+    "pt": "Digite ou cole o texto da área de transferência para o computador",
+    "es": "Escribe o pega el texto del portapapeles para la computadora",
+    "bo": "གློག་ཀླད་ཀྱི་བཤུད་སྒྲོམ་ལ་གཏོང་རྒྱུའི་ཡིག་ཆ་འཇུག་པའམ་སྦྱོར།",
+    "it": "Scrivi o incolla il testo degli appunti per il computer",
+    "ru": "Введите или вставьте текст для буфера обмена компьютера",
+    "id": "Ketik atau tempel teks papan klip untuk komputer",
+    "tr": "Bilgisayar panosu için metin yazın veya yapıştırın",
+    "vi": "Nhập hoặc dán văn bản bảng tạm cho máy tính",
+    "th": "พิมพ์หรือวางข้อความคลิปบอร์ดสำหรับคอมพิวเตอร์",
+    "nl": "Typ of plak klembordtekst voor de computer",
+    "pl": "Wpisz lub wklej tekst schowka dla komputera",
+    "uk": "Введіть або вставте текст для буфера обміну комп’ютера",
+    "hi": "कंप्यूटर के लिए क्लिपबोर्ड टेक्स्ट लिखें या पेस्ट करें",
+    "ms": "Taip atau tampal teks papan klip untuk komputer"
+  },
+  "Copy URL": {
+    "_platforms": {
+      "desktop": [
+        "HostView"
+      ],
+      "apple": false,
+      "android": false
+    },
+    "en": "Copy URL",
+    "zh-Hans": "复制网址",
+    "zh-Hant": "複製網址",
+    "ja": "URL をコピー",
+    "fr": "Copier l’URL",
+    "de": "URL kopieren",
+    "ar": "نسخ الرابط",
+    "ko": "URL 복사",
+    "pt": "Copiar URL",
+    "es": "Copiar URL",
+    "bo": "URL བཤུ།",
+    "it": "Copia URL",
+    "ru": "Копировать URL",
+    "id": "Salin URL",
+    "tr": "URL’yi kopyala",
+    "vi": "Sao chép URL",
+    "th": "คัดลอก URL",
+    "nl": "URL kopiëren",
+    "pl": "Kopiuj adres URL",
+    "uk": "Копіювати URL",
+    "hi": "URL कॉपी करें",
+    "ms": "Salin URL"
+  },
+  "Copied": {
+    "_platforms": {
+      "desktop": [
+        "HostView"
+      ],
+      "apple": false,
+      "android": false
+    },
+    "en": "Copied",
+    "zh-Hans": "已复制",
+    "zh-Hant": "已複製",
+    "ja": "コピー済み",
+    "fr": "Copié",
+    "de": "Kopiert",
+    "ar": "تم النسخ",
+    "ko": "복사됨",
+    "pt": "Copiado",
+    "es": "Copiado",
+    "bo": "བཤུས་ཟིན།",
+    "it": "Copiato",
+    "ru": "Скопировано",
+    "id": "Disalin",
+    "tr": "Kopyalandı",
+    "vi": "Đã sao chép",
+    "th": "คัดลอกแล้ว",
+    "nl": "Gekopieerd",
+    "pl": "Skopiowano",
+    "uk": "Скопійовано",
+    "hi": "कॉपी किया गया",
+    "ms": "Disalin"
+  },
+  "Show QR": {
+    "_platforms": {
+      "desktop": [
+        "HostView"
+      ],
+      "apple": false,
+      "android": false
+    },
+    "en": "Show QR",
+    "zh-Hans": "显示二维码",
+    "zh-Hant": "顯示 QR 碼",
+    "ja": "QR を表示",
+    "fr": "Afficher le QR",
+    "de": "QR anzeigen",
+    "ar": "عرض رمز QR",
+    "ko": "QR 표시",
+    "pt": "Mostrar QR",
+    "es": "Mostrar QR",
+    "bo": "QR སྟོན།",
+    "it": "Mostra QR",
+    "ru": "Показать QR",
+    "id": "Tampilkan QR",
+    "tr": "QR göster",
+    "vi": "Hiện mã QR",
+    "th": "แสดง QR",
+    "nl": "QR tonen",
+    "pl": "Pokaż kod QR",
+    "uk": "Показати QR",
+    "hi": "QR दिखाएं",
+    "ms": "Tunjuk QR"
   }
 }
