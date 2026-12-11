@@ -212,5 +212,47 @@
       }
     ],
     "compatibility": "All pre-existing UI keys and values, the reuse map, locale registry and unrelated guide steps preserved. The four explicitly listed guide steps supersede their prior wording."
+  },
+  "connectionDiagnosticsContentFollowup": {
+    "date": "2026-11-19",
+    "baselineCore": "c20886fb51882dfc64a43114791a379626b3706f",
+    "scope": "19 additive connection progress and diagnostic UI keys in the existing 22-locale portable content registry.",
+    "authorizedProductInput": {
+      "name": "Original English product text written for the iOS regression repair",
+      "keys": [
+        "Show steps",
+        "Hide steps",
+        "Connecting to desktop…",
+        "Waiting for desktop video…",
+        "RTSP handshake",
+        "Control connection",
+        "Starting %@...",
+        "Connection failed at %1 (%2).",
+        "The connection was terminated\n\nError code: %@",
+        "%s failed with error %d",
+        "%@ received no response. Check the computer's address, port and Sharing status, then connect again.",
+        "Could not connect the control stream. Check the computer's firewall and local network, then try again.",
+        "Could not open the media sockets. Check the computer's firewall and local network, then try again.",
+        "No video received from host.",
+        "Media did not connect. Check the computer’s firewall and local network, then try again.",
+        "Video packets: %u · invalid: %u\nReceive errors: %u · ping failures: %u\nIDR requests: %u · failed: %u",
+        "The stream disconnected. Reconnect to try again.",
+        "Dropped: %u · FEC recovered: %u",
+        "RTT: %u ms"
+      ]
+    },
+    "newKeys": 19,
+    "locales": 22,
+    "method": "Original machine translations authored directly from the original English product text under portable/LICENSE (MIT). No legacy translation catalog consulted. Sharing refers to the product sharing state.",
+    "legacyTranslationsConsulted": false,
+    "nativeSpeakerReview": "pending",
+    "files": [
+      {
+        "path": "portable/content/ui.json",
+        "beforeSha256": "0f3ae03c532ff64dce2d475e65cf77156fcfd0e49402b559a57d5c23d5238120",
+        "afterSha256": "263d80ab317cb9cef6b2aadb38f97dc4419eb9e940dc51c2f3b27b11081b9eb7"
+      }
+    ],
+    "compatibility": "All historical UI keys, locale ordering and translated values preserved. Placeholder sequence and multiplicity, line breaks and original English key punctuation preserved."
   }
 }
