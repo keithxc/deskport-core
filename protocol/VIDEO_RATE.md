@@ -11,7 +11,7 @@ On the admitted display TLS connection, `video-rate` carries a positive integral
 connection and are independent of `video-state`. Only one command may be
 outstanding. `video-rate-result` echoes `seq` and `ceilingKbps` and adds a
 boolean `live`; an `error` means failure. An exact completed duplicate returns the
-cached result. Conflicting duplicates (including a different `saver`), out-of-order sequences, malformed fields
+cached result. Conflicting duplicates (including a different `saver` or `game`), out-of-order sequences, malformed fields
 and requests from other connections fail.
 
 `ceilingKbps` is in the same units as the bitrate the viewer requested when the
@@ -29,6 +29,14 @@ negotiated frame rate, and a single change is sent without added delay. When
 present, the result echoes `saver`. A request without `saver` leaves the state
 from the launch request (or the previous command) unchanged; hosts that ignore
 the field are still conforming.
+
+`video-rate` may also carry a boolean `game`: the viewer's game mode state.
+With `game: true` (when `saver` is not true) the host maintains continuous
+negotiated frame cadence instead of idle downclocking or congestion frame-rate
+halving, while retaining dynamic bitrate adaptation. When present, the result
+echoes `game`. A request without `game` leaves the state from the launch request
+(or the previous command) unchanged; hosts that ignore the field are still
+conforming.
 
 `live: true` means the encoder accepted the new rate for the running stream.
 `live: false` means the ceiling was recorded but the encoder cannot change rate

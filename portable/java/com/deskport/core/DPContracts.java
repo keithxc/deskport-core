@@ -65,6 +65,9 @@ public final class DPContracts {
     public static final int BITRATE_AUTO_MAX_KBPS = 80000;
     public static final int BITRATE_SAVER_MIN_KBPS = 3000;
     public static final int BITRATE_SAVER_MAX_KBPS = 12000;
+    public static final int STREAM_MODE_STANDARD = 0;
+    public static final int STREAM_MODE_GAME = 1;
+    public static final int STREAM_MODE_DATA_SAVER = 2;
     public static final String CLIENT_WINDOW_LEAVE_FULLSCREEN = "leave-fullscreen";
     public static final String SESSION_REASON_TAKEN_OVER = "taken-over";
     public static final String SESSION_CODE_STALE = "stale";
@@ -273,6 +276,9 @@ public final class DPContracts {
     }
     public static boolean rateValid(long value) {
         return value >= RATE_MIN_KBPS && value <= RATE_MAX_KBPS;
+    }
+    public static boolean streamModeValid(long value) {
+        return value >= STREAM_MODE_STANDARD && value <= STREAM_MODE_DATA_SAVER;
     }
     public static boolean workspaceValid(long width, long height, long scale) {
         return width >= WIDTH_MIN && width <= WIDTH_MAX && height >= HEIGHT_MIN && height <= HEIGHT_MAX && width % SIZE_ALIGNMENT == 0 && height % SIZE_ALIGNMENT == 0 && (scale == SCALE_MIN || scale == SCALE_MAX);

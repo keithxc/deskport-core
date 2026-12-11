@@ -27,7 +27,9 @@ def main():
     args = parser.parse_args()
     subprocess.run([sys.executable, str(ROOT / 'generate.py'), '--check'], check=True)
     cases = json.loads((ROOT / 'cases.json').read_text())
-    c = ['#include "deskport/tuning.h"', '#include "deskport/view_size.h"', '#include <assert.h>', '#include <string.h>', 'int main(void) {']
+    c = ['#include "deskport/tuning.h"', '#include "deskport/view_size.h"', '#include "deskport/contracts.h"', '#include <assert.h>', '#include <string.h>', 'int main(void) {']
+    c += ['assert(DP_STREAM_MODE_STANDARD == 0 && DP_STREAM_MODE_GAME == 1 && DP_STREAM_MODE_DATA_SAVER == 2);',
+          'assert(!dp_contract_stream_mode_valid(-1) && dp_contract_stream_mode_valid(0) && dp_contract_stream_mode_valid(1) && dp_contract_stream_mode_valid(2) && !dp_contract_stream_mode_valid(3));']
     for w, h, density, expected in [
         (1440/3.5, 2828/3.5, 3.5, (824, 1616, 2)),
         (2828/3.5, 1440/3.5, 3.5, (1616, 824, 2)),

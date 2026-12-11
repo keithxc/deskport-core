@@ -7233,6 +7233,54 @@
       "attributes": {},
       "elements": [],
       "translationType": null
+    },
+    "505b60ad54665b13": {
+      "source": "Streaming mode",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "37e8174ace7ebba5": {
+      "source": "Standard",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "4deb120b05aaaba8": {
+      "source": "Game",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "ec2197607af72def": {
+      "source": "Adaptive quality and smooth frame pacing",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "40a786fa5ce5b018": {
+      "source": "Continuous frame rate and lowest input latency",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "37823d2659b98d36": {
+      "source": "1x desktop, ≤8 fps, audio muted",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "b62af546091de90c": {
+      "source": "30 fps · 5 Mbps",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "759715339c17f3e3": {
+      "source": "Automatic sets the bandwidth from the resolution and adapts to the network. 30 fps · 5 Mbps caps that device manually. The streaming mode selector in the top bar applies to every device.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
     }
   },
   "catalogs": {
@@ -11381,7 +11429,13 @@
             "dc45573d62a478b1",
             "a9e960bd7af5d2c1",
             "2d12ddab87e4ea15",
-            "2763da06be57e3db"
+            "2763da06be57e3db",
+            "505b60ad54665b13",
+            "37e8174ace7ebba5",
+            "4deb120b05aaaba8",
+            "ec2197607af72def",
+            "40a786fa5ce5b018",
+            "37823d2659b98d36"
           ]
         },
         {
@@ -11891,7 +11945,9 @@
             "27cf099b474e20a1",
             "99d6bab26327f954",
             "389a1646675e21ae",
-            "70dc6cb8bdb561ba"
+            "70dc6cb8bdb561ba",
+            "b62af546091de90c",
+            "759715339c17f3e3"
           ]
         },
         {

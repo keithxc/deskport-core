@@ -64,6 +64,9 @@
 #define DP_BITRATE_AUTO_MAX_KBPS 80000
 #define DP_BITRATE_SAVER_MIN_KBPS 3000
 #define DP_BITRATE_SAVER_MAX_KBPS 12000
+#define DP_STREAM_MODE_STANDARD 0
+#define DP_STREAM_MODE_GAME 1
+#define DP_STREAM_MODE_DATA_SAVER 2
 #define DP_CLIENT_WINDOW_LEAVE_FULLSCREEN "leave-fullscreen"
 #define DP_SESSION_REASON_TAKEN_OVER "taken-over"
 #define DP_SESSION_CODE_STALE "stale"
@@ -275,6 +278,9 @@ static inline int dp_contract_sequence_valid(int64_t value) {
 }
 static inline int dp_contract_rate_valid(int64_t value) {
     return value >= DP_RATE_MIN_KBPS && value <= DP_RATE_MAX_KBPS;
+}
+static inline int dp_contract_stream_mode_valid(int64_t value) {
+    return value >= DP_STREAM_MODE_STANDARD && value <= DP_STREAM_MODE_DATA_SAVER;
 }
 static inline int dp_contract_workspace_valid(int64_t width, int64_t height, int64_t scale) {
     return width >= DP_WIDTH_MIN && width <= DP_WIDTH_MAX && height >= DP_HEIGHT_MIN && height <= DP_HEIGHT_MAX && width % DP_SIZE_ALIGNMENT == 0 && height % DP_SIZE_ALIGNMENT == 0 && (scale == DP_SCALE_MIN || scale == DP_SCALE_MAX);

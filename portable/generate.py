@@ -28,6 +28,7 @@ def contract_outputs(data):
         ('version_supported', ['value'], 'value == 1'),
         ('sequence_valid', ['value'], 'value > 0 && value <= SEQUENCE_MAX'),
         ('rate_valid', ['value'], 'value >= RATE_MIN_KBPS && value <= RATE_MAX_KBPS'),
+        ('stream_mode_valid', ['value'], 'value >= STREAM_MODE_STANDARD && value <= STREAM_MODE_DATA_SAVER'),
         ('workspace_valid', ['width', 'height', 'scale'],
          'width >= WIDTH_MIN && width <= WIDTH_MAX && height >= HEIGHT_MIN && height <= HEIGHT_MAX && '
          'width % SIZE_ALIGNMENT == 0 && height % SIZE_ALIGNMENT == 0 && (scale == SCALE_MIN || scale == SCALE_MAX)'),

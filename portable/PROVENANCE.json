@@ -254,5 +254,47 @@
       }
     ],
     "compatibility": "All historical UI keys, locale ordering and translated values preserved. Placeholder sequence and multiplicity, line breaks and original English key punctuation preserved."
+  },
+  "streamingModeAndGamepadContentFollowup": {
+    "date": "2026-12-11",
+    "baselineCore": "5d2fad080403e36eb2b8d7dc10b9c7a44a0ef78c",
+    "scope": "19 additive streaming-mode and portrait-gamepad UI keys in the existing 22-locale portable content registry.",
+    "authorizedProductInput": {
+      "name": "Original English product text for streaming mode selection and portrait gamepad UI",
+      "keys": [
+        "Streaming mode",
+        "Standard",
+        "Game",
+        "Adaptive quality and smooth frame pacing",
+        "Continuous frame rate and lowest input latency",
+        "1x desktop, ≤8 fps, audio muted",
+        "Gamepad",
+        "Portrait gamepad",
+        "Virtual gamepad",
+        "Keyboard mapping",
+        "Switch to gamepad",
+        "Switch to keyboard",
+        "Show gamepad",
+        "Hide gamepad",
+        "Turn the device upright for the portrait gamepad.",
+        "Standard mode is on. Adaptive quality and smooth frame pacing.",
+        "Game mode is on. Continuous frame rate and lowest input latency.",
+        "Xbox controller input for Windows and Linux hosts",
+        "WASD and action keys for macOS and universal hosts"
+      ]
+    },
+    "newKeys": 19,
+    "locales": 22,
+    "method": "Original machine translations authored directly from original English public product text under portable/LICENSE (MIT).",
+    "legacyTranslationsConsulted": false,
+    "nativeSpeakerReview": "pending",
+    "files": [
+      {
+        "path": "portable/content/ui.json",
+        "beforeSha256": "263d80ab317cb9cef6b2aadb38f97dc4419eb9e940dc51c2f3b27b11081b9eb7",
+        "afterSha256": "ad637e84adc61f6ad18b4fa5342c3feacfb3bbfa72e81c53b36ecba5f73a53e8"
+      }
+    ],
+    "compatibility": "All historical UI keys, locale ordering and translated values preserved."
   }
 }
