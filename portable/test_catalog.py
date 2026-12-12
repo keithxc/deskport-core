@@ -65,6 +65,8 @@ def main():
     for case in cases['policies']:
         c += [f'assert(dp_catalog_display_policy_valid({case["value"]}) == {int(case["valid"])});']
         java += [f'assert DPCatalog.displayPolicyValid({case["value"]}) == {str(case["valid"]).lower()};']
+    c += ['assert(DP_CATALOG_POLICY_DEFAULT == DP_CATALOG_POLICY_PRIMARY_ONLY);']
+    java += ['assert DPCatalog.POLICY_DEFAULT == DPCatalog.POLICY_PRIMARY_ONLY;']
     c += [f'assert(DP_CATALOG_TUNING_COUNT == {len(cases["tuningLabels"])});',
           f'assert(DP_CATALOG_TUNING_DEFAULT_INDEX == {cases["defaultTuningIndex"]});']
     java += [f'assert DPCatalog.tuningValues().length == {len(cases["tuningLabels"])};',

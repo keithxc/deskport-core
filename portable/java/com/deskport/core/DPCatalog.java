@@ -15,7 +15,7 @@ public final class DPCatalog {
     public static final int POLICY_PRIMARY_MIRROR = 0;
     public static final int POLICY_PRIMARY_ONLY = 1;
     public static final int POLICY_EXTEND = 2;
-    public static final int POLICY_DEFAULT = 0;
+    public static final int POLICY_DEFAULT = 1;
     private static final double[] TUNING = {0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.2, 1.3, 1.4, 1.5};
     private static final String[] LABELS = {"0.5", "0.6", "0.7", "0.8", "0.9", "1.0", "1.2", "1.3", "1.4", "1.5"};
     public static double[] tuningValues() { return TUNING.clone(); }

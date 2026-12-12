@@ -296,5 +296,36 @@
       }
     ],
     "compatibility": "All historical UI keys, locale ordering and translated values preserved."
+  },
+  "exclusiveDisplayDefaultAndGamepadLayoutFollowup": {
+    "date": "2026-12-12",
+    "baselineCore": "9d44de083e7a0b27afd02f5f1313cecc9795964a",
+    "scope": "8 additive display-policy default and portrait-gamepad layout UI keys in the existing 22-locale portable content registry.",
+    "authorizedProductInput": {
+      "name": "Original English product text for exclusive virtual screen default and customizable portrait gamepad layout UI",
+      "keys": [
+        "Primary screen and mirror others",
+        "Primary screen and turn off others (default)",
+        "Edit gamepad layout",
+        "Reset layout",
+        "Drag controls to adjust positions",
+        "Xbox layout",
+        "PlayStation layout",
+        "Twin-stick top"
+      ]
+    },
+    "newKeys": 8,
+    "locales": 22,
+    "method": "Original machine translations authored directly from original English public product text under portable/LICENSE (MIT).",
+    "legacyTranslationsConsulted": false,
+    "nativeSpeakerReview": "pending",
+    "files": [
+      {
+        "path": "portable/content/ui.json",
+        "beforeSha256": "ad637e84adc61f6ad18b4fa5342c3feacfb3bbfa72e81c53b36ecba5f73a53e8",
+        "afterSha256": "2d4711ac5c9edb9b7e0cbfed386acd191313b5d0a41f0b7ce91ae0a20278e395"
+      }
+    ],
+    "compatibility": "All historical UI keys, locale ordering and translated values preserved."
   }
 }

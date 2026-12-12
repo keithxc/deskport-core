@@ -13,7 +13,7 @@
 #define DP_CATALOG_POLICY_PRIMARY_MIRROR 0
 #define DP_CATALOG_POLICY_PRIMARY_ONLY 1
 #define DP_CATALOG_POLICY_EXTEND 2
-#define DP_CATALOG_POLICY_DEFAULT 0
+#define DP_CATALOG_POLICY_DEFAULT 1
 static const double dp_catalog_tuning_values[] = {0.5, 0.6, 0.7, 0.8, 0.9, 1.0, 1.2, 1.3, 1.4, 1.5};
 static const char *const dp_catalog_tuning_labels[] = {"0.5", "0.6", "0.7", "0.8", "0.9", "1.0", "1.2", "1.3", "1.4", "1.5"};
 static inline int dp_catalog_is_base_port(int port) {

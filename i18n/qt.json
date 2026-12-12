@@ -7281,6 +7281,18 @@
       "attributes": {},
       "elements": [],
       "translationType": null
+    },
+    "d590ccf0c006c29d": {
+      "source": "Primary screen and mirror others",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "487fda3531a1a7a0": {
+      "source": "Primary screen and turn off others (default)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
     }
   },
   "catalogs": {
@@ -7627,7 +7639,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -8051,7 +8065,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -8963,7 +8979,9 @@
             "d3c218bd98b690b0",
             "9926f8db2e3df00e",
             "f841307a8b44f931",
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -9501,7 +9519,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -10413,7 +10433,9 @@
             "d3c218bd98b690b0",
             "9926f8db2e3df00e",
             "f841307a8b44f931",
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -10924,7 +10946,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -11868,7 +11892,9 @@
             "d3c218bd98b690b0",
             "9926f8db2e3df00e",
             "f841307a8b44f931",
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -12374,7 +12400,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -12764,7 +12792,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -13188,7 +13218,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -13592,7 +13624,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -14510,7 +14544,9 @@
             "d3c218bd98b690b0",
             "9926f8db2e3df00e",
             "f841307a8b44f931",
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -15563,7 +15599,9 @@
             "d3c218bd98b690b0",
             "9926f8db2e3df00e",
             "f841307a8b44f931",
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -16080,7 +16118,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -16497,7 +16537,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -16901,7 +16943,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -17305,7 +17349,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -17703,7 +17749,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -18079,7 +18127,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -18503,7 +18553,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -18907,7 +18959,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -19309,7 +19363,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -19713,7 +19769,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -20090,7 +20148,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -20514,7 +20574,9 @@
         {
           "name": "DeviceSettings",
           "messages": [
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -21453,7 +21515,9 @@
             "d3c218bd98b690b0",
             "9926f8db2e3df00e",
             "f841307a8b44f931",
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {
@@ -22561,7 +22625,9 @@
             "d3c218bd98b690b0",
             "9926f8db2e3df00e",
             "f841307a8b44f931",
-            "881bc273ad29e93f"
+            "881bc273ad29e93f",
+            "d590ccf0c006c29d",
+            "487fda3531a1a7a0"
           ]
         },
         {

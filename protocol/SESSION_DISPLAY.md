@@ -8,14 +8,18 @@ integer `displayPolicy` in every `display-resize` request. Values are:
 
 | Value | Behavior |
 | --- | --- |
-| 0 (default) | Client workspace becomes primary; previously active displays mirror it. |
-| 1 | Client workspace becomes primary; other previously active displays are disabled. |
+| 0 | Client workspace becomes primary; previously active displays mirror it. |
+| 1 (default) | Client workspace becomes primary; other previously active displays are disabled. |
 | 2 | Client workspace extends the desktop; existing primary and layout remain intact. |
 
-Missing policy means 0 for legacy clients. Unknown values, changing policy within
-a lease, and unsupported policies must fail before changing display state. Clients
-must not send the optional field to an unadvertised host; non-default choices must
-fail explicitly rather than silently applying the legacy mirror policy.
+Missing policy on the wire still means 0 for legacy clients. Clients default to 1
+(`PRIMARY_ONLY`) when the host advertises `displayPolicy = 1`; if the user has not
+explicitly saved a policy choice and the host does not advertise `displayPolicy = 1`,
+clients may fall back to legacy mirror (`0`). Unknown values, changing policy within
+a lease, and explicitly selected unsupported policies must fail before changing
+display state. Clients must not send the optional field to an unadvertised host;
+explicit non-mirror choices must fail explicitly rather than silently applying the
+legacy mirror policy.
 
 Before the first mutation, persist one snapshot of all attached displays, including
 stable identity, enabled state, primary, origin, mode, scale and mirror source.
