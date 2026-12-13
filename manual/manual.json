@@ -316,6 +316,32 @@
             "hi": "DeskPort सहेजे गए डिवाइस और सेटिंग्स इसी डिवाइस पर रखता है। इसके लिए DeskPort खाते की ज़रूरत नहीं है।",
             "ms": "DeskPort menyimpan peranti dan tetapan yang disimpan pada peranti ini. Anda tidak memerlukan akaun DeskPort."
           }
+        },
+        {
+          "text": {
+            "en": "Quick start: install DeskPort on your Mac, Windows, or Linux computer from github.com/keithxc/deskport/releases, open Sharing, and start sharing.",
+            "zh-Hans": "快速上手：前往 github.com/keithxc/deskport/releases 在 Mac、Windows 或 Linux 电脑安装 DeskPort，打开「共享」并启动共享。",
+            "zh-Hant": "快速上手：前往 github.com/keithxc/deskport/releases 在 Mac、Windows 或 Linux 電腦安裝 DeskPort，開啟「共享」並啟動共享。",
+            "ja": "クイックスタート：github.com/keithxc/deskport/releases から Mac・Windows・Linux 版 DeskPort をパソコンにインストールし、「共有」を開いて共有を開始します。",
+            "fr": "Démarrage rapide : installez DeskPort sur votre ordinateur Mac, Windows ou Linux depuis github.com/keithxc/deskport/releases, ouvrez Partage et démarrez le partage.",
+            "de": "Schnellstart: Installiere DeskPort auf deinem Mac, Windows- oder Linux-PC über github.com/keithxc/deskport/releases, öffne Teilen und starte die Freigabe.",
+            "ar": "البدء السريع: ثبّت DeskPort على جهاز Mac أو Windows أو Linux من github.com/keithxc/deskport/releases، ثم افتح المشاركة وابدأ المشاركة.",
+            "ko": "빠른 시작: github.com/keithxc/deskport/releases에서 Mac, Windows 또는 Linux용 DeskPort를 설치한 뒤 공유를 열어 공유를 시작하세요.",
+            "pt": "Início rápido: instale o DeskPort no Mac, Windows ou Linux em github.com/keithxc/deskport/releases, abra Compartilhamento e inicie o compartilhamento.",
+            "es": "Inicio rápido: instala DeskPort en tu Mac, Windows o Linux desde github.com/keithxc/deskport/releases, abre Compartir e inicia el uso compartido.",
+            "bo": "མགྱོགས་འགོ་འཛུགས། github.com/keithxc/deskport/releases ནས་ Mac དང་ Windows ཡང་ན་ Linux གློག་ཀླད་ཐོག་ DeskPort སྒྲིག་འཇུག་བྱས་ཏེ་མཉམ་སྤྱོད་འགོ་འཛུགས་རོགས།",
+            "it": "Avvio rapido: installa DeskPort su Mac, Windows o Linux da github.com/keithxc/deskport/releases, apri Condivisione e avvia la condivisione.",
+            "ru": "Быстрый старт: установите DeskPort на Mac, Windows или Linux с github.com/keithxc/deskport/releases, откройте «Доступ» и запустите трансляцию.",
+            "id": "Mulai cepat: pasang DeskPort di Mac, Windows, atau Linux dari github.com/keithxc/deskport/releases, buka Berbagi, lalu mulai berbagi.",
+            "tr": "Hızlı başlangıç: github.com/keithxc/deskport/releases adresinden Mac, Windows veya Linux bilgisayarınıza DeskPort'u yükleyin, Paylaşım'ı açın ve paylaşımı başlatın.",
+            "vi": "Bắt đầu nhanh: cài DeskPort trên máy Mac, Windows hoặc Linux từ github.com/keithxc/deskport/releases, mở Chia sẻ và bắt đầu chia sẻ.",
+            "th": "เริ่มต้นอย่างรวดเร็ว: ติดตั้ง DeskPort บน Mac, Windows หรือ Linux จาก github.com/keithxc/deskport/releases เปิดการแชร์แล้วเริ่มแชร์",
+            "nl": "Snelstart: installeer DeskPort op Mac, Windows of Linux via github.com/keithxc/deskport/releases, open Delen en start het delen.",
+            "pl": "Szybki start: zainstaluj DeskPort na Macu, Windows lub Linuksie z github.com/keithxc/deskport/releases, otwórz Udostępnianie i uruchom udostępnianie.",
+            "uk": "Швидкий старт: установіть DeskPort на Mac, Windows чи Linux з github.com/keithxc/deskport/releases, відкрийте «Спільний доступ» і запустіть його.",
+            "hi": "त्वरित शुरुआत: github.com/keithxc/deskport/releases से Mac, Windows या Linux कंप्यूटर पर DeskPort इंस्टॉल करें, शेयरिंग खोलें और शेयरिंग शुरू करें।",
+            "ms": "Mula pantas: pasang DeskPort pada Mac, Windows atau Linux daripada github.com/keithxc/deskport/releases, buka Perkongsian dan mulakan perkongsian."
+          }
         }
       ]
     },
@@ -474,6 +500,58 @@
             "uk": "Сховайте вікно DeskPort, щоб продовжити надавати спільний доступ у фоновому режимі. Виберіть «Припинити ділитися», коли цей комп’ютер більше не має приймати підключення до робочого столу.",
             "hi": "पृष्ठभूमि में साझाकरण जारी रखने के लिए DeskPort विंडो छिपाएँ। जब इस कंप्यूटर को डेस्कटॉप कनेक्शन स्वीकार नहीं करने देना हो, तो «साझा करना बंद» का उपयोग करें।",
             "ms": "Sembunyikan tetingkap DeskPort untuk terus berkongsi di latar belakang. Gunakan «Berhenti berkongsi» apabila komputer ini tidak sepatutnya menerima sambungan desktop lagi."
+          }
+        },
+        {
+          "text": {
+            "en": "Linux setup: on KDE Wayland, GNOME, Hyprland, or X11, run deskport doctor to check session prerequisites, and allow TCP 48984, 48989, 48991, 48992, 49010 and UDP 48998–49000, 49002 through the firewall.",
+            "zh-Hans": "Linux 配置：在 KDE Wayland、GNOME、Hyprland 或 X11 下可运行 deskport doctor 检查虚拟屏与输入权限；防火墙放行 TCP 48984、48989、48991、48992、49010 及 UDP 48998–49000、49002。",
+            "zh-Hant": "Linux 設定：在 KDE Wayland、GNOME、Hyprland 或 X11 下可執行 deskport doctor 檢查虛擬螢幕與輸入權限；防火牆放行 TCP 48984、48989、48991、48992、49010 及 UDP 48998–49000、49002。",
+            "ja": "Linux の設定：KDE Wayland・GNOME・Hyprland・X11 で deskport doctor を実行して前提条件を確認し、ファイアウォールで TCP 48984, 48989, 48991, 48992, 49010 と UDP 48998–49000, 49002 を許可します。",
+            "fr": "Configuration Linux : sous KDE Wayland, GNOME, Hyprland ou X11, exécutez deskport doctor et ouvrez TCP 48984, 48989, 48991, 48992, 49010 et UDP 48998–49000, 49002 dans le pare-feu.",
+            "de": "Linux-Einrichtung: Führe unter KDE Wayland, GNOME, Hyprland oder X11 deskport doctor aus und öffne TCP 48984, 48989, 48991, 48992, 49010 sowie UDP 48998–49000, 49002 in der Firewall.",
+            "ar": "إعداد Linux: على KDE Wayland أو GNOME أو Hyprland أو X11 شغّل deskport doctor للتحقق من المتطلبات، وافتح منافذ TCP 48984 و48989 و48991 و48992 و49010 وUDP 48998–49000 و49002 في جدار الحماية.",
+            "ko": "Linux 설정: KDE Wayland, GNOME, Hyprland 또는 X11에서 deskport doctor로 환경을 점검하고, 방화벽에서 TCP 48984, 48989, 48991, 48992, 49010 및 UDP 48998–49000, 49002를 허용하세요.",
+            "pt": "Configuração no Linux: no KDE Wayland, GNOME, Hyprland ou X11, execute deskport doctor e libere TCP 48984, 48989, 48991, 48992, 49010 e UDP 48998–49000, 49002 no firewall.",
+            "es": "Configuración en Linux: en KDE Wayland, GNOME, Hyprland o X11 ejecuta deskport doctor y permite TCP 48984, 48989, 48991, 48992, 49010 y UDP 48998–49000, 49002 en el cortafuegos.",
+            "bo": "Linux སྒྲིག་འགོད། KDE Wayland དང་ GNOME དང་ Hyprland ཡང་ན་ X11 ཐོག་ deskport doctor འཁོར་སྐྱོད་ཀྱིས་ཞིབ་བཤེར་བྱས་ཏེ་ TCP 48984, 48989, 48991, 48992, 49010 དང་ UDP 48998–49000, 49002 ཁ་ཕྱེ་དགོས།",
+            "it": "Configurazione Linux: su KDE Wayland, GNOME, Hyprland o X11 esegui deskport doctor e apri TCP 48984, 48989, 48991, 48992, 49010 e UDP 48998–49000, 49002 nel firewall.",
+            "ru": "Настройка Linux: в KDE Wayland, GNOME, Hyprland или X11 выполните deskport doctor и откройте в брандмауэре TCP 48984, 48989, 48991, 48992, 49010 и UDP 48998–49000, 49002.",
+            "id": "Pengaturan Linux: di KDE Wayland, GNOME, Hyprland, atau X11 jalankan deskport doctor dan buka TCP 48984, 48989, 48991, 48992, 49010 serta UDP 48998–49000, 49002 di firewall.",
+            "tr": "Linux kurulumu: KDE Wayland, GNOME, Hyprland veya X11 üzerinde deskport doctor çalıştırın; güvenlik duvarında TCP 48984, 48989, 48991, 48992, 49010 ve UDP 48998–49000, 49002 portlarına izin verin.",
+            "vi": "Thiết lập Linux: trên KDE Wayland, GNOME, Hyprland hoặc X11 hãy chạy deskport doctor và mở cổng tường lửa TCP 48984, 48989, 48991, 48992, 49010 cùng UDP 48998–49000, 49002.",
+            "th": "การตั้งค่า Linux: บน KDE Wayland, GNOME, Hyprland หรือ X11 ให้รัน deskport doctor เพื่อตรวจสอบ และเปิดไฟร์วอลล์ TCP 48984, 48989, 48991, 48992, 49010 และ UDP 48998–49000, 49002",
+            "nl": "Linux-instelling: voer deskport doctor uit op KDE Wayland, GNOME, Hyprland of X11 en sta TCP 48984, 48989, 48991, 48992, 49010 en UDP 48998–49000, 49002 toe in de firewall.",
+            "pl": "Konfiguracja Linux: w KDE Wayland, GNOME, Hyprland lub X11 uruchom deskport doctor i otwórz w zaporze porty TCP 48984, 48989, 48991, 48992, 49010 oraz UDP 48998–49000, 49002.",
+            "uk": "Налаштування Linux: у KDE Wayland, GNOME, Hyprland або X11 запустіть deskport doctor і відкрийте у брандмауері TCP 48984, 48989, 48991, 48992, 49010 та UDP 48998–49000, 49002.",
+            "hi": "Linux सेटअप: KDE Wayland, GNOME, Hyprland या X11 पर deskport doctor चलाएँ और फ़ायरवॉल में TCP 48984, 48989, 48991, 48992, 49010 तथा UDP 48998–49000, 49002 की अनुमति दें।",
+            "ms": "Persediaan Linux: pada KDE Wayland, GNOME, Hyprland atau X11 jalankan deskport doctor dan benarkan TCP 48984, 48989, 48991, 48992, 49010 serta UDP 48998–49000, 49002 dalam tembok api."
+          }
+        },
+        {
+          "text": {
+            "en": "Windows setup: run Setup (or extract the portable ZIP), allow DeskPort on private networks in Windows Firewall, and install the bundled virtual display driver when prompted so the remote screen fits your device.",
+            "zh-Hans": "Windows 配置：运行安装程序（或解压便携版），在 Windows 防火墙中允许 DeskPort 通过专用网络，并按提示安装内置虚拟显示器驱动以支持自适应分辨率。",
+            "zh-Hant": "Windows 設定：執行安裝程式（或解壓縮可攜版），在 Windows 防火牆中允許 DeskPort 通過私人網路，並依提示安裝內建虛擬顯示器驅動以支援自適應解析度。",
+            "ja": "Windows の設定：インストーラーを実行（またはポータブル ZIP を展開）し、Windows ファイアウォールでプライベートネットワークを許可し、案内に従って仮想ディスプレイ ドライバをインストールします。",
+            "fr": "Configuration Windows : lancez le programme d'installation (ou le ZIP portable), autorisez DeskPort sur les réseaux privés dans le pare-feu Windows et installez le pilote d'écran virtuel proposé.",
+            "de": "Windows-Einrichtung: Führe das Setup aus (oder entpacke das portable ZIP), erlaube DeskPort in privaten Netzwerken der Windows-Firewall und installiere bei Aufforderung den virtuellen Bildschirmtreiber.",
+            "ar": "إعداد Windows: شغّل برنامج التثبيت (أو النسخة المحمولة)، واسمح لـ DeskPort على الشبكات الخاصة في جدار حماية Windows، وثبّت تعريف الشاشة الافتراضية المرفق عند الطلب.",
+            "ko": "Windows 설정: 설치 프로그램(또는 포터블 ZIP)을 실행하고 Windows 방화벽에서 개인 네트워크를 허용한 뒤, 안내에 따라 가상 디스플레이 드라이버를 설치하세요.",
+            "pt": "Configuração no Windows: execute o instalador (ou ZIP portátil), permita o DeskPort em redes privadas no Firewall do Windows e instale o driver de tela virtual quando solicitado.",
+            "es": "Configuración en Windows: ejecuta el instalador (o el ZIP portátil), permite DeskPort en redes privadas del Firewall de Windows e instala el controlador de pantalla virtual cuando se indique.",
+            "bo": "Windows སྒྲིག་འགོད། Setup འཁོར་སྐྱོད་བྱས་ཏེ་ Windows མེ་གྱང་ནང་སྒེར་གྱི་དྲ་རྒྱ་ཆོག་མཆན་སྤྲད་ནས། རྟོག་བཟོའི་བརྙན་ཤེལ་སྐུལ་ཆས་སྒྲིག་འཇུག་བྱོས།",
+            "it": "Configurazione Windows: esegui Setup (o estrai lo ZIP portatile), consenti DeskPort sulle reti private in Windows Firewall e installa il driver dello schermo virtuale quando richiesto.",
+            "ru": "Настройка Windows: запустите установщик (или распакуйте портативный ZIP), разрешите DeskPort в частных сетях брандмауэра Windows и установите драйвер виртуального экрана по запросу.",
+            "id": "Pengaturan Windows: jalankan Setup (atau ekstrak ZIP portabel), izinkan DeskPort di jaringan privat Windows Firewall, dan pasang driver layar virtual saat diminta.",
+            "tr": "Windows kurulumu: Setup'ı çalıştırın (veya taşınabilir ZIP'i çıkarın), Windows Güvenlik Duvarı'nda özel ağlara izin verin ve istendiğinde sanal ekran sürücüsünü yükleyin.",
+            "vi": "Thiết lập Windows: chạy bộ cài (hoặc giải nén bản ZIP), cho phép DeskPort trên mạng riêng trong Tường lửa Windows và cài trình điều khiển màn hình ảo khi được hỏi.",
+            "th": "การตั้งค่า Windows: เรียกใช้ตัวติดตั้ง (หรือแตกไฟล์ ZIP) อนุญาต DeskPort บนเครือข่ายส่วนตัวใน Windows Firewall และติดตั้งไดรเวอร์จอเสมือนเมื่อระบบแจ้ง",
+            "nl": "Windows-instelling: voer Setup uit (of pak de draagbare ZIP uit), sta DeskPort toe op particuliere netwerken in Windows Firewall en installeer desgevraagd de virtuele beeldschermdriver.",
+            "pl": "Konfiguracja Windows: uruchom instalator (lub wypakuj ZIP), zezwól DeskPort w sieciach prywatnych Zapory Windows i zainstaluj dołączony sterownik ekranu wirtualnego.",
+            "uk": "Налаштування Windows: запустіть інсталятор (або портативний ZIP), дозвольте DeskPort у приватних мережах Брандмауера Windows та встановіть драйвер віртуального дисплея за запитом.",
+            "hi": "Windows सेटअप: Setup चलाएँ (या पोर्टेबल ZIP निकालें), Windows फ़ायरवॉल में निजी नेटवर्क पर DeskPort की अनुमति दें और संकेत मिलने पर वर्चुअल डिस्प्ले ड्राइवर इंस्टॉल करें।",
+            "ms": "Persediaan Windows: jalankan Setup (atau ekstrak ZIP mudah alih), benarkan DeskPort pada rangkaian peribadi dalam Windows Firewall dan pasang pemacu paparan maya apabila diminta."
           }
         }
       ]
@@ -1003,6 +1081,32 @@
             "uk": "Виберіть «Повторне підключення» у меню пристрою, якщо потрібно встановити нове з’єднання або застосувати збережені параметри потокового передавання.",
             "hi": "यदि सत्र को नया कनेक्शन चाहिए या सहेजी गई स्ट्रीमिंग सेटिंग्स लागू करनी हों, तो डिवाइस मेनू में «रिकनेक्ट» का उपयोग करें।",
             "ms": "Gunakan «Sambung semula» dalam menu peranti jika sesi memerlukan sambungan baharu atau untuk menggunakan tetapan penstriman yang disimpan."
+          }
+        },
+        {
+          "text": {
+            "en": "Use the PC system tray menu or global shortcut (Meta+') to recall a hidden desktop, switch between connected sessions, or switch Standard, Game, and Data saver mode across all open sessions.",
+            "zh-Hans": "通过电脑系统托盘右键菜单或全局快捷键（Meta+'），可一键唤回隐藏窗口、在多个已连接桌面间切换，或直接统一切换标准/游戏/省流模式。",
+            "zh-Hant": "透過電腦系統匣右鍵選單或全域快捷鍵（Meta+'），可一鍵喚回隱藏視窗、在多個已連線桌面間切換，或直接統一切換標準/遊戲/省流模式。",
+            "ja": "PC のシステムトレイまたはグローバルショートカット（Meta+'）から、ウィンドウの再表示、複数セッションの切替、標準・ゲーム・データ節約モードの一括切替ができます。",
+            "fr": "Utilisez l'icône de la barre système ou le raccourci global (Meta+') pour rappeler un bureau, basculer entre sessions ou changer le mode de diffusion pour toutes les sessions.",
+            "de": "Nutze das Tray-Menü oder das globale Kürzel (Meta+'), um Sitzungen zurückzuholen, zwischen ihnen zu wechseln oder Standard-, Spiel- und Datensparmodus umzuschalten.",
+            "ar": "استخدم قائمة شريط النظام على الكمبيوتر أو الاختصار العام (Meta+') لاستعادة النوافذ المخفية أو التبديل بين الجلسات أو تغيير وضع البث.",
+            "ko": "PC 시스템 트레이 메뉴나 전역 단축키(Meta+')로 숨긴 창을 불러오거나 연결된 세션 간 전환 및 스트리밍 모드 일괄 전환이 가능합니다.",
+            "pt": "Use o menu da bandeja do sistema ou o atalho global (Meta+') para reabrir janelas, alternar entre sessões ou mudar o modo Padrão, Jogo ou Economia de dados.",
+            "es": "Usa el menú de la bandeja del sistema o el atajo global (Meta+') para recuperar ventanas ocultas, cambiar de sesión o alternar entre Estándar, Juego y Ahorro de datos.",
+            "bo": "གློག་ཀླད་སྒྲོམ་ཆུང་འདེམས་ཐོའམ་སྤྱི་ཡོངས་མྱུར་མཐེབ (Meta+') བེད་སྤྱད་དེ་སྒེའུ་ཁུང་ཕྱིར་འབོད་དང་གླེང་མོལ་བརྗེ་བ། རྒྱུན་འདྲེན་རྣམ་པ་བརྗེ་ཐུབ།",
+            "it": "Usa il menu nella barra di sistema o la scorciatoia globale (Meta+') per richiamare una finestra, cambiare sessione o cambiare modalità di streaming.",
+            "ru": "Используйте меню в системном трее ПК или глобальную клавишу (Meta+'), чтобы вернуть скрытое окно, переключить сеанс или сменить режим трансляции.",
+            "id": "Gunakan menu baki sistem PC atau pintasan global (Meta+') untuk memanggil jendela, berpindah sesi, atau mengganti mode Standar, Game, dan Penghemat data.",
+            "tr": "Gizli pencereyi geri çağırmak, oturumlar arasında geçmek veya yayın modunu değiştirmek için PC sistem tepsisi menüsünü ya da genel kısayolu (Meta+') kullanın.",
+            "vi": "Dùng menu khay hệ thống PC hoặc phím tắt toàn cục (Meta+') để gọi lại cửa sổ ẩn, chuyển giữa các phiên hoặc đổi chế độ truyền phát cho mọi phiên.",
+            "th": "ใช้เมนูถาดระบบบน PC หรือคีย์ลัดส่วนกลาง (Meta+') เพื่อเรียกหน้าต่างคืน สลับระหว่างเซสชัน หรือเปลี่ยนโหมดสตรีมมิงได้ทันที",
+            "nl": "Gebruik het systeemvakmenu of de globale sneltoets (Meta+') om een venster terug te halen, tussen sessies te wisselen of de streamingmodus aan te passen.",
+            "pl": "Użyj menu zasobnika systemowego lub skrótu globalnego (Meta+'), aby przywołać okno, przełączać sesje lub zmienić tryb przesyłania.",
+            "uk": "Використовуйте меню системного трея ПК або глобальне сполучення (Meta+'), щоб повернути вікно, перемкнути сеанс чи змінити режим трансляції.",
+            "hi": "छिपी विंडो वापस लाने, सेशन बदलने या सभी खुले सेशन का स्ट्रीमिंग मोड बदलने के लिए PC सिस्टम ट्रे मेनू या ग्लोबल शॉर्टकट (Meta+') उपयोग करें।",
+            "ms": "Gunakan menu dulang sistem PC atau pintasan global (Meta+') untuk memanggil semula tetingkap, bertukar sesi atau menukar mod penstriman."
           }
         }
       ]
@@ -1903,6 +2007,32 @@
             "hi": "आवाज़ के विकल्पों में DeskPort से फ़ोकस हटने पर म्यूट करना और होस्ट पर भी ऑडियो बजाना शामिल है। आवाज़ न आने पर डिवाइस का «आवाज़» स्विच, फ़ोकस हटने पर म्यूट करने की सेटिंग और दोनों कंप्यूटरों के ऑडियो आउटपुट जाँचें।",
             "ms": "Pilihan bunyi termasuk membisukan apabila DeskPort kehilangan fokus dan turut memainkan audio pada hos. Jika tiada bunyi, semak suis «Bunyi» peranti, tetapan bisu apabila kehilangan fokus dan output audio kedua-dua komputer."
           }
+        },
+        {
+          "text": {
+            "en": "Switch between Standard (adaptive quality and smooth pacing), Game (full frame rate and lowest input latency), and Data saver (1x desktop, up to 8 fps, audio muted, sharp still text) from the top bar or Settings.",
+            "zh-Hans": "在顶部栏或「设置」中可随时切换三种串流模式：标准（自适应画质与流畅度）、游戏（持续满帧与最低输入延迟）、省流模式（1x 桌面、≤8 fps、静音省流并保持静态文字锐利）。",
+            "zh-Hant": "在頂部列或「設定」中可隨時切換三種串流模式：標準（自適應畫質與流暢度）、遊戲（持續滿幀與最低輸入延遲）、省流模式（1x 桌面、≤8 fps、靜音省流並保持靜態文字銳利）。",
+            "ja": "上部バーまたは設定から、標準（自動調整）、ゲーム（最大フレームレート・低遅延）、データ節約（1x デスクトップ・最大8 fps・無音・静止テキスト鮮明化）をいつでも切り替えられます。",
+            "fr": "Passez à tout moment entre Standard (qualité adaptative), Jeu (fréquence maximale et latence minimale) et Économiseur de données (bureau 1x, ≤8 ips, muet, texte net) depuis la barre supérieure ou Réglages.",
+            "de": "Wechsle jederzeit über die obere Leiste oder Einstellungen zwischen Standard (adaptiv), Spiel (volle Bildrate, minimale Latenz) und Datensparmodus (1x-Desktop, ≤8 fps, stumm, scharfer Text).",
+            "ar": "بدّل في أي وقت بين القياسي (جودة متكيفة)، والألعاب (إطارات كاملة وأقل تأخير)، وتوفير البيانات (سطح مكتب 1x، حتى 8 إطارات/ث، صامت، نص واضح) من الشريط العلوي أو الإعدادات.",
+            "ko": "상단 막대나 설정에서 표준(자동 최적화), 게임(최대 프레임률·최저 지연), 데이터 절약(1x 데스크톱·최대 8 fps·음소거·정지 텍스트 선명화) 모드를 언제든 전환할 수 있습니다.",
+            "pt": "Alterne entre Padrão (qualidade adaptativa), Jogo (taxa máxima e menor latência) e Economia de dados (área de trabalho 1x, ≤8 fps, mudo, texto nítido) na barra superior ou em Ajustes.",
+            "es": "Cambia entre Estándar (calidad adaptativa), Juego (fotogramas completos y mínima latencia) y Ahorro de datos (escritorio 1x, ≤8 fps, sin audio, texto nítido) desde la barra superior o Ajustes.",
+            "bo": "སྟེང་ཕྲེང་ངམ་སྒྲིག་འགོད་ནས་ཚད་ལྡན་དང་རྩེད་མོ། གཞི་གྲངས་གྲོན་ཆུང (1x ཅོག་ངོས། ≤8 fps སྒྲ་བཀག) བཅས་གང་འདོད་བརྗེ་ཐུབ།",
+            "it": "Passa tra Standard (qualità adattiva), Gioco (frame rate massimo e bassa latenza) e Risparmio dati (desktop 1x, ≤8 fps, muto, testo nitido) dalla barra superiore o da Impostazioni.",
+            "ru": "Переключайте режимы «Стандарт», «Игра» (максимум кадров и минимальная задержка) и «Экономия трафика» (рабочий стол 1x, ≤8 кадров/с, без звука, четкий текст) в верхней панели или Настройках.",
+            "id": "Beralih antara Standar (kualitas adaptif), Game (frame rate penuh dan latensi terendah), dan Penghemat data (desktop 1x, ≤8 fps, bisu, teks tajam) dari bilah atas atau Pengaturan.",
+            "tr": "Üst çubuktan veya Ayarlar'dan Standart (uyarlanabilir kalite), Oyun (tam kare hızı ve en düşük gecikme) ve Veri tasarrufu (1x masaüstü, ≤8 fps, sessiz, net metin) arasında geçin.",
+            "vi": "Chuyển giữa Tiêu chuẩn (chất lượng thích ứng), Chơi game (khung hình tối đa, độ trễ thấp) và Tiết kiệm dữ liệu (màn hình 1x, ≤8 fps, tắt tiếng, chữ nét) từ thanh trên hoặc Cài đặt.",
+            "th": "สลับระหว่างมาตรฐาน เกม (เฟรมเรตเต็มที่และหน่วงต่ำ) และประหยัดข้อมูล (เดสก์ท็อป 1x, ≤8 fps, ปิดเสียง, ข้อความคมชัด) ได้จากแถบด้านบนหรือการตั้งค่า",
+            "nl": "Schakel via de bovenbalk of Instellingen tussen Standaard (adaptief), Game (volledige framerate, laagste latentie) en Databesparing (1x bureaublad, ≤8 fps, gedempt, scherpe tekst).",
+            "pl": "Przełączaj w górnym pasku lub Ustawieniach między Standardem, Grą (pełny klatkaż i niskie opóźnienie) a Oszczędzaniem danych (pulpit 1x, ≤8 kl./s, bez dźwięku, ostry tekst).",
+            "uk": "Перемикайте режими «Стандарт», «Гра» (максимум кадрів і мінімальна затримка) та «Економія трафіку» (робочий стіл 1x, ≤8 кадр/с, без звуку, чіткий текст) у верхній панелі чи Налаштуваннях.",
+            "hi": "शीर्ष बार या सेटिंग्स से स्टैंडर्ड (अनुकूली गुणवत्ता), गेम (पूर्ण फ़्रेम दर, न्यूनतम लेटेंसी) और डेटा सेवर (1x डेस्कटॉप, ≤8 fps, म्यूट, स्पष्ट टेक्स्ट) के बीच स्विच करें।",
+            "ms": "Tukar antara Standard (kualiti adaptif), Permainan (kadar bingkai penuh, kependaman terendah) dan Penjimat data (desktop 1x, ≤8 fps, bisu, teks tajam) daripada bar atas atau Tetapan."
+          }
         }
       ]
     },
@@ -2035,6 +2165,87 @@
             "uk": "Параметр «Запам'ятайте цей браузер на 7 днів» дає змогу пропускати подальші запити коду в цьому браузері. Щоб відкликати доступ, видаліть сполучений браузер із розділу «Обмін». Тримайте QR-код для автентифікації в таємниці; скидання секретного ключа робить наявні налаштування програм автентифікації недійсними.",
             "hi": "«इस ब्राउज़र को 7 दिनों तक याद रखें» से उस ब्राउज़र में बाद में कोड नहीं माँगा जाता। पहुँच वापस लेने के लिए «शेयरिंग» से पेयर किया ब्राउज़र हटाएँ। ऑथेंटिकेटर का QR कोड निजी रखें; उसकी गुप्त कुंजी रीसेट करने से मौजूदा ऑथेंटिकेटर अमान्य हो जाते हैं।",
             "ms": "«Ingat pelayar ini selama 7 hari» melangkau permintaan kod seterusnya pada pelayar itu. Alih keluar pelayar yang digandingkan daripada «Berkongsi» untuk membatalkan aksesnya. Rahsiakan QR pengesah; menetapkan semula kunci rahsianya membatalkan pengesah sedia ada."
+          }
+        }
+      ]
+    },
+    {
+      "id": "terminal",
+      "title": {
+        "en": "Connect from a terminal (TUI)",
+        "zh-Hans": "从终端连接 (TUI)",
+        "zh-Hant": "從終端機連線 (TUI)",
+        "ja": "ターミナル (TUI) から接続",
+        "fr": "Se connecter depuis un terminal (TUI)",
+        "de": "Vom Terminal (TUI) verbinden",
+        "ar": "الاتصال من الطرفية (TUI)",
+        "ko": "터미널(TUI)에서 연결",
+        "pt": "Conectar pelo terminal (TUI)",
+        "es": "Conectar desde una terminal (TUI)",
+        "bo": "མཐའ་སྣེ (TUI) ནས་སྦྲེལ་མཐུད།",
+        "it": "Connettersi da terminale (TUI)",
+        "ru": "Подключение из терминала (TUI)",
+        "id": "Terhubung dari terminal (TUI)",
+        "tr": "Terminalden (TUI) bağlan",
+        "vi": "Kết nối từ terminal (TUI)",
+        "th": "เชื่อมต่อจากเทอร์มินัล (TUI)",
+        "nl": "Verbinden vanuit een terminal (TUI)",
+        "pl": "Połącz z terminala (TUI)",
+        "uk": "Підключення з термінала (TUI)",
+        "hi": "टर्मिनल (TUI) से कनेक्ट करें",
+        "ms": "Sambung daripada terminal (TUI)"
+      },
+      "steps": [
+        {
+          "text": {
+            "en": "Terminal (TUI) over SSH or CLI: run deskport connect <host> from a desktop terminal, or bind and connect in one line via ssh <host> deskport key --raw | deskport connect -.",
+            "zh-Hans": "终端 TUI 连接（支持 SSH/CLI）：在电脑终端运行 deskport connect <主机名>，或一条命令免配对直连：ssh <主机名> deskport key --raw | deskport connect -。",
+            "zh-Hant": "終端機 TUI 連線（支援 SSH/CLI）：在電腦終端機執行 deskport connect <主機名稱>，或一行指令完成授權並連線：ssh <主機名稱> deskport key --raw | deskport connect -。",
+            "ja": "ターミナル (TUI) 接続：デスクトップ端末で deskport connect <ホスト> を実行するか、ssh <ホスト> deskport key --raw | deskport connect - で1行接続できます。",
+            "fr": "Terminal (TUI) via SSH ou CLI : lancez deskport connect <hôte>, ou liez et connectez en une ligne avec ssh <hôte> deskport key --raw | deskport connect -.",
+            "de": "Terminal (TUI) über SSH oder CLI: Starte deskport connect <Host> oder verbinde in einer Zeile mit ssh <Host> deskport key --raw | deskport connect -.",
+            "ar": "الطرفية (TUI) عبر SSH أو سطر الأوامر: شغّل deskport connect <host> أو اربط واتصل بسطر واحد عبر ssh <host> deskport key --raw | deskport connect -.",
+            "ko": "터미널(TUI) 연결: 데스크톱 터미널에서 deskport connect <호스트>를 실행하거나 ssh <호스트> deskport key --raw | deskport connect - 로 한 줄 연결할 수 있습니다.",
+            "pt": "Terminal (TUI) via SSH ou CLI: execute deskport connect <host> ou vincule e conecte em uma linha com ssh <host> deskport key --raw | deskport connect -.",
+            "es": "Terminal (TUI) por SSH o CLI: ejecuta deskport connect <equipo> o vincula y conecta en una línea con ssh <equipo> deskport key --raw | deskport connect -.",
+            "bo": "མཐའ་སྣེ (TUI) སྦྲེལ་མཐུད། གློག་ཀླད་མཐའ་སྣེར་ deskport connect <host> ཡང་ན་ ssh <host> deskport key --raw | deskport connect - འཁོར་སྐྱོད་བྱོས།",
+            "it": "Terminale (TUI) via SSH o CLI: esegui deskport connect <host> oppure associa e connetti in una riga con ssh <host> deskport key --raw | deskport connect -.",
+            "ru": "Терминал (TUI) по SSH или CLI: выполните deskport connect <хост> или подключитесь одной командой ssh <хост> deskport key --raw | deskport connect -.",
+            "id": "Terminal (TUI) lewat SSH atau CLI: jalankan deskport connect <host> atau tautkan dan sambungkan dalam satu baris dengan ssh <host> deskport key --raw | deskport connect -.",
+            "tr": "SSH veya CLI üzerinden Terminal (TUI): deskport connect <host> çalıştırın veya ssh <host> deskport key --raw | deskport connect - ile tek satırda bağlanın.",
+            "vi": "Terminal (TUI) qua SSH hoặc CLI: chạy deskport connect <máy> hoặc liên kết và kết nối một dòng bằng ssh <máy> deskport key --raw | deskport connect -.",
+            "th": "เทอร์มินัล (TUI) ผ่าน SSH หรือ CLI: รัน deskport connect <host> หรือเชื่อมและต่อในบรรทัดเดียวด้วย ssh <host> deskport key --raw | deskport connect -",
+            "nl": "Terminal (TUI) via SSH of CLI: voer deskport connect <host> uit, of koppel en verbind in één regel met ssh <host> deskport key --raw | deskport connect -.",
+            "pl": "Terminal (TUI) przez SSH lub CLI: uruchom deskport connect <host> lub połącz jedną komendą ssh <host> deskport key --raw | deskport connect -.",
+            "uk": "Термінал (TUI) через SSH або CLI: запустіть deskport connect <хост> або прив'яжіть і підключіться одним рядком: ssh <хост> deskport key --raw | deskport connect -.",
+            "hi": "SSH या CLI पर टर्मिनल (TUI): deskport connect <host> चलाएँ, या एक पंक्ति में ssh <host> deskport key --raw | deskport connect - से जुड़ें।",
+            "ms": "Terminal (TUI) melalui SSH atau CLI: jalankan deskport connect <hos> atau paut dan sambung dalam satu baris dengan ssh <hos> deskport key --raw | deskport connect -."
+          }
+        },
+        {
+          "text": {
+            "en": "In TUI mode, pick a renderer with --renderer auto|kitty|sixel|halfblock and add --data-saver on slow links. Press Ctrl+] Ctrl+] to quit, Ctrl+] s for Data saver, Ctrl+] m to mute, and Ctrl+] r to refresh.",
+            "zh-Hans": "TUI 支持 --renderer auto|kitty|sixel|halfblock 图形后端，弱网可加 --data-saver；终端内按 Ctrl+] Ctrl+] 断开退出，Ctrl+] s 切换省流，Ctrl+] m 静音，Ctrl+] r 刷新画面。",
+            "zh-Hant": "TUI 支援 --renderer auto|kitty|sixel|halfblock 圖形後端，弱網可加 --data-saver；終端機內按 Ctrl+] Ctrl+] 斷線離開，Ctrl+] s 切換省流，Ctrl+] m 靜音，Ctrl+] r 重新整理畫面。",
+            "ja": "TUI では --renderer auto|kitty|sixel|halfblock と --data-saver を指定できます。Ctrl+] Ctrl+] で終了、Ctrl+] s でデータ節約、Ctrl+] m でミュート、Ctrl+] r で再描画します。",
+            "fr": "En mode TUI, choisissez --renderer auto|kitty|sixel|halfblock et --data-saver sur lien lent. Ctrl+] Ctrl+] quitte, Ctrl+] s active l'économiseur, Ctrl+] m coupe le son et Ctrl+] r actualise.",
+            "de": "Im TUI-Modus wähle --renderer auto|kitty|sixel|halfblock und --data-saver bei langsamer Leitung. Ctrl+] Ctrl+] trennt, Ctrl+] s schaltet Datensparen, Ctrl+] m stumm und Ctrl+] r aktualisiert.",
+            "ar": "في وضع TUI اختر --renderer auto|kitty|sixel|halfblock وأضف --data-saver للروابط البطيئة. اضغط Ctrl+] Ctrl+] للخروج، وCtrl+] s لتوفير البيانات، وCtrl+] m للكتم، وCtrl+] r للتحديث.",
+            "ko": "TUI에서 --renderer auto|kitty|sixel|halfblock 및 --data-saver를 지정할 수 있습니다. Ctrl+] Ctrl+] 종료, Ctrl+] s 데이터 절약, Ctrl+] m 음소거, Ctrl+] r 새로고침.",
+            "pt": "No modo TUI, use --renderer auto|kitty|sixel|halfblock e --data-saver em redes lentas. Ctrl+] Ctrl+] sai, Ctrl+] s alterna economia de dados, Ctrl+] m silencia e Ctrl+] r atualiza.",
+            "es": "En TUI elige --renderer auto|kitty|sixel|halfblock y añade --data-saver en redes lentas. Ctrl+] Ctrl+] sale, Ctrl+] s alterna ahorro, Ctrl+] m silencia y Ctrl+] r actualiza.",
+            "bo": "TUI ནང་ --renderer auto|kitty|sixel|halfblock དང་ --data-saver འདེམས་ཐུབ། Ctrl+] Ctrl+] ཕྱིར་འཐོན། Ctrl+] s གྲོན་ཆུང་། Ctrl+] m སྒྲ་འགོག Ctrl+] r གསར་སྒྱུར།",
+            "it": "In TUI scegli --renderer auto|kitty|sixel|halfblock e aggiungi --data-saver su reti lente. Ctrl+] Ctrl+] esce, Ctrl+] s attiva risparmio dati, Ctrl+] m silenzia e Ctrl+] r aggiorna.",
+            "ru": "В TUI выберите --renderer auto|kitty|sixel|halfblock и добавьте --data-saver для слабых сетей. Ctrl+] Ctrl+] — выход, Ctrl+] s — экономия, Ctrl+] m — звук, Ctrl+] r — обновить.",
+            "id": "Di mode TUI pilih --renderer auto|kitty|sixel|halfblock dan tambah --data-saver di jaringan lambat. Ctrl+] Ctrl+] keluar, Ctrl+] s hemat data, Ctrl+] m bisukan, Ctrl+] r segarkan.",
+            "tr": "TUI modunda --renderer auto|kitty|sixel|halfblock ve yavaş ağlarda --data-saver kullanın. Ctrl+] Ctrl+] çıkar, Ctrl+] s veri tasarrufu, Ctrl+] m sessiz, Ctrl+] r yeniler.",
+            "vi": "Trong TUI chọn --renderer auto|kitty|sixel|halfblock và thêm --data-saver khi mạng chậm. Nhấn Ctrl+] Ctrl+] để thoát, Ctrl+] s tiết kiệm dữ liệu, Ctrl+] m tắt tiếng, Ctrl+] r làm mới.",
+            "th": "ในโหมด TUI เลือก --renderer auto|kitty|sixel|halfblock และเพิ่ม --data-saver บนเน็ตช้า กด Ctrl+] Ctrl+] ออก, Ctrl+] s ประหยัดข้อมูล, Ctrl+] m ปิดเสียง, Ctrl+] r รีเฟรช",
+            "nl": "Kies in TUI --renderer auto|kitty|sixel|halfblock en voeg --data-saver toe bij trage verbindingen. Ctrl+] Ctrl+] sluit af, Ctrl+] s databesparing, Ctrl+] m dempen, Ctrl+] r vernieuwen.",
+            "pl": "W TUI użyj --renderer auto|kitty|sixel|halfblock oraz --data-saver na wolnym łączu. Ctrl+] Ctrl+] kończy, Ctrl+] s oszczędzanie, Ctrl+] m wyciszenie, Ctrl+] r odświeżenie.",
+            "uk": "У TUI оберіть --renderer auto|kitty|sixel|halfblock і додайте --data-saver на повільній мережі. Ctrl+] Ctrl+] — вихід, Ctrl+] s — економія, Ctrl+] m — звук, Ctrl+] r — оновлення.",
+            "hi": "TUI में --renderer auto|kitty|sixel|halfblock और धीमे नेटवर्क पर --data-saver जोड़ें। Ctrl+] Ctrl+] बाहर निकलें, Ctrl+] s डेटा सेवर, Ctrl+] m म्यूट, Ctrl+] r रिफ़्रेश।",
+            "ms": "Dalam TUI pilih --renderer auto|kitty|sixel|halfblock dan tambah --data-saver pada talian perlahan. Ctrl+] Ctrl+] keluar, Ctrl+] s jimat data, Ctrl+] m bisu, Ctrl+] r segar semula."
           }
         }
       ]

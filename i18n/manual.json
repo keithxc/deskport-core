@@ -40,6 +40,9 @@
         },
         {
           "text": "DeskPort keeps saved devices and settings on this device. It does not require a DeskPort account."
+        },
+        {
+          "text": "Quick start: install DeskPort on your Mac, Windows, or Linux computer from github.com/keithxc/deskport/releases, open Sharing, and start sharing."
         }
       ]
     },
@@ -61,6 +64,12 @@
         },
         {
           "text": "Hide the DeskPort window to keep sharing in the background. Use Stop sharing when this computer should no longer accept desktop connections."
+        },
+        {
+          "text": "Linux setup: on KDE Wayland, GNOME, Hyprland, or X11, run deskport doctor to check session prerequisites, and allow TCP 48984, 48989, 48991, 48992, 49010 and UDP 48998–49000, 49002 through the firewall."
+        },
+        {
+          "text": "Windows setup: run Setup (or extract the portable ZIP), allow DeskPort on private networks in Windows Firewall, and install the bundled virtual display driver when prompted so the remote screen fits your device."
         }
       ]
     },
@@ -130,6 +139,9 @@
         },
         {
           "text": "Use Reconnect in the device menu if a session needs a fresh connection or to apply saved streaming settings."
+        },
+        {
+          "text": "Use the PC system tray menu or global shortcut (Meta+') to recall a hidden desktop, switch between connected sessions, or switch Standard, Game, and Data saver mode across all open sessions."
         }
       ]
     },
@@ -247,6 +259,9 @@
         },
         {
           "text": "Sound options include muting when DeskPort loses focus and also playing audio on the host. If sound is missing, check the device's Sound switch, focus mute and both computers' audio outputs."
+        },
+        {
+          "text": "Switch between Standard (adaptive quality and smooth pacing), Game (full frame rate and lowest input latency), and Data saver (1x desktop, up to 8 fps, audio muted, sharp still text) from the top bar or Settings."
         }
       ]
     },
@@ -265,6 +280,18 @@
         },
         {
           "text": "Remember this browser for 7 days skips later code prompts on that browser. Remove a paired browser from Sharing to revoke it. Keep the authenticator QR private; resetting its secret invalidates existing authenticators."
+        }
+      ]
+    },
+    {
+      "id": "terminal",
+      "title": "Connect from a terminal (TUI)",
+      "steps": [
+        {
+          "text": "Terminal (TUI) over SSH or CLI: run deskport connect <host> from a desktop terminal, or bind and connect in one line via ssh <host> deskport key --raw | deskport connect -."
+        },
+        {
+          "text": "In TUI mode, pick a renderer with --renderer auto|kitty|sixel|halfblock and add --data-saver on slow links. Press Ctrl+] Ctrl+] to quit, Ctrl+] s for Data saver, Ctrl+] m to mute, and Ctrl+] r to refresh."
         }
       ]
     },
