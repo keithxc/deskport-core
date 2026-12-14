@@ -80,6 +80,7 @@ def main():
 
     native = ['#include "deskport/workspace.h"', '#include "deskport/stream_budget.h"',
               '#include "deskport/session.h"', '#include "deskport/input.h"',
+              '#include "deskport/icons.h"',
               '#include <assert.h>', '#include <float.h>', '#include <string.h>', 'int main(void) {']
     for case in cases['workspace']:
         entry, values = case['entry'], case['args']
@@ -96,7 +97,8 @@ def main():
     for case in cases['arithmeticAndSession']:
         call = case['fn'] + '(' + ', '.join(map(literal, case['args'])) + ')'
         native.append(f'/* {case["id"]} */ assert({call} == {literal(case["expect"])});')
-    java = ['import com.deskport.core.DPContracts;', 'public class TestExpansion { public static void main(String[] args) {']
+    java = ['import com.deskport.core.DPContracts;', 'import com.deskport.core.DPIcons;',
+            'public class TestExpansion { public static void main(String[] args) {']
     for case in cases['typedPredicates']:
         name, values = case['fn'], case['args']
         native.append(f'assert(dp_contract_{name}(' + ', '.join(map(literal, values)) + f') == {int(case["expect"])});')
@@ -124,6 +126,11 @@ def main():
         'assert(dp_workspace_equal((DPWorkspace){0,0,0}, (DPWorkspace){0,0,0}));',
         'assert(!dp_workspace_equal((DPWorkspace){1920,1200,1}, (DPWorkspace){1920,1200,2}));',
         'assert(!dp_workspace_equal((DPWorkspace){1920,1200,1}, (DPWorkspace){1920,1080,1}));',
+        'assert(DP_ICON_COUNT == 92);',
+        'assert(dp_icon_lookup(-1).op_count == 0 && dp_icon_lookup(DP_ICON_COUNT).op_count == 0);',
+        'assert(dp_icon_name(-1) == NULL && dp_icon_by_name("nonexistent") == -1);',
+        'assert(dp_icon_by_name("settings") == DP_ICON_SETTINGS && dp_icon_by_name("leaf") == DP_ICON_LEAF);',
+        '{ int ii; for (ii = 0; ii < DP_ICON_COUNT; ++ii) { DPIconData d = dp_icon_lookup(ii); assert(d.ops && d.op_count > 0 && d.coords && d.coord_count > 0); assert(dp_icon_by_name(dp_icon_name(ii)) == ii); } }',
         'return 0; }',
     ]
     java += ['assert DPContracts.MESSAGE_SESSION_STATUS.equals("session-status");',
@@ -131,7 +138,11 @@ def main():
              'assert DPContracts.MOD_LEFT_CONTROL == 1 && DPContracts.MOD_RIGHT_CONTROL == 16;',
              'assert DPContracts.BITRATE_MAX_FPS == 120;',
              'assert DPContracts.HID_KEY_NON_US_BACKSLASH == 0x64 && DPContracts.HID_KEY_INTERNATIONAL_3 == 0x89;',
-             'assert DPContracts.VK_OEM_102 == 0xe2;', '}}']
+             'assert DPContracts.VK_OEM_102 == 0xe2;',
+             'assert DPIcons.COUNT == 92 && DPIcons.ops(-1).length == 0 && DPIcons.coords(DPIcons.COUNT).length == 0;',
+             'assert DPIcons.byName("settings") == DPIcons.SETTINGS && DPIcons.byName("leaf") == DPIcons.LEAF;',
+             'for (int ii = 0; ii < DPIcons.COUNT; ii++) { assert DPIcons.ops(ii).length > 0 && DPIcons.coords(ii).length > 0 && DPIcons.byName(DPIcons.name(ii)) == ii; }',
+             '}}']
     # The default consumer keeps every old public alias and its numeric value.
     constants = json.loads((ROOT / 'catalog.json').read_text())['inputVocabulary']['constants']
     for name, value in constants.items():
@@ -173,7 +184,8 @@ def main():
         if args.java:
             source = work / 'TestExpansion.java'
             source.write_text('\n'.join(java) + '\n')
-            subprocess.run(['javac', '-d', str(work), str(ROOT / 'java/com/deskport/core/DPContracts.java'), str(source)], check=True)
+            subprocess.run(['javac', '-d', str(work), str(ROOT / 'java/com/deskport/core/DPContracts.java'),
+                            str(ROOT / 'java/com/deskport/core/DPIcons.java'), str(source)], check=True)
             subprocess.run(['java', '-ea', '-cp', str(work), 'TestExpansion'], check=True, timeout=20)
     report = {'schema': 1, 'status': 'passed', 'nativeLanguages': [x[1] + (' Objective-C' if x[0] == 'm' else '') for x in languages],
               'localNamespace': {'fakeWireEnums': True, 'allHeaders': True, 'optOut': True, 'legacyAliases': True,

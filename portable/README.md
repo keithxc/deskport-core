@@ -70,3 +70,14 @@ defined before the first portable include. HID/WinVK and modifier constants rema
 available with aliases disabled. The expansion tests compile an actual synthetic
 wire-enum consumer in C/C++ alongside the default compatibility consumer; see
 [API.md](API.md) for the entry-header pattern and Java compatibility members.
+
+## Shared Lucide vector icons
+
+`icons.json` stores the canonical 24×24 stroke-based UI icon table sourced from
+[Lucide Icons](https://lucide.dev) (ISC License; portions derived from Feather
+Icons under the MIT License — full text in [icons/LICENSE](icons/LICENSE)).
+`generate.py` emits `include/deskport/icons.h` (pure C11/C++11/Objective-C
+fixed-point 1/256 vector bytecode) and `java/com/deskport/core/DPIcons.java`
+(pure Java) alongside the catalog headers so Desktop, Apple, Android, and
+Browser clients render identical UI iconography. Brand marks and OS logos remain
+separate from this UI icon catalog.
