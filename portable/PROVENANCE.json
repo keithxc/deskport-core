@@ -222,8 +222,8 @@
       "keys": [
         "Show steps",
         "Hide steps",
-        "Connecting to desktop\u2026",
-        "Waiting for desktop video\u2026",
+        "Connecting to desktop…",
+        "Waiting for desktop video…",
         "RTSP handshake",
         "Control connection",
         "Starting %@...",
@@ -234,10 +234,10 @@
         "Could not connect the control stream. Check the computer's firewall and local network, then try again.",
         "Could not open the media sockets. Check the computer's firewall and local network, then try again.",
         "No video received from host.",
-        "Media did not connect. Check the computer\u2019s firewall and local network, then try again.",
-        "Video packets: %u \u00b7 invalid: %u\nReceive errors: %u \u00b7 ping failures: %u\nIDR requests: %u \u00b7 failed: %u",
+        "Media did not connect. Check the computer’s firewall and local network, then try again.",
+        "Video packets: %u · invalid: %u\nReceive errors: %u · ping failures: %u\nIDR requests: %u · failed: %u",
         "The stream disconnected. Reconnect to try again.",
-        "Dropped: %u \u00b7 FEC recovered: %u",
+        "Dropped: %u · FEC recovered: %u",
         "RTT: %u ms"
       ]
     },
@@ -267,7 +267,7 @@
         "Game",
         "Adaptive quality and smooth frame pacing",
         "Continuous frame rate and lowest input latency",
-        "1x desktop, \u22648 fps, audio muted",
+        "1x desktop, ≤8 fps, audio muted",
         "Gamepad",
         "Portrait gamepad",
         "Virtual gamepad",
@@ -352,5 +352,30 @@
     ],
     "compatibility": "Additive MIT/ISC icon catalog and generated headers only; all existing portable contracts, catalog constants, and UI strings are unchanged.",
     "iconCount": 92
+  },
+  "autoMaximizeRemoteWindowsFollowup": {
+    "date": "2026-12-16",
+    "baselineCore": "9cbfc2f",
+    "scope": "2 additive client-global auto-maximize remote windows UI keys in the existing 22-locale portable content registry.",
+    "authorizedProductInput": {
+      "name": "Original English product text for the client-global auto-maximize remote windows setting",
+      "keys": [
+        "Auto-maximize remote windows",
+        "Automatically maximize open and new windows on macOS and Windows computers. Does not affect Linux desktops."
+      ]
+    },
+    "newKeys": 2,
+    "locales": 22,
+    "method": "Original machine translations authored directly from original English public product text under portable/LICENSE (MIT).",
+    "legacyTranslationsConsulted": false,
+    "nativeSpeakerReview": "pending",
+    "files": [
+      {
+        "path": "portable/content/ui.json",
+        "beforeSha256": "ad1c09045ed262d0dd4b072e7f3a853fe53a6770f21fe9d15b9214d57f5f30ae",
+        "afterSha256": "891b3dbb143f6b59f345980725a698ffbf02fe5055aa7604f8553991b96ed5d2"
+      }
+    ],
+    "compatibility": "All historical UI keys, locale ordering and translated values preserved."
   }
 }

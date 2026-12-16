@@ -60,7 +60,7 @@ for description in metadata.values():
             assert message['source'] in records, message['source']
 # These are wire/storage identifiers, not localizable UI text. Exact English
 # UI labels such as "Connect" are separate from lowercase protocol messages.
-for identifier in ('hello','displayPolicy','videoRate','video-rate','video-pause',
+for identifier in ('hello','displayPolicy','autoMaximize','videoRate','video-rate','video-pause',
                    'sessionTakeover','pairing-invite','saver','requestedBitrate',
                    'desktopTuning','main-mirror','main-only','extended'):
     assert identifier not in rows, identifier

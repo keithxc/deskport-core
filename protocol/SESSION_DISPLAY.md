@@ -55,3 +55,26 @@ not permission to change the requested policy to another policy or resize an
 unverified capture target. Unsupported policies and invalid requests still fail
 before mutation. Native adapters may implement this recovery independently; older
 adapters can still reject pending recovery until upgraded.
+
+## Optional automatic window maximization — 2026-12-16
+
+`hello.meta.autoMaximize = 1` advertises best-effort automatic maximization of
+ordinary resizable windows on the remote workspace during an active lease.
+macOS and Windows hosts may advertise this capability; Linux hosts omit it and
+leave window layout to the desktop environment or window manager.
+
+When the host advertises `autoMaximize = 1`, a supporting client may include a
+boolean `autoMaximize` field in `display-resize` requests. Omission means
+`false` for legacy compatibility. Non-boolean values are rejected before
+changing display state. Unlike `displayPolicy`, clients may toggle
+`autoMaximize` on subsequent resize requests within the same lease, and absence
+of `hello.meta.autoMaximize` is non-fatal: clients simply omit `autoMaximize`
+and connect normally.
+
+The preference is stored as a client-global setting: off by default on desktop
+clients and on by default on iOS/iPadOS and Android clients. Native host
+adapters maximize only ordinary, resizable windows on the active remote display
+on session start, display resize/orientation change, and new window creation,
+without overriding subsequent manual user resizes or entering native macOS
+full-screen Spaces. Best-effort restoration of pre-session window geometry runs
+when the lease ends (not during transient display parking).

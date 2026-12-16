@@ -207,6 +207,66 @@
         "displayPolicy": true
       },
       "accepted": false
+    },
+    {
+      "name": "auto-maximize-on",
+      "message": {
+        "type": "display-resize",
+        "seq": 1,
+        "width": 1920,
+        "height": 1080,
+        "scale": 2,
+        "autoMaximize": true
+      },
+      "accepted": true
+    },
+    {
+      "name": "auto-maximize-off",
+      "message": {
+        "type": "display-resize",
+        "seq": 1,
+        "width": 1920,
+        "height": 1080,
+        "scale": 2,
+        "autoMaximize": false
+      },
+      "accepted": true
+    },
+    {
+      "name": "auto-maximize-string",
+      "message": {
+        "type": "display-resize",
+        "seq": 1,
+        "width": 1920,
+        "height": 1080,
+        "scale": 2,
+        "autoMaximize": "true"
+      },
+      "accepted": false
+    },
+    {
+      "name": "auto-maximize-number",
+      "message": {
+        "type": "display-resize",
+        "seq": 1,
+        "width": 1920,
+        "height": 1080,
+        "scale": 2,
+        "autoMaximize": 1
+      },
+      "accepted": false
+    },
+    {
+      "name": "auto-maximize-null",
+      "message": {
+        "type": "display-resize",
+        "seq": 1,
+        "width": 1920,
+        "height": 1080,
+        "scale": 2,
+        "autoMaximize": null
+      },
+      "accepted": false
     }
   ],
   "results": [

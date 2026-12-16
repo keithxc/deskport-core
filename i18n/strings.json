@@ -40870,5 +40870,70 @@
       "android": false
     },
     "_manual": true
+  },
+  "Auto-maximize remote windows": {
+    "en": "Auto-maximize remote windows",
+    "zh-Hans": "自动最大化远程窗口",
+    "zh-Hant": "自動最大化遠端視窗",
+    "ja": "リモートウィンドウを自動最大化",
+    "fr": "Agrandir automatiquement les fenêtres distantes",
+    "de": "Entfernte Fenster automatisch maximieren",
+    "ar": "تكبير النوافذ البعيدة تلقائيًا",
+    "ko": "원격 창 자동 최대화",
+    "pt": "Maximizar janelas remotas automaticamente",
+    "es": "Maximizar automáticamente las ventanas remotas",
+    "bo": "རྒྱང་རིང་སྒེའུ་ཁུང་རང་འགུལ་གྱིས་ཆེ་ཤོས་སུ་བཟོ།",
+    "it": "Ingrandisci automaticamente le finestre remote",
+    "ru": "Автоматически разворачивать удалённые окна",
+    "id": "Maksimalkan jendela jarak jauh secara otomatis",
+    "tr": "Uzak pencereleri otomatik olarak büyüt",
+    "vi": "Tự động phóng to cửa sổ từ xa",
+    "th": "ขยายหน้าต่างระยะไกลอัตโนมัติ",
+    "nl": "Externe vensters automatisch maximaliseren",
+    "pl": "Automatycznie maksymalizuj zdalne okna",
+    "uk": "Автоматично розгортати віддалені вікна",
+    "hi": "रिमोट विंडो को अपने आप बड़ा करें",
+    "ms": "Maksimumkan tetingkap jauh secara automatik",
+    "_platforms": {
+      "desktop": [
+        "SettingsHome"
+      ],
+      "apple": true,
+      "android": true
+    },
+    "_web": [
+      "Browser"
+    ]
+  },
+  "Automatically maximize open and new windows on macOS and Windows computers. Does not affect Linux desktops.": {
+    "en": "Automatically maximize open and new windows on macOS and Windows computers. Does not affect Linux desktops.",
+    "zh-Hans": "在 macOS 和 Windows 电脑上自动最大化已打开和新打开的窗口。不影响 Linux 桌面。",
+    "zh-Hant": "在 macOS 與 Windows 電腦上自動最大化已開啟與新開啟的視窗。不影響 Linux 桌面。",
+    "ja": "macOS や Windows コンピューターで開いているウィンドウと新しいウィンドウを自動的に最大化します。Linux デスクトップには影響しません。",
+    "fr": "Agrandit automatiquement les fenêtres ouvertes et nouvelles sur les ordinateurs macOS et Windows. Sans effet sur les bureaux Linux.",
+    "de": "Maximiert geöffnete und neue Fenster auf macOS- und Windows-Computern automatisch. Hat keine Auswirkung auf Linux-Desktops.",
+    "ar": "يكبّر النوافذ المفتوحة والجديدة تلقائيًا على أجهزة macOS وWindows. لا يؤثر على أسطح مكتب Linux.",
+    "ko": "macOS 및 Windows 컴퓨터에서 열려 있는 창과 새 창을 자동으로 최대화합니다. Linux 데스크톱에는 영향을 주지 않습니다.",
+    "pt": "Maximiza automaticamente janelas abertas e novas em computadores macOS e Windows. Não afeta desktops Linux.",
+    "es": "Maximiza automáticamente las ventanas abiertas y nuevas en computadoras macOS y Windows. No afecta a los escritorios Linux.",
+    "bo": "macOS དང་ Windows གློག་ཀླད་ཐོག་གི་ཁ་ཕྱེ་བའི་སྒེའུ་ཁུང་དང་སྒེའུ་ཁུང་གསར་པ་རང་འགུལ་གྱིས་ཆེ་ཤོས་སུ་བཟོ། Linux ཅོག་ངོས་ལ་ཤུགས་རྐྱེན་མེད།",
+    "it": "Ingrandisce automaticamente le finestre aperte e nuove sui computer macOS e Windows. Non influisce sui desktop Linux.",
+    "ru": "Автоматически разворачивает открытые и новые окна на компьютерах macOS и Windows. Не влияет на рабочие столы Linux.",
+    "id": "Secara otomatis memaksimalkan jendela yang terbuka dan jendela baru di komputer macOS dan Windows. Tidak memengaruhi desktop Linux.",
+    "tr": "macOS ve Windows bilgisayarlarda açık ve yeni pencereleri otomatik olarak büyütür. Linux masaüstlerini etkilemez.",
+    "vi": "Tự động phóng to các cửa sổ đang mở và cửa sổ mới trên máy tính macOS và Windows. Không ảnh hưởng đến màn hình Linux.",
+    "th": "ขยายหน้าต่างที่เปิดอยู่และหน้าต่างใหม่โดยอัตโนมัติบนคอมพิวเตอร์ macOS และ Windows ไม่มีผลกับเดสก์ท็อป Linux",
+    "nl": "Maximaliseert geopende en nieuwe vensters automatisch op macOS- en Windows-computers. Heeft geen invloed op Linux-bureaubladen.",
+    "pl": "Automatycznie maksymalizuje otwarte i nowe okna na komputerach macOS i Windows. Nie wpływa na pulpity Linux.",
+    "uk": "Автоматично розгортає відкриті й нові вікна на комп'ютерах macOS і Windows. Не впливає на робочі столи Linux.",
+    "hi": "macOS और Windows कंप्यूटर पर खुली और नई विंडो को अपने आप बड़ा करता है। Linux डेस्कटॉप पर इसका प्रभाव नहीं पड़ता।",
+    "ms": "Memaksimumkan tetingkap terbuka dan baharu secara automatik pada komputer macOS dan Windows. Tidak menjejaskan desktop Linux.",
+    "_platforms": {
+      "desktop": [
+        "SettingsHome"
+      ],
+      "apple": true,
+      "android": true
+    }
   }
 }

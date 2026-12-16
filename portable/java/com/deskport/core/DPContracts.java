@@ -39,6 +39,8 @@ public final class DPContracts {
     public static final int CAP_VIDEO_RATE_VERSION = 1;
     public static final String CAP_CLIENT_WINDOW = "clientWindow";
     public static final int CAP_CLIENT_WINDOW_VERSION = 1;
+    public static final String CAP_AUTO_MAXIMIZE = "autoMaximize";
+    public static final int CAP_AUTO_MAXIMIZE_VERSION = 1;
     public static final int CONTROL_FRAME_MAX_BYTES = 32768;
     public static final int WIDTH_MIN = 640;
     public static final int WIDTH_MAX = 7680;

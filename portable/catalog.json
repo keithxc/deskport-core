@@ -71,6 +71,8 @@
       "CAP_VIDEO_RATE_VERSION": 1,
       "CAP_CLIENT_WINDOW": "clientWindow",
       "CAP_CLIENT_WINDOW_VERSION": 1,
+      "CAP_AUTO_MAXIMIZE": "autoMaximize",
+      "CAP_AUTO_MAXIMIZE_VERSION": 1,
       "CONTROL_FRAME_MAX_BYTES": 32768,
       "WIDTH_MIN": 640,
       "WIDTH_MAX": 7680,
