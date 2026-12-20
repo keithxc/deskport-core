@@ -7305,6 +7305,414 @@
       "attributes": {},
       "elements": [],
       "translationType": null
+    },
+    "dd5615b0bda39d99": {
+      "source": "Add",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "2a9abde3eb14f210": {
+      "source": "Built-in Tailscale",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "7f0e9e837643145b": {
+      "source": "Enable built-in Tailscale",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "58720de54429f804": {
+      "source": "Runs an app-scoped Tailscale node without using the system VPN slot. Automatically pauses when OS-level Tailscale VPN is active.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "9b54ea70254f63b8": {
+      "source": "Status",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "147f58f8b36b35b9": {
+      "source": "System Tailscale",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "1bc8c652936cdcc1": {
+      "source": "System VPN",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "c87f6a9b33b6dffb": {
+      "source": "System VPN (%1)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "7adb7d9a84bf04a0": {
+      "source": "Sign in required",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "335575d6a75df37b": {
+      "source": "Approval pending",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "05c0f00af68471cc": {
+      "source": "Error",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "23d6bee7909dc117": {
+      "source": "Not detected",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "b4da03912d1f9ff0": {
+      "source": "Active",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "ceda33807d2ddac2": {
+      "source": "Active (%1)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "7ac86cfe1d4c58ae": {
+      "source": "Active (%1 · %2)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "38e15e11e50f8a49": {
+      "source": "System Tailscale VPN is already active; built-in node is automatically paused.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "9fef27be2d211dec": {
+      "source": "Tailscale IP",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "b02c228cd37df373": {
+      "source": "Copy",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "08f85a06a969ab9c": {
+      "source": "Copy IP address",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "d83c3e7b0d56b85f": {
+      "source": "IP address copied to clipboard.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "99f433dd2c18c698": {
+      "source": "Open sign-in page",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "dc5611e649a05801": {
+      "source": "Complete sign-in in your browser or copy the URL for Headscale approval.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "1e7a557df7eb1054": {
+      "source": "Copy sign-in URL",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "609bfeb2ccb09e0b": {
+      "source": "Sign-in URL copied to clipboard.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "bfb329673337f1dc": {
+      "source": "Configuration",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "32f032c5fc05d7b8": {
+      "source": "Control server",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "2decd9a4d262bc1d": {
+      "source": "Tailscale (Default)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "a5c41389a09c4e18": {
+      "source": "Leave empty for official Tailscale, or enter your Headscale server URL (https://…).",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "a3b7ed0a23178e70": {
+      "source": "Enter a valid http:// or https:// URL, or leave empty for official Tailscale.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "2238dab0e04bb97b": {
+      "source": "Hostname shown to your tailnet.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "147906c150eacceb": {
+      "source": "Enter a device name.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "0552573626c4e512": {
+      "source": "Settings saved.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "d01084818bed2dba": {
+      "source": "Pre-auth key",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "b3ff5fe36151c56f": {
+      "source": "Sign in with pre-auth key",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "74e9cf7761ff892b": {
+      "source": "Register immediately using a Tailscale or Headscale auth key.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "bd1817a871137b57": {
+      "source": "Paste a one-time Tailscale or Headscale pre-auth key.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "3b4dea8a05c9a669": {
+      "source": "tskey-auth-… or Headscale key",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "1a29235c5cfa2e97": {
+      "source": "Enter an auth key.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "a5e66b8491bd0e8c": {
+      "source": "Sign in",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "0e670d9bb4af38ee": {
+      "source": "Refresh status",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "0c283011540ad004": {
+      "source": "Sign out",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "ad7bae9800803206": {
+      "source": "Sign out & reset node",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "94031e97d10fed02": {
+      "source": "Sign out of Tailscale?",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "8b281f4b84da6c23": {
+      "source": "Removes this app's saved Tailscale node identity from this device.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "1fb2aa6eceef821e": {
+      "source": "Tailnet devices",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "0aee89364f9dd34d": {
+      "source": "Tailnet devices (%1)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "255bb79e6988d246": {
+      "source": "No other devices found on your tailnet yet.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "90043bd2f203242a": {
+      "source": "Online · Direct",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "366574388bf323c7": {
+      "source": "Online · DERP (%1)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "d97f1af3e08b2072": {
+      "source": "Add to DeskPort Devices",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "8969ba1c840f48ec": {
+      "source": "Test connection (Ping)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "f6f8904d111c726e": {
+      "source": "Ping",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "72436b20e5df730e": {
+      "source": "Testing connection…",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "b1dcf77239a838d1": {
+      "source": "Direct P2P",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "7f2eb839aa1b2a88": {
+      "source": "Direct P2P (%1)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "2960657a5fbc817b": {
+      "source": "DERP relay",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "d88ba1b4096c3676": {
+      "source": "DERP relay (%1)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "a3a44a601cda54dc": {
+      "source": "Ping failed.",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "bcb11c7b701d5b08": {
+      "source": "RTT: %1 ms",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "2d0004ef09a8571c": {
+      "source": "Route",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "944c5730aa26a084": {
+      "source": "Direct",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "78163757d44fe50e": {
+      "source": "Tailscale",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "ecc5564044c4a46f": {
+      "source": "Tailscale Direct",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "084125997d3964fb": {
+      "source": "Tailscale Relay (%1)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "3a3e71469005ec43": {
+      "source": "System Tailscale Direct",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "158cee9586a062b2": {
+      "source": "System Tailscale Relay (%1)",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "848f5d0bfe8280d3": {
+      "source": "System Tailscale VPN",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
+    },
+    "dbc679774bbedaad": {
+      "source": "Tailscale Offline",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
     }
   },
   "catalogs": {
@@ -7675,7 +8083,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -7691,6 +8101,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -8055,7 +8560,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -8099,6 +8606,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -8698,7 +9300,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -9128,7 +9732,8 @@
             "6e97ec9c35d3948f",
             "822dc69b6fe4b5be",
             "074d3020aaaf038c",
-            "15f4a98eaa5b6ec1"
+            "15f4a98eaa5b6ec1",
+            "2d0004ef09a8571c"
           ]
         },
         {
@@ -9156,6 +9761,95 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
           ]
         }
       ]
@@ -9519,7 +10213,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -9557,6 +10253,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -10156,7 +10947,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -10586,7 +11379,8 @@
             "6e97ec9c35d3948f",
             "822dc69b6fe4b5be",
             "074d3020aaaf038c",
-            "15f4a98eaa5b6ec1"
+            "15f4a98eaa5b6ec1",
+            "2d0004ef09a8571c"
           ]
         },
         {
@@ -10614,6 +11408,95 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
           ]
         }
       ]
@@ -10992,7 +11875,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -11008,6 +11893,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -11618,7 +12598,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -12051,7 +13033,8 @@
             "6e97ec9c35d3948f",
             "822dc69b6fe4b5be",
             "074d3020aaaf038c",
-            "15f4a98eaa5b6ec1"
+            "15f4a98eaa5b6ec1",
+            "2d0004ef09a8571c"
           ]
         },
         {
@@ -12079,6 +13062,95 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
           ]
         }
       ]
@@ -12450,7 +13522,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -12466,6 +13540,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -12844,7 +14013,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -12860,6 +14031,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -13224,7 +14490,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -13268,6 +14536,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -13632,7 +14995,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -13676,6 +15041,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -14277,7 +15737,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -14711,7 +16173,8 @@
             "6e97ec9c35d3948f",
             "822dc69b6fe4b5be",
             "074d3020aaaf038c",
-            "15f4a98eaa5b6ec1"
+            "15f4a98eaa5b6ec1",
+            "2d0004ef09a8571c"
           ]
         },
         {
@@ -14739,6 +16202,95 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
           ]
         }
       ]
@@ -15338,7 +16890,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -15768,7 +17322,8 @@
             "6e97ec9c35d3948f",
             "822dc69b6fe4b5be",
             "074d3020aaaf038c",
-            "15f4a98eaa5b6ec1"
+            "15f4a98eaa5b6ec1",
+            "2d0004ef09a8571c"
           ]
         },
         {
@@ -15796,6 +17351,95 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
           ]
         }
       ]
@@ -16180,7 +17824,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -16196,6 +17842,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -16559,7 +18300,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -16597,6 +18340,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -16961,7 +18799,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -17005,6 +18845,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -17369,7 +19304,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -17413,6 +19350,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -17777,7 +19809,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -17815,6 +19849,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -18199,7 +20328,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -18215,6 +20346,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -18579,7 +20805,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -18623,6 +20851,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -18987,7 +21310,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -19031,6 +21356,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -19393,7 +21813,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -19437,6 +21859,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -19801,7 +22318,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -19845,6 +22364,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -20230,7 +22844,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -20246,6 +22862,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -20610,7 +23321,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -20654,6 +23367,101 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
+          ]
+        },
+        {
+          "name": "DevicePanel",
+          "messages": [
+            "2d0004ef09a8571c"
           ]
         }
       ]
@@ -21264,7 +24072,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -21724,7 +24534,8 @@
             "6e97ec9c35d3948f",
             "822dc69b6fe4b5be",
             "074d3020aaaf038c",
-            "15f4a98eaa5b6ec1"
+            "15f4a98eaa5b6ec1",
+            "2d0004ef09a8571c"
           ]
         },
         {
@@ -21770,6 +24581,95 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
           ]
         }
       ]
@@ -22376,7 +25276,9 @@
             "7d4b9eb747ed0e01",
             "6e840d837091608d",
             "31cb9ec062b15aaf",
-            "58b764cec3665863"
+            "58b764cec3665863",
+            "7c0ef3be633d6416",
+            "2a9abde3eb14f210"
           ]
         },
         {
@@ -22836,7 +25738,8 @@
             "6e97ec9c35d3948f",
             "822dc69b6fe4b5be",
             "074d3020aaaf038c",
-            "15f4a98eaa5b6ec1"
+            "15f4a98eaa5b6ec1",
+            "2d0004ef09a8571c"
           ]
         },
         {
@@ -22882,6 +25785,95 @@
             "cff71a52d9ff0a96",
             "7aee7fd477f24735",
             "b5fe768591974d9f"
+          ]
+        },
+        {
+          "name": "TailscaleManager",
+          "messages": [
+            "a9e960bd7af5d2c1",
+            "69140d877d4bfd3d",
+            "31457713b3d2564a",
+            "7c0ef3be633d6416",
+            "28e23d04c269b0cf",
+            "d5bda5f863803281",
+            "1bc8c652936cdcc1",
+            "c87f6a9b33b6dffb",
+            "7adb7d9a84bf04a0",
+            "335575d6a75df37b",
+            "05c0f00af68471cc",
+            "23d6bee7909dc117",
+            "b4da03912d1f9ff0",
+            "ceda33807d2ddac2",
+            "7ac86cfe1d4c58ae",
+            "90043bd2f203242a",
+            "366574388bf323c7",
+            "b1dcf77239a838d1",
+            "7f2eb839aa1b2a88",
+            "2960657a5fbc817b",
+            "d88ba1b4096c3676",
+            "a3a44a601cda54dc",
+            "bcb11c7b701d5b08",
+            "944c5730aa26a084",
+            "78163757d44fe50e",
+            "ecc5564044c4a46f",
+            "084125997d3964fb",
+            "3a3e71469005ec43",
+            "158cee9586a062b2",
+            "848f5d0bfe8280d3",
+            "dbc679774bbedaad"
+          ]
+        },
+        {
+          "name": "TailscaleDialog",
+          "messages": [
+            "b33a448cfbf9dbcb",
+            "29482b515793fce1",
+            "dd5615b0bda39d99",
+            "7c0ef3be633d6416",
+            "0835297402b147bf",
+            "96f83362302fc77d",
+            "2a9abde3eb14f210",
+            "7f0e9e837643145b",
+            "58720de54429f804",
+            "9b54ea70254f63b8",
+            "147f58f8b36b35b9",
+            "23d6bee7909dc117",
+            "38e15e11e50f8a49",
+            "9fef27be2d211dec",
+            "b02c228cd37df373",
+            "08f85a06a969ab9c",
+            "d83c3e7b0d56b85f",
+            "99f433dd2c18c698",
+            "dc5611e649a05801",
+            "1e7a557df7eb1054",
+            "609bfeb2ccb09e0b",
+            "bfb329673337f1dc",
+            "32f032c5fc05d7b8",
+            "2decd9a4d262bc1d",
+            "a5c41389a09c4e18",
+            "a3b7ed0a23178e70",
+            "2238dab0e04bb97b",
+            "147906c150eacceb",
+            "0552573626c4e512",
+            "d01084818bed2dba",
+            "b3ff5fe36151c56f",
+            "74e9cf7761ff892b",
+            "bd1817a871137b57",
+            "3b4dea8a05c9a669",
+            "1a29235c5cfa2e97",
+            "a5e66b8491bd0e8c",
+            "0e670d9bb4af38ee",
+            "0c283011540ad004",
+            "ad7bae9800803206",
+            "94031e97d10fed02",
+            "8b281f4b84da6c23",
+            "1fb2aa6eceef821e",
+            "0aee89364f9dd34d",
+            "255bb79e6988d246",
+            "d97f1af3e08b2072",
+            "8969ba1c840f48ec",
+            "f6f8904d111c726e",
+            "72436b20e5df730e"
           ]
         }
       ]

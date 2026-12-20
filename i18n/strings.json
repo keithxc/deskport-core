@@ -1048,7 +1048,8 @@
         "QPlatformTheme",
         "BindView",
         "DesktopSegue",
-        "Session"
+        "Session",
+        "TailscaleDialog"
       ],
       "apple": true,
       "android": true
@@ -1825,7 +1826,10 @@
     "ja": "オフ",
     "_platforms": {
       "desktop": [
-        "HostManager"
+        "HostManager",
+        "SettingsHome",
+        "TailscaleDialog",
+        "TailscaleManager"
       ],
       "apple": true,
       "android": true
@@ -3186,7 +3190,8 @@
         "ComputerModel",
         "PcView",
         "DeviceCard",
-        "DevicePanel"
+        "DevicePanel",
+        "TailscaleManager"
       ],
       "apple": true,
       "android": true
@@ -7613,7 +7618,8 @@
     "_platforms": {
       "desktop": [
         "BindView",
-        "DeviceSettings"
+        "DeviceSettings",
+        "TailscaleDialog"
       ],
       "apple": true,
       "android": true
@@ -8290,7 +8296,8 @@
         "ComputerModel",
         "PcView",
         "DeviceCard",
-        "DevicePanel"
+        "DevicePanel",
+        "TailscaleManager"
       ],
       "apple": true,
       "android": true
@@ -10375,7 +10382,9 @@
     "zh-Hant": "新增",
     "ja": "追加",
     "_platforms": {
-      "desktop": [],
+      "desktop": [
+        "TailscaleDialog"
+      ],
       "apple": true,
       "android": true
     },
@@ -20903,10 +20912,11 @@
     "en": "Unavailable",
     "_platforms": {
       "desktop": [
-        "main"
+        "main",
+        "TailscaleManager"
       ],
-      "apple": false,
-      "android": false
+      "apple": true,
+      "android": true
     },
     "de": "Nicht verfügbar",
     "es": "No disponible",
@@ -21373,10 +21383,11 @@
       "desktop": [
         "main",
         "DeviceCard",
-        "DevicePanel"
+        "DevicePanel",
+        "TailscaleManager"
       ],
-      "apple": false,
-      "android": false
+      "apple": true,
+      "android": true
     },
     "de": "Verbunden",
     "es": "Conectado",
@@ -22126,7 +22137,8 @@
     "_platforms": {
       "desktop": [
         "main",
-        "HostManager"
+        "HostManager",
+        "TailscaleManager"
       ],
       "apple": false,
       "android": true
@@ -26544,10 +26556,11 @@
     "_platforms": {
       "desktop": [
         "HostView",
-        "BindView"
+        "BindView",
+        "TailscaleDialog"
       ],
-      "apple": false,
-      "android": false
+      "apple": true,
+      "android": true
     },
     "de": "Gerätename",
     "es": "Nombre del dispositivo",
@@ -39711,10 +39724,11 @@
   "Copied": {
     "_platforms": {
       "desktop": [
-        "HostView"
+        "HostView",
+        "TailscaleDialog"
       ],
-      "apple": false,
-      "android": false
+      "apple": true,
+      "android": true
     },
     "en": "Copied",
     "zh-Hans": "已复制",
@@ -40931,6 +40945,2085 @@
     "_platforms": {
       "desktop": [
         "SettingsHome"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Built-in Tailscale": {
+    "en": "Built-in Tailscale",
+    "zh-Hans": "内置 Tailscale",
+    "zh-Hant": "內建 Tailscale",
+    "ja": "内蔵 Tailscale",
+    "fr": "Tailscale intégré",
+    "de": "Integriertes Tailscale",
+    "ar": "Tailscale المدمج",
+    "ko": "내장 Tailscale",
+    "pt": "Tailscale integrado",
+    "es": "Tailscale integrado",
+    "bo": "ནང་འཇུག་ Tailscale",
+    "it": "Tailscale integrato",
+    "ru": "Встроенный Tailscale",
+    "id": "Tailscale bawaan",
+    "tr": "Yerleşik Tailscale",
+    "vi": "Tailscale tích hợp",
+    "th": "Tailscale ในตัว",
+    "nl": "Ingebouwde Tailscale",
+    "pl": "Wbudowany Tailscale",
+    "uk": "Вбудований Tailscale",
+    "hi": "अंतर्निहित Tailscale",
+    "ms": "Tailscale terbina dalam",
+    "_platforms": {
+      "desktop": [
+        "SettingsHome",
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Enable built-in Tailscale": {
+    "en": "Enable built-in Tailscale",
+    "zh-Hans": "启用内置 Tailscale",
+    "zh-Hant": "啟用內建 Tailscale",
+    "ja": "内蔵 Tailscale を有効にする",
+    "fr": "Activer Tailscale intégré",
+    "de": "Integriertes Tailscale aktivieren",
+    "ar": "تفعيل Tailscale المدمج",
+    "ko": "내장 Tailscale 사용",
+    "pt": "Ativar Tailscale integrado",
+    "es": "Activar Tailscale integrado",
+    "bo": "ནང་འཇུག་ Tailscale སྤྱོད་འགོ་འཛུགས།",
+    "it": "Attiva Tailscale integrato",
+    "ru": "Включить встроенный Tailscale",
+    "id": "Aktifkan Tailscale bawaan",
+    "tr": "Yerleşik Tailscale'i etkinleştir",
+    "vi": "Bật Tailscale tích hợp",
+    "th": "เปิดใช้งาน Tailscale ในตัว",
+    "nl": "Ingebouwde Tailscale inschakelen",
+    "pl": "Włącz wbudowany Tailscale",
+    "uk": "Увімкнути вбудований Tailscale",
+    "hi": "अंतर्निहित Tailscale सक्षम करें",
+    "ms": "Dayakan Tailscale terbina dalam",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Runs an app-scoped Tailscale node without using the system VPN slot. Automatically pauses when OS-level Tailscale VPN is active.": {
+    "en": "Runs an app-scoped Tailscale node without using the system VPN slot. Automatically pauses when OS-level Tailscale VPN is active.",
+    "zh-Hans": "仅在应用内运行 Tailscale 节点，不占用系统 VPN 通道。检测到系统级 Tailscale VPN 运行时会自动暂停让出。",
+    "zh-Hant": "僅在應用程式內執行 Tailscale 節點，不佔用系統 VPN 通道。偵測到系統級 Tailscale VPN 運作時會自動暫停讓出。",
+    "ja": "システムの VPN スロットを使わずにアプリ専用の Tailscale ノードを実行します。OS の Tailscale VPN が有効な場合は自動的に一時停止します。",
+    "fr": "Exécute un nœud Tailscale limité à l’application sans utiliser l’emplacement VPN du système. Se met automatiquement en pause lorsque le VPN Tailscale du système est actif.",
+    "de": "Führt einen App-begrenzten Tailscale-Knoten aus, ohne den System-VPN-Platz zu belegen. Pausiert automatisch, wenn das Tailscale-VPN des Systems aktiv ist.",
+    "ar": "يشغّل عقدة Tailscale خاصة بالتطبيق دون استخدام منفذ VPN للنظام. يتوقف مؤقتًا تلقائيًا عندما يكون Tailscale VPN على مستوى النظام نشطًا.",
+    "ko": "시스템 VPN 슬롯을 사용하지 않고 앱 전용 Tailscale 노드를 실행합니다. OS 수준의 Tailscale VPN이 활성화되면 자동으로 일시 중지됩니다.",
+    "pt": "Executa um nó Tailscale restrito ao aplicativo sem usar o slot de VPN do sistema. Pausa automaticamente quando a VPN Tailscale do sistema está ativa.",
+    "es": "Ejecuta un nodo Tailscale limitado a la aplicación sin usar el espacio VPN del sistema. Se pausa automáticamente cuando la VPN de Tailscale del sistema está activa.",
+    "bo": "མ་ལག་ VPN སྤྱོད་མི་དགོས་པར་མཉེན་ཆས་ནང་ཁོ་ནར་ Tailscale མདུད་ཚིགས་འཁོར་སྐྱོད་བྱེད། མ་ལག་གི་ Tailscale VPN འཁོར་སྐྱོད་བྱེད་སྐབས་རང་འགུལ་གྱིས་བར་མཚམས་འཇོག",
+    "it": "Esegue un nodo Tailscale limitato all’app senza occupare lo slot VPN di sistema. Si mette automaticamente in pausa quando la VPN Tailscale del sistema è attiva.",
+    "ru": "Запускает узел Tailscale внутри приложения, не занимая системный слот VPN. Автоматически приостанавливается при активном системном VPN Tailscale.",
+    "id": "Menjalankan simpul Tailscale khusus aplikasi tanpa memakai slot VPN sistem. Otomatis dijeda saat VPN Tailscale sistem sedang aktif.",
+    "tr": "Sistem VPN yuvasını kullanmadan uygulama kapsamlı bir Tailscale düğümü çalıştırır. Sistem düzeyinde Tailscale VPN etkin olduğunda otomatik olarak duraklatılır.",
+    "vi": "Chạy nút Tailscale riêng trong ứng dụng mà không dùng khe VPN hệ thống. Tự động tạm dừng khi VPN Tailscale cấp hệ thống đang hoạt động.",
+    "th": "เรียกใช้โหนด Tailscale เฉพาะในแอปโดยไม่ใช้ช่อง VPN ของระบบ และจะหยุดชั่วคราวโดยอัตโนมัติเมื่อ Tailscale VPN ของระบบทำงานอยู่",
+    "nl": "Voert een app-gebonden Tailscale-knooppunt uit zonder het systeem-VPN-slot te gebruiken. Pauzeert automatisch wanneer de Tailscale-VPN van het systeem actief is.",
+    "pl": "Uruchamia węzeł Tailscale w obrębie aplikacji bez zajmowania systemowego gniazda VPN. Automatycznie wstrzymuje działanie, gdy aktywny jest systemowy VPN Tailscale.",
+    "uk": "Запускає вузол Tailscale у межах програми без використання системного слота VPN. Автоматично призупиняється, коли активний системний VPN Tailscale.",
+    "hi": "सिस्टम VPN स्लॉट का उपयोग किए बिना ऐप-सीमित Tailscale नोड चलाता है। OS-स्तरीय Tailscale VPN सक्रिय होने पर अपने आप रुक जाता है।",
+    "ms": "Menjalankan nod Tailscale khusus aplikasi tanpa menggunakan slot VPN sistem. Dijeda secara automatik apabila VPN Tailscale peringkat sistem aktif.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Status": {
+    "en": "Status",
+    "zh-Hans": "状态",
+    "zh-Hant": "狀態",
+    "ja": "ステータス",
+    "fr": "État",
+    "de": "Status",
+    "ar": "الحالة",
+    "ko": "상태",
+    "pt": "Status",
+    "es": "Estado",
+    "bo": "གནས་བབ།",
+    "it": "Stato",
+    "ru": "Состояние",
+    "id": "Status",
+    "tr": "Durum",
+    "vi": "Trạng thái",
+    "th": "สถานะ",
+    "nl": "Status",
+    "pl": "Stan",
+    "uk": "Стан",
+    "hi": "स्थिति",
+    "ms": "Status",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "System Tailscale": {
+    "en": "System Tailscale",
+    "zh-Hans": "系统 Tailscale",
+    "zh-Hant": "系統 Tailscale",
+    "ja": "システム Tailscale",
+    "fr": "Tailscale du système",
+    "de": "System-Tailscale",
+    "ar": "Tailscale النظام",
+    "ko": "시스템 Tailscale",
+    "pt": "Tailscale do sistema",
+    "es": "Tailscale del sistema",
+    "bo": "མ་ལག་གི་ Tailscale",
+    "it": "Tailscale di sistema",
+    "ru": "Системный Tailscale",
+    "id": "Tailscale sistem",
+    "tr": "Sistem Tailscale",
+    "vi": "Tailscale hệ thống",
+    "th": "Tailscale ของระบบ",
+    "nl": "Systeem-Tailscale",
+    "pl": "Systemowy Tailscale",
+    "uk": "Системний Tailscale",
+    "hi": "सिस्टम Tailscale",
+    "ms": "Tailscale sistem",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "System VPN": {
+    "en": "System VPN",
+    "zh-Hans": "系统 VPN",
+    "zh-Hant": "系統 VPN",
+    "ja": "システム VPN",
+    "fr": "VPN système",
+    "de": "System-VPN",
+    "ar": "VPN النظام",
+    "ko": "시스템 VPN",
+    "pt": "VPN do sistema",
+    "es": "VPN del sistema",
+    "bo": "མ་ལག་ VPN",
+    "it": "VPN di sistema",
+    "ru": "Системный VPN",
+    "id": "VPN sistem",
+    "tr": "Sistem VPN",
+    "vi": "VPN hệ thống",
+    "th": "VPN ระบบ",
+    "nl": "Systeem-VPN",
+    "pl": "Systemowy VPN",
+    "uk": "Системний VPN",
+    "hi": "सिस्टम VPN",
+    "ms": "VPN sistem",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "System VPN (%1)": {
+    "en": "System VPN (%1)",
+    "zh-Hans": "系统 VPN（%1）",
+    "zh-Hant": "系統 VPN（%1）",
+    "ja": "システム VPN（%1）",
+    "fr": "VPN système (%1)",
+    "de": "System-VPN (%1)",
+    "ar": "VPN النظام (%1)",
+    "ko": "시스템 VPN (%1)",
+    "pt": "VPN do sistema (%1)",
+    "es": "VPN del sistema (%1)",
+    "bo": "མ་ལག་ VPN (%1)",
+    "it": "VPN di sistema (%1)",
+    "ru": "Системный VPN (%1)",
+    "id": "VPN sistem (%1)",
+    "tr": "Sistem VPN (%1)",
+    "vi": "VPN hệ thống (%1)",
+    "th": "VPN ระบบ (%1)",
+    "nl": "Systeem-VPN (%1)",
+    "pl": "Systemowy VPN (%1)",
+    "uk": "Системний VPN (%1)",
+    "hi": "सिस्टम VPN (%1)",
+    "ms": "VPN sistem (%1)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Sign in required": {
+    "en": "Sign in required",
+    "zh-Hans": "需要登录",
+    "zh-Hant": "需要登入",
+    "ja": "サインインが必要",
+    "fr": "Connexion requise",
+    "de": "Anmeldung erforderlich",
+    "ar": "يلزم تسجيل الدخول",
+    "ko": "로그인 필요",
+    "pt": "Login necessário",
+    "es": "Inicio de sesión requerido",
+    "bo": "ནང་འཇུག་བྱེད་དགོས།",
+    "it": "Accesso richiesto",
+    "ru": "Требуется вход",
+    "id": "Perlu masuk",
+    "tr": "Oturum açma gerekli",
+    "vi": "Cần đăng nhập",
+    "th": "จำเป็นต้องลงชื่อเข้าใช้",
+    "nl": "Aanmelden vereist",
+    "pl": "Wymagane logowanie",
+    "uk": "Потрібен вхід",
+    "hi": "साइन इन आवश्यक है",
+    "ms": "Log masuk diperlukan",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Approval pending": {
+    "en": "Approval pending",
+    "zh-Hans": "等待批准",
+    "zh-Hant": "等待核准",
+    "ja": "承認待ち",
+    "fr": "Approbation en attente",
+    "de": "Genehmigung ausstehend",
+    "ar": "بانتظار الموافقة",
+    "ko": "승인 대기 중",
+    "pt": "Aprovação pendente",
+    "es": "Aprobación pendiente",
+    "bo": "ཆོག་མཆན་སྒུག་བཞིན་པ།",
+    "it": "In attesa di approvazione",
+    "ru": "Ожидается одобрение",
+    "id": "Menunggu persetujuan",
+    "tr": "Onay bekleniyor",
+    "vi": "Đang chờ phê duyệt",
+    "th": "รอการอนุมัติ",
+    "nl": "Wacht op goedkeuring",
+    "pl": "Oczekuje na zatwierdzenie",
+    "uk": "Очікує на схвалення",
+    "hi": "अनुमोदन लंबित",
+    "ms": "Menunggu kelulusan",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Error": {
+    "en": "Error",
+    "zh-Hans": "错误",
+    "zh-Hant": "錯誤",
+    "ja": "エラー",
+    "fr": "Erreur",
+    "de": "Fehler",
+    "ar": "خطأ",
+    "ko": "오류",
+    "pt": "Erro",
+    "es": "Error",
+    "bo": "ནོར་འཁྲུལ།",
+    "it": "Errore",
+    "ru": "Ошибка",
+    "id": "Kesalahan",
+    "tr": "Hata",
+    "vi": "Lỗi",
+    "th": "ข้อผิดพลาด",
+    "nl": "Fout",
+    "pl": "Błąd",
+    "uk": "Помилка",
+    "hi": "त्रुटि",
+    "ms": "Ralat",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Not detected": {
+    "en": "Not detected",
+    "zh-Hans": "未检测到",
+    "zh-Hant": "未偵測到",
+    "ja": "未検出",
+    "fr": "Non détecté",
+    "de": "Nicht erkannt",
+    "ar": "غير مكتشف",
+    "ko": "감지되지 않음",
+    "pt": "Não detectado",
+    "es": "No detectado",
+    "bo": "མ་རྙེད།",
+    "it": "Non rilevato",
+    "ru": "Не обнаружен",
+    "id": "Tidak terdeteksi",
+    "tr": "Algılanmadı",
+    "vi": "Không phát hiện",
+    "th": "ไม่พบ",
+    "nl": "Niet gedetecteerd",
+    "pl": "Nie wykryto",
+    "uk": "Не виявлено",
+    "hi": "नहीं मिला",
+    "ms": "Tidak dikesan",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager",
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Active": {
+    "en": "Active",
+    "zh-Hans": "运行中",
+    "zh-Hant": "運作中",
+    "ja": "有効",
+    "fr": "Actif",
+    "de": "Aktiv",
+    "ar": "نشط",
+    "ko": "활성",
+    "pt": "Ativo",
+    "es": "Activo",
+    "bo": "འཁོར་སྐྱོད་བཞིན་པ།",
+    "it": "Attivo",
+    "ru": "Активен",
+    "id": "Aktif",
+    "tr": "Etkin",
+    "vi": "Đang hoạt động",
+    "th": "ทำงานอยู่",
+    "nl": "Actief",
+    "pl": "Aktywny",
+    "uk": "Активний",
+    "hi": "सक्रिय",
+    "ms": "Aktif",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Active (%1)": {
+    "en": "Active (%1)",
+    "zh-Hans": "运行中（%1）",
+    "zh-Hant": "運作中（%1）",
+    "ja": "有効（%1）",
+    "fr": "Actif (%1)",
+    "de": "Aktiv (%1)",
+    "ar": "نشط (%1)",
+    "ko": "활성 (%1)",
+    "pt": "Ativo (%1)",
+    "es": "Activo (%1)",
+    "bo": "འཁོར་སྐྱོད་བཞིན་པ (%1)",
+    "it": "Attivo (%1)",
+    "ru": "Активен (%1)",
+    "id": "Aktif (%1)",
+    "tr": "Etkin (%1)",
+    "vi": "Đang hoạt động (%1)",
+    "th": "ทำงานอยู่ (%1)",
+    "nl": "Actief (%1)",
+    "pl": "Aktywny (%1)",
+    "uk": "Активний (%1)",
+    "hi": "सक्रिय (%1)",
+    "ms": "Aktif (%1)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Active (%1 · %2)": {
+    "en": "Active (%1 · %2)",
+    "zh-Hans": "运行中（%1 · %2）",
+    "zh-Hant": "運作中（%1 · %2）",
+    "ja": "有効（%1 · %2）",
+    "fr": "Actif (%1 · %2)",
+    "de": "Aktiv (%1 · %2)",
+    "ar": "نشط (%1 · %2)",
+    "ko": "활성 (%1 · %2)",
+    "pt": "Ativo (%1 · %2)",
+    "es": "Activo (%1 · %2)",
+    "bo": "འཁོར་སྐྱོད་བཞིན་པ (%1 · %2)",
+    "it": "Attivo (%1 · %2)",
+    "ru": "Активен (%1 · %2)",
+    "id": "Aktif (%1 · %2)",
+    "tr": "Etkin (%1 · %2)",
+    "vi": "Đang hoạt động (%1 · %2)",
+    "th": "ทำงานอยู่ (%1 · %2)",
+    "nl": "Actief (%1 · %2)",
+    "pl": "Aktywny (%1 · %2)",
+    "uk": "Активний (%1 · %2)",
+    "hi": "सक्रिय (%1 · %2)",
+    "ms": "Aktif (%1 · %2)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "System Tailscale VPN is already active; built-in node is automatically paused.": {
+    "en": "System Tailscale VPN is already active; built-in node is automatically paused.",
+    "zh-Hans": "系统 Tailscale VPN 正在运行，内置节点已自动暂停让出。",
+    "zh-Hant": "系統 Tailscale VPN 正在運作，內建節點已自動暫停讓出。",
+    "ja": "システムの Tailscale VPN がすでに有効なため、内蔵ノードは自動的に一時停止しています。",
+    "fr": "Le VPN Tailscale du système est déjà actif ; le nœud intégré est automatiquement mis en pause.",
+    "de": "Das System-Tailscale-VPN ist bereits aktiv; der integrierte Knoten wird automatisch pausiert.",
+    "ar": "Tailscale VPN للنظام نشط بالفعل؛ تم إيقاف العقدة المدمجة مؤقتًا تلقائيًا.",
+    "ko": "시스템 Tailscale VPN이 이미 활성화되어 내장 노드가 자동으로 일시 중지되었습니다.",
+    "pt": "A VPN Tailscale do sistema já está ativa; o nó integrado foi pausado automaticamente.",
+    "es": "La VPN de Tailscale del sistema ya está activa; el nodo integrado se pausó automáticamente.",
+    "bo": "མ་ལག་གི་ Tailscale VPN འཁོར་སྐྱོད་བཞིན་པས། ནང་འཇུག་མདུད་ཚིགས་རང་འགུལ་གྱིས་བར་མཚམས་བཞག་ཡོད།",
+    "it": "La VPN Tailscale di sistema è già attiva; il nodo integrato è stato messo in pausa automaticamente.",
+    "ru": "Системный VPN Tailscale уже активен; встроенный узел автоматически приостановлен.",
+    "id": "VPN Tailscale sistem sudah aktif; simpul bawaan dijeda secara otomatis.",
+    "tr": "Sistem Tailscale VPN zaten etkin; yerleşik düğüm otomatik olarak duraklatıldı.",
+    "vi": "VPN Tailscale hệ thống đã hoạt động; nút tích hợp đã tự động tạm dừng.",
+    "th": "Tailscale VPN ของระบบกำลังทำงานอยู่ โหนดในตัวจึงหยุดชั่วคราวโดยอัตโนมัติ",
+    "nl": "De systeem-Tailscale-VPN is al actief; het ingebouwde knooppunt is automatisch gepauzeerd.",
+    "pl": "Systemowy VPN Tailscale jest już aktywny; wbudowany węzeł został automatycznie wstrzymany.",
+    "uk": "Системний VPN Tailscale уже активний; вбудований вузол автоматично призупинено.",
+    "hi": "सिस्टम Tailscale VPN पहले से सक्रिय है; अंतर्निहित नोड अपने आप रुक गया है।",
+    "ms": "VPN Tailscale sistem sudah aktif; nod terbina dalam dijeda secara automatik.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Tailscale IP": {
+    "en": "Tailscale IP",
+    "zh-Hans": "Tailscale IP",
+    "zh-Hant": "Tailscale IP",
+    "ja": "Tailscale IP",
+    "fr": "IP Tailscale",
+    "de": "Tailscale-IP",
+    "ar": "عنوان IP لـ Tailscale",
+    "ko": "Tailscale IP",
+    "pt": "IP Tailscale",
+    "es": "IP de Tailscale",
+    "bo": "Tailscale IP",
+    "it": "IP Tailscale",
+    "ru": "IP Tailscale",
+    "id": "IP Tailscale",
+    "tr": "Tailscale IP",
+    "vi": "IP Tailscale",
+    "th": "IP ของ Tailscale",
+    "nl": "Tailscale-IP",
+    "pl": "Adres IP Tailscale",
+    "uk": "IP Tailscale",
+    "hi": "Tailscale IP",
+    "ms": "IP Tailscale",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Copy": {
+    "en": "Copy",
+    "zh-Hans": "复制",
+    "zh-Hant": "複製",
+    "ja": "コピー",
+    "fr": "Copier",
+    "de": "Kopieren",
+    "ar": "نسخ",
+    "ko": "복사",
+    "pt": "Copiar",
+    "es": "Copiar",
+    "bo": "བཤུ།",
+    "it": "Copia",
+    "ru": "Копировать",
+    "id": "Salin",
+    "tr": "Kopyala",
+    "vi": "Sao chép",
+    "th": "คัดลอก",
+    "nl": "Kopiëren",
+    "pl": "Kopiuj",
+    "uk": "Копіювати",
+    "hi": "कॉपी करें",
+    "ms": "Salin",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Copy IP address": {
+    "en": "Copy IP address",
+    "zh-Hans": "复制 IP 地址",
+    "zh-Hant": "複製 IP 位址",
+    "ja": "IP アドレスをコピー",
+    "fr": "Copier l’adresse IP",
+    "de": "IP-Adresse kopieren",
+    "ar": "نسخ عنوان IP",
+    "ko": "IP 주소 복사",
+    "pt": "Copiar endereço IP",
+    "es": "Copiar dirección IP",
+    "bo": "IP ཁ་བྱང་བཤུ།",
+    "it": "Copia indirizzo IP",
+    "ru": "Копировать IP-адрес",
+    "id": "Salin alamat IP",
+    "tr": "IP adresini kopyala",
+    "vi": "Sao chép địa chỉ IP",
+    "th": "คัดลอกที่อยู่ IP",
+    "nl": "IP-adres kopiëren",
+    "pl": "Kopiuj adres IP",
+    "uk": "Копіювати IP-адресу",
+    "hi": "IP पता कॉपी करें",
+    "ms": "Salin alamat IP",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "IP address copied to clipboard.": {
+    "en": "IP address copied to clipboard.",
+    "zh-Hans": "IP 地址已复制到剪贴板。",
+    "zh-Hant": "IP 位址已複製到剪貼簿。",
+    "ja": "IP アドレスをクリップボードにコピーしました。",
+    "fr": "Adresse IP copiée dans le presse-papiers.",
+    "de": "IP-Adresse in die Zwischenablage kopiert.",
+    "ar": "تم نسخ عنوان IP إلى الحافظة.",
+    "ko": "IP 주소가 클립보드에 복사되었습니다.",
+    "pt": "Endereço IP copiado para a área de transferência.",
+    "es": "Dirección IP copiada al portapapeles.",
+    "bo": "IP ཁ་བྱང་དྲས་སྦྱར་པང་ལ་བཤུས་ཟིན།",
+    "it": "Indirizzo IP copiato negli appunti.",
+    "ru": "IP-адрес скопирован в буфер обмена.",
+    "id": "Alamat IP disalin ke papan klip.",
+    "tr": "IP adresi panoya kopyalandı.",
+    "vi": "Đã sao chép địa chỉ IP vào bộ nhớ tạm.",
+    "th": "คัดลอกที่อยู่ IP ไปยังคลิปบอร์ดแล้ว",
+    "nl": "IP-adres gekopieerd naar klembord.",
+    "pl": "Skopiowano adres IP do schowka.",
+    "uk": "IP-адресу скопійовано до буфера обміну.",
+    "hi": "IP पता क्लिपबोर्ड पर कॉपी हो गया।",
+    "ms": "Alamat IP disalin ke papan keratan.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Open sign-in page": {
+    "en": "Open sign-in page",
+    "zh-Hans": "打开登录页面",
+    "zh-Hant": "開啟登入頁面",
+    "ja": "サインインページを開く",
+    "fr": "Ouvrir la page de connexion",
+    "de": "Anmeldeseite öffnen",
+    "ar": "فتح صفحة تسجيل الدخول",
+    "ko": "로그인 페이지 열기",
+    "pt": "Abrir página de login",
+    "es": "Abrir página de inicio de sesión",
+    "bo": "ནང་འཇུག་དྲ་ངོས་ཁ་ཕྱེ།",
+    "it": "Apri pagina di accesso",
+    "ru": "Открыть страницу входа",
+    "id": "Buka halaman masuk",
+    "tr": "Oturum açma sayfasını aç",
+    "vi": "Mở trang đăng nhập",
+    "th": "เปิดหน้าลงชื่อเข้าใช้",
+    "nl": "Aanmeldpagina openen",
+    "pl": "Otwórz stronę logowania",
+    "uk": "Відкрити сторінку входу",
+    "hi": "साइन-इन पृष्ठ खोलें",
+    "ms": "Buka halaman log masuk",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Complete sign-in in your browser or copy the URL for Headscale approval.": {
+    "en": "Complete sign-in in your browser or copy the URL for Headscale approval.",
+    "zh-Hans": "请在浏览器中完成登录，或复制链接用于 Headscale 审批。",
+    "zh-Hant": "請在瀏覽器中完成登入，或複製連結用於 Headscale 核准。",
+    "ja": "ブラウザーでサインインを完了するか、Headscale 承認用に URL をコピーしてください。",
+    "fr": "Terminez la connexion dans votre navigateur ou copiez l’URL pour l’approbation Headscale.",
+    "de": "Schließen Sie die Anmeldung im Browser ab oder kopieren Sie die URL für die Headscale-Genehmigung.",
+    "ar": "أكمل تسجيل الدخول في المتصفح أو انسخ الرابط لموافقة Headscale.",
+    "ko": "브라우저에서 로그인을 완료하거나 Headscale 승인을 위해 URL을 복사하세요.",
+    "pt": "Conclua o login no navegador ou copie o URL para aprovação no Headscale.",
+    "es": "Completa el inicio de sesión en el navegador o copia la URL para aprobar en Headscale.",
+    "bo": "དྲ་ལྟ་ཆས་ནང་ནང་འཇུག་གྲུབ་པར་བྱེད་པའམ་ Headscale ཆོག་མཆན་ཆེད་ URL བཤུས།",
+    "it": "Completa l’accesso nel browser o copia l’URL per l’approvazione su Headscale.",
+    "ru": "Завершите вход в браузере или скопируйте URL для одобрения в Headscale.",
+    "id": "Selesaikan proses masuk di browser atau salin URL untuk persetujuan Headscale.",
+    "tr": "Tarayıcıda oturum açmayı tamamlayın veya Headscale onayı için URL'yi kopyalayın.",
+    "vi": "Hoàn tất đăng nhập trong trình duyệt hoặc sao chép URL để phê duyệt trên Headscale.",
+    "th": "ลงชื่อเข้าใช้ให้เสร็จในเบราว์เซอร์ หรือคัดลอก URL สำหรับการอนุมัติใน Headscale",
+    "nl": "Voltooi het aanmelden in je browser of kopieer de URL voor goedkeuring in Headscale.",
+    "pl": "Dokończ logowanie w przeglądarce lub skopiuj adres URL do zatwierdzenia w Headscale.",
+    "uk": "Завершіть вхід у браузері або скопіюйте URL для схвалення в Headscale.",
+    "hi": "ब्राउज़र में साइन इन पूरा करें या Headscale अनुमोदन के लिए URL कॉपी करें।",
+    "ms": "Lengkapkan log masuk dalam pelayar atau salin URL untuk kelulusan Headscale.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Copy sign-in URL": {
+    "en": "Copy sign-in URL",
+    "zh-Hans": "复制登录链接",
+    "zh-Hant": "複製登入連結",
+    "ja": "サインイン URL をコピー",
+    "fr": "Copier l’URL de connexion",
+    "de": "Anmelde-URL kopieren",
+    "ar": "نسخ رابط تسجيل الدخول",
+    "ko": "로그인 URL 복사",
+    "pt": "Copiar URL de login",
+    "es": "Copiar URL de inicio de sesión",
+    "bo": "ནང་འཇུག་ URL བཤུ།",
+    "it": "Copia URL di accesso",
+    "ru": "Копировать URL входа",
+    "id": "Salin URL masuk",
+    "tr": "Oturum açma URL'sini kopyala",
+    "vi": "Sao chép URL đăng nhập",
+    "th": "คัดลอก URL ลงชื่อเข้าใช้",
+    "nl": "Aanmeld-URL kopiëren",
+    "pl": "Kopiuj adres URL logowania",
+    "uk": "Копіювати URL входу",
+    "hi": "साइन-इन URL कॉपी करें",
+    "ms": "Salin URL log masuk",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Sign-in URL copied to clipboard.": {
+    "en": "Sign-in URL copied to clipboard.",
+    "zh-Hans": "登录链接已复制到剪贴板。",
+    "zh-Hant": "登入連結已複製到剪貼簿。",
+    "ja": "サインイン URL をクリップボードにコピーしました。",
+    "fr": "URL de connexion copiée dans le presse-papiers.",
+    "de": "Anmelde-URL in die Zwischenablage kopiert.",
+    "ar": "تم نسخ رابط تسجيل الدخول إلى الحافظة.",
+    "ko": "로그인 URL이 클립보드에 복사되었습니다.",
+    "pt": "URL de login copiado para a área de transferência.",
+    "es": "URL de inicio de sesión copiada al portapapeles.",
+    "bo": "ནང་འཇུག་ URL དྲས་སྦྱར་པང་ལ་བཤུས་ཟིན།",
+    "it": "URL di accesso copiato negli appunti.",
+    "ru": "URL входа скопирован в буфер обмена.",
+    "id": "URL masuk disalin ke papan klip.",
+    "tr": "Oturum açma URL'si panoya kopyalandı.",
+    "vi": "Đã sao chép URL đăng nhập vào bộ nhớ tạm.",
+    "th": "คัดลอก URL ลงชื่อเข้าใช้ไปยังคลิปบอร์ดแล้ว",
+    "nl": "Aanmeld-URL gekopieerd naar klembord.",
+    "pl": "Skopiowano adres URL logowania do schowka.",
+    "uk": "URL входу скопійовано до буфера обміну.",
+    "hi": "साइन-इन URL क्लिपबोर्ड पर कॉपी हो गया।",
+    "ms": "URL log masuk disalin ke papan keratan.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Configuration": {
+    "en": "Configuration",
+    "zh-Hans": "配置",
+    "zh-Hant": "設定",
+    "ja": "構成",
+    "fr": "Configuration",
+    "de": "Konfiguration",
+    "ar": "الإعدادات",
+    "ko": "구성",
+    "pt": "Configuração",
+    "es": "Configuración",
+    "bo": "སྒྲིག་འགོད།",
+    "it": "Configurazione",
+    "ru": "Настройка",
+    "id": "Konfigurasi",
+    "tr": "Yapılandırma",
+    "vi": "Cấu hình",
+    "th": "การตั้งค่า",
+    "nl": "Configuratie",
+    "pl": "Konfiguracja",
+    "uk": "Налаштування",
+    "hi": "कॉन्फ़िगरेशन",
+    "ms": "Konfigurasi",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Control server": {
+    "en": "Control server",
+    "zh-Hans": "控制服务器",
+    "zh-Hant": "控制伺服器",
+    "ja": "コントロールサーバー",
+    "fr": "Serveur de contrôle",
+    "de": "Kontrollserver",
+    "ar": "خادم التحكم",
+    "ko": "제어 서버",
+    "pt": "Servidor de controle",
+    "es": "Servidor de control",
+    "bo": "ཚོད་འཛིན་ཞབས་ཞུ་ཆས།",
+    "it": "Server di controllo",
+    "ru": "Сервер управления",
+    "id": "Server kontrol",
+    "tr": "Kontrol sunucusu",
+    "vi": "Máy chủ điều khiển",
+    "th": "เซิร์ฟเวอร์ควบคุม",
+    "nl": "Beheerserver",
+    "pl": "Serwer sterujący",
+    "uk": "Сервер керування",
+    "hi": "नियंत्रण सर्वर",
+    "ms": "Pelayan kawalan",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Tailscale (Default)": {
+    "en": "Tailscale (Default)",
+    "zh-Hans": "Tailscale（默认）",
+    "zh-Hant": "Tailscale（預設）",
+    "ja": "Tailscale（デフォルト）",
+    "fr": "Tailscale (par défaut)",
+    "de": "Tailscale (Standard)",
+    "ar": "Tailscale (افتراضي)",
+    "ko": "Tailscale (기본값)",
+    "pt": "Tailscale (Padrão)",
+    "es": "Tailscale (predeterminado)",
+    "bo": "Tailscale (སོར་བཞག)",
+    "it": "Tailscale (Predefinito)",
+    "ru": "Tailscale (по умолчанию)",
+    "id": "Tailscale (Default)",
+    "tr": "Tailscale (Varsayılan)",
+    "vi": "Tailscale (Mặc định)",
+    "th": "Tailscale (ค่าเริ่มต้น)",
+    "nl": "Tailscale (Standaard)",
+    "pl": "Tailscale (Domyślny)",
+    "uk": "Tailscale (Типово)",
+    "hi": "Tailscale (डिफ़ॉल्ट)",
+    "ms": "Tailscale (Lalai)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Leave empty for official Tailscale, or enter your Headscale server URL (https://…).": {
+    "en": "Leave empty for official Tailscale, or enter your Headscale server URL (https://…).",
+    "zh-Hans": "留空以使用官方 Tailscale，或填写自建 Headscale 服务器地址（https://…）。",
+    "zh-Hant": "留空以使用官方 Tailscale，或輸入自建 Headscale 伺服器網址（https://…）。",
+    "ja": "公式 Tailscale を使う場合は空欄のままにするか、Headscale サーバーの URL（https://…）を入力してください。",
+    "fr": "Laissez vide pour Tailscale officiel ou saisissez l’URL de votre serveur Headscale (https://…).",
+    "de": "Für offizielles Tailscale leer lassen oder die URL Ihres Headscale-Servers (https://…) eingeben.",
+    "ar": "اتركه فارغًا لاستخدام Tailscale الرسمي، أو أدخل رابط خادم Headscale الخاص بك (https://…).",
+    "ko": "공식 Tailscale을 사용하려면 비워 두거나 Headscale 서버 URL(https://…)을 입력하세요.",
+    "pt": "Deixe em branco para o Tailscale oficial ou informe o URL do seu servidor Headscale (https://…).",
+    "es": "Déjalo vacío para usar el Tailscale oficial o introduce la URL de tu servidor Headscale (https://…).",
+    "bo": "གཞུང་འབྲེལ་ Tailscale སྤྱོད་ན་སྟོང་པར་བཞག ཡང་ན་ Headscale ཞབས་ཞུ་ཆས་ཀྱི་ URL (https://…) འཇུག",
+    "it": "Lascia vuoto per Tailscale ufficiale oppure inserisci l’URL del tuo server Headscale (https://…).",
+    "ru": "Оставьте пустым для официального Tailscale или введите URL вашего сервера Headscale (https://…).",
+    "id": "Kosongkan untuk Tailscale resmi, atau masukkan URL server Headscale Anda (https://…).",
+    "tr": "Resmi Tailscale için boş bırakın veya Headscale sunucu URL'nizi (https://…) girin.",
+    "vi": "Để trống để dùng Tailscale chính thức, hoặc nhập URL máy chủ Headscale của bạn (https://…).",
+    "th": "เว้นว่างไว้เพื่อใช้ Tailscale อย่างเป็นทางการ หรือกรอก URL เซิร์ฟเวอร์ Headscale ของคุณ (https://…)",
+    "nl": "Laat leeg voor officieel Tailscale of voer de URL van je Headscale-server in (https://…).",
+    "pl": "Pozostaw puste dla oficjalnego Tailscale lub wpisz adres URL serwera Headscale (https://…).",
+    "uk": "Залиште порожнім для офіційного Tailscale або введіть URL вашого сервера Headscale (https://…).",
+    "hi": "आधिकारिक Tailscale के लिए खाली छोड़ें, या अपना Headscale सर्वर URL (https://…) दर्ज करें।",
+    "ms": "Biarkan kosong untuk Tailscale rasmi, atau masukkan URL pelayan Headscale anda (https://…).",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Enter a valid http:// or https:// URL, or leave empty for official Tailscale.": {
+    "en": "Enter a valid http:// or https:// URL, or leave empty for official Tailscale.",
+    "zh-Hans": "请输入有效的 http:// 或 https:// 地址，或留空以使用官方 Tailscale。",
+    "zh-Hant": "請輸入有效的 http:// 或 https:// 網址，或留空以使用官方 Tailscale。",
+    "ja": "有効な http:// または https:// の URL を入力するか、公式 Tailscale の場合は空欄にしてください。",
+    "fr": "Saisissez une URL http:// ou https:// valide, ou laissez vide pour Tailscale officiel.",
+    "de": "Geben Sie eine gültige http://- oder https://-URL ein oder lassen Sie das Feld für offizielles Tailscale leer.",
+    "ar": "أدخل رابط http:// أو https:// صالحًا، أو اتركه فارغًا لاستخدام Tailscale الرسمي.",
+    "ko": "유효한 http:// 또는 https:// URL을 입력하거나 공식 Tailscale을 사용하려면 비워 두세요.",
+    "pt": "Informe um URL http:// ou https:// válido ou deixe em branco para o Tailscale oficial.",
+    "es": "Introduce una URL http:// o https:// válida, o déjalo vacío para Tailscale oficial.",
+    "bo": "ཁུངས་ལྡན་གྱི་ http:// ཡང་ན་ https:// URL འཇུག་པའམ་གཞུང་འབྲེལ་ Tailscale ཆེད་སྟོང་པར་བཞག",
+    "it": "Inserisci un URL http:// o https:// valido oppure lascia vuoto per Tailscale ufficiale.",
+    "ru": "Введите корректный URL http:// или https:// либо оставьте пустым для официального Tailscale.",
+    "id": "Masukkan URL http:// atau https:// yang valid, atau kosongkan untuk Tailscale resmi.",
+    "tr": "Geçerli bir http:// veya https:// URL'si girin ya da resmi Tailscale için boş bırakın.",
+    "vi": "Nhập URL http:// hoặc https:// hợp lệ, hoặc để trống để dùng Tailscale chính thức.",
+    "th": "กรอก URL แบบ http:// หรือ https:// ที่ถูกต้อง หรือเว้นว่างไว้เพื่อใช้ Tailscale อย่างเป็นทางการ",
+    "nl": "Voer een geldige http://- of https://-URL in, of laat leeg voor officieel Tailscale.",
+    "pl": "Wpisz prawidłowy adres URL http:// lub https:// albo pozostaw puste dla oficjalnego Tailscale.",
+    "uk": "Введіть дійсний URL http:// або https:// або залиште порожнім для офіційного Tailscale.",
+    "hi": "मान्य http:// या https:// URL दर्ज करें, या आधिकारिक Tailscale के लिए खाली छोड़ें।",
+    "ms": "Masukkan URL http:// atau https:// yang sah, atau biarkan kosong untuk Tailscale rasmi.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Hostname shown to your tailnet.": {
+    "en": "Hostname shown to your tailnet.",
+    "zh-Hans": "在 tailnet 中显示的设备主机名。",
+    "zh-Hant": "在 tailnet 中顯示的裝置主機名稱。",
+    "ja": "tailnet 上で表示されるホスト名です。",
+    "fr": "Nom d’hôte affiché sur votre tailnet.",
+    "de": "Hostname, der in Ihrem Tailnet angezeigt wird.",
+    "ar": "اسم المضيف الذي يظهر في شبكة tailnet الخاصة بك.",
+    "ko": "tailnet에 표시되는 호스트 이름입니다.",
+    "pt": "Nome do host exibido na sua tailnet.",
+    "es": "Nombre de host mostrado en tu tailnet.",
+    "bo": "ཁྱེད་ཀྱི་ tailnet ནང་མངོན་པའི་གཙོ་འཕྲུལ་མིང་།",
+    "it": "Nome host mostrato nella tua tailnet.",
+    "ru": "Имя хоста, отображаемое в вашей сети tailnet.",
+    "id": "Nama host yang ditampilkan di tailnet Anda.",
+    "tr": "Tailnet ağınızda gösterilen ana bilgisayar adı.",
+    "vi": "Tên máy chủ hiển thị trong tailnet của bạn.",
+    "th": "ชื่อโฮสต์ที่แสดงใน tailnet ของคุณ",
+    "nl": "Hostnaam die in je tailnet wordt weergegeven.",
+    "pl": "Nazwa hosta widoczna w Twojej sieci tailnet.",
+    "uk": "Ім’я хоста, що відображається у вашій мережі tailnet.",
+    "hi": "आपके tailnet में दिखाया जाने वाला होस्टनाम।",
+    "ms": "Nama hos yang dipaparkan pada tailnet anda.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Enter a device name.": {
+    "en": "Enter a device name.",
+    "zh-Hans": "请输入设备名称。",
+    "zh-Hant": "請輸入裝置名稱。",
+    "ja": "デバイス名を入力してください。",
+    "fr": "Saisissez un nom d’appareil.",
+    "de": "Geben Sie einen Gerätenamen ein.",
+    "ar": "أدخل اسم الجهاز.",
+    "ko": "기기 이름을 입력하세요.",
+    "pt": "Informe um nome de dispositivo.",
+    "es": "Introduce un nombre de dispositivo.",
+    "bo": "ཡོ་བྱད་ཀྱི་མིང་ཞིག་འཇུག",
+    "it": "Inserisci un nome dispositivo.",
+    "ru": "Введите имя устройства.",
+    "id": "Masukkan nama perangkat.",
+    "tr": "Bir cihaz adı girin.",
+    "vi": "Nhập tên thiết bị.",
+    "th": "กรอกชื่ออุปกรณ์",
+    "nl": "Voer een apparaatnaam in.",
+    "pl": "Wpisz nazwę urządzenia.",
+    "uk": "Введіть назву пристрою.",
+    "hi": "डिवाइस का नाम दर्ज करें।",
+    "ms": "Masukkan nama peranti.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Settings saved.": {
+    "en": "Settings saved.",
+    "zh-Hans": "设置已保存。",
+    "zh-Hant": "設定已儲存。",
+    "ja": "設定を保存しました。",
+    "fr": "Paramètres enregistrés.",
+    "de": "Einstellungen gespeichert.",
+    "ar": "تم حفظ الإعدادات.",
+    "ko": "설정이 저장되었습니다.",
+    "pt": "Configurações salvas.",
+    "es": "Ajustes guardados.",
+    "bo": "སྒྲིག་འགོད་ཉར་ཟིན།",
+    "it": "Impostazioni salvate.",
+    "ru": "Настройки сохранены.",
+    "id": "Pengaturan disimpan.",
+    "tr": "Ayarlar kaydedildi.",
+    "vi": "Đã lưu cài đặt.",
+    "th": "บันทึกการตั้งค่าแล้ว",
+    "nl": "Instellingen opgeslagen.",
+    "pl": "Zapisano ustawienia.",
+    "uk": "Налаштування збережено.",
+    "hi": "सेटिंग्स सहेजी गईं।",
+    "ms": "Tetapan disimpan.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Pre-auth key": {
+    "en": "Pre-auth key",
+    "zh-Hans": "预授权密钥",
+    "zh-Hant": "預授權金鑰",
+    "ja": "事前認証キー",
+    "fr": "Clé de pré-authentification",
+    "de": "Pre-Auth-Schlüssel",
+    "ar": "مفتاح التفويض المسبق",
+    "ko": "사전 인증 키",
+    "pt": "Chave de pré-autenticação",
+    "es": "Clave de preautenticación",
+    "bo": "སྔོན་འགྲོའི་དཔང་ཡིག་ལྡེ་མིག",
+    "it": "Chiave di pre-autenticazione",
+    "ru": "Ключ предварительной авторизации",
+    "id": "Kunci pra-autentikasi",
+    "tr": "Ön kimlik doğrulama anahtarı",
+    "vi": "Khóa xác thực trước",
+    "th": "คีย์ยืนยันตัวตนล่วงหน้า",
+    "nl": "Pre-auth-sleutel",
+    "pl": "Klucz wstępnego uwierzytelniania",
+    "uk": "Ключ попередньої автентифікації",
+    "hi": "प्री-ऑथ कुंजी",
+    "ms": "Kunci pra-pengesahan",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Sign in with pre-auth key": {
+    "en": "Sign in with pre-auth key",
+    "zh-Hans": "使用预授权密钥登录",
+    "zh-Hant": "使用預授權金鑰登入",
+    "ja": "事前認証キーでサインイン",
+    "fr": "Se connecter avec une clé de pré-authentification",
+    "de": "Mit Pre-Auth-Schlüssel anmelden",
+    "ar": "تسجيل الدخول بمفتاح التفويض المسبق",
+    "ko": "사전 인증 키로 로그인",
+    "pt": "Entrar com chave de pré-autenticação",
+    "es": "Iniciar sesión con clave de preautenticación",
+    "bo": "སྔོན་འགྲོའི་དཔང་ཡིག་ལྡེ་མིག་གིས་ནང་འཇུག",
+    "it": "Accedi con chiave di pre-autenticazione",
+    "ru": "Войти с ключом предварительной авторизации",
+    "id": "Masuk dengan kunci pra-autentikasi",
+    "tr": "Ön kimlik doğrulama anahtarıyla oturum aç",
+    "vi": "Đăng nhập bằng khóa xác thực trước",
+    "th": "ลงชื่อเข้าใช้ด้วยคีย์ยืนยันตัวตนล่วงหน้า",
+    "nl": "Aanmelden met pre-auth-sleutel",
+    "pl": "Zaloguj się kluczem wstępnego uwierzytelniania",
+    "uk": "Увійти за допомогою ключа попередньої автентифікації",
+    "hi": "प्री-ऑथ कुंजी से साइन इन करें",
+    "ms": "Log masuk dengan kunci pra-pengesahan",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Register immediately using a Tailscale or Headscale auth key.": {
+    "en": "Register immediately using a Tailscale or Headscale auth key.",
+    "zh-Hans": "使用 Tailscale 或 Headscale 授权密钥立即注册节点。",
+    "zh-Hant": "使用 Tailscale 或 Headscale 授權金鑰立即註冊節點。",
+    "ja": "Tailscale または Headscale の認証キーを使ってすぐに登録します。",
+    "fr": "Enregistrez immédiatement l’appareil à l’aide d’une clé d’authentification Tailscale ou Headscale.",
+    "de": "Sofort mit einem Tailscale- oder Headscale-Auth-Schlüssel registrieren.",
+    "ar": "سجّل فورًا باستخدام مفتاح مصادقة Tailscale أو Headscale.",
+    "ko": "Tailscale 또는 Headscale 인증 키로 즉시 등록합니다.",
+    "pt": "Registre-se imediatamente usando uma chave de autenticação do Tailscale ou Headscale.",
+    "es": "Regístrate de inmediato con una clave de autenticación de Tailscale o Headscale.",
+    "bo": "Tailscale ཡང་ན་ Headscale གི་དཔང་ཡིག་ལྡེ་མིག་སྤྱད་དེ་འཕྲལ་དུ་ཐོ་འགོད་བྱེད།",
+    "it": "Registrati subito utilizzando una chiave di autenticazione Tailscale o Headscale.",
+    "ru": "Мгновенная регистрация с помощью ключа авторизации Tailscale или Headscale.",
+    "id": "Daftar langsung menggunakan kunci autentikasi Tailscale atau Headscale.",
+    "tr": "Tailscale veya Headscale kimlik doğrulama anahtarıyla hemen kaydolun.",
+    "vi": "Đăng ký ngay bằng khóa xác thực Tailscale hoặc Headscale.",
+    "th": "ลงทะเบียนทันทีด้วยคีย์ยืนยันตัวตนของ Tailscale หรือ Headscale",
+    "nl": "Registreer direct met een Tailscale- of Headscale-authenticatiesleutel.",
+    "pl": "Zarejestruj się od razu za pomocą klucza uwierzytelniania Tailscale lub Headscale.",
+    "uk": "Миттєва реєстрація за допомогою ключа автентифікації Tailscale або Headscale.",
+    "hi": "Tailscale या Headscale ऑथ कुंजी का उपयोग करके तुरंत पंजीकरण करें।",
+    "ms": "Daftar serta-merta menggunakan kunci pengesahan Tailscale atau Headscale.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Paste a one-time Tailscale or Headscale pre-auth key.": {
+    "en": "Paste a one-time Tailscale or Headscale pre-auth key.",
+    "zh-Hans": "粘贴一次性 Tailscale 或 Headscale 预授权密钥。",
+    "zh-Hant": "貼上一次性 Tailscale 或 Headscale 預授權金鑰。",
+    "ja": "使い捨ての Tailscale または Headscale 事前認証キーを貼り付けてください。",
+    "fr": "Collez une clé de pré-authentification Tailscale ou Headscale à usage unique.",
+    "de": "Fügen Sie einen einmaligen Tailscale- oder Headscale-Pre-Auth-Schlüssel ein.",
+    "ar": "الصق مفتاح تفويض مسبق لمرة واحدة من Tailscale أو Headscale.",
+    "ko": "일회용 Tailscale 또는 Headscale 사전 인증 키를 붙여넣으세요.",
+    "pt": "Cole uma chave de pré-autenticação de uso único do Tailscale ou Headscale.",
+    "es": "Pega una clave de preautenticación de un solo uso de Tailscale o Headscale.",
+    "bo": "ཐེངས་གཅིག་སྤྱོད་པའི་ Tailscale ཡང་ན་ Headscale སྔོན་འགྲོའི་དཔང་ཡིག་ལྡེ་མིག་སྦྱར།",
+    "it": "Incolla una chiave di pre-autenticazione monouso di Tailscale o Headscale.",
+    "ru": "Вставьте одноразовый ключ предварительной авторизации Tailscale или Headscale.",
+    "id": "Tempel kunci pra-autentikasi sekali pakai Tailscale atau Headscale.",
+    "tr": "Tek kullanımlık bir Tailscale veya Headscale ön kimlik doğrulama anahtarı yapıştırın.",
+    "vi": "Dán khóa xác thực trước dùng một lần của Tailscale hoặc Headscale.",
+    "th": "วางคีย์ยืนยันตัวตนล่วงหน้าแบบใช้ครั้งเดียวของ Tailscale หรือ Headscale",
+    "nl": "Plak een eenmalige Tailscale- of Headscale-pre-auth-sleutel.",
+    "pl": "Wklej jednorazowy klucz wstępnego uwierzytelniania Tailscale lub Headscale.",
+    "uk": "Вставте одноразовий ключ попередньої автентифікації Tailscale або Headscale.",
+    "hi": "एक बार उपयोग होने वाली Tailscale या Headscale प्री-ऑथ कुंजी पेस्ट करें।",
+    "ms": "Tampal kunci pra-pengesahan sekali guna Tailscale atau Headscale.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "tskey-auth-… or Headscale key": {
+    "en": "tskey-auth-… or Headscale key",
+    "zh-Hans": "tskey-auth-… 或 Headscale 密钥",
+    "zh-Hant": "tskey-auth-… 或 Headscale 金鑰",
+    "ja": "tskey-auth-… または Headscale キー",
+    "fr": "tskey-auth-… ou clé Headscale",
+    "de": "tskey-auth-… oder Headscale-Schlüssel",
+    "ar": "tskey-auth-… أو مفتاح Headscale",
+    "ko": "tskey-auth-… 또는 Headscale 키",
+    "pt": "tskey-auth-… ou chave Headscale",
+    "es": "tskey-auth-… o clave de Headscale",
+    "bo": "tskey-auth-… ཡང་ན་ Headscale ལྡེ་མིག",
+    "it": "tskey-auth-… o chiave Headscale",
+    "ru": "tskey-auth-… или ключ Headscale",
+    "id": "tskey-auth-… atau kunci Headscale",
+    "tr": "tskey-auth-… veya Headscale anahtarı",
+    "vi": "tskey-auth-… hoặc khóa Headscale",
+    "th": "tskey-auth-… หรือคีย์ Headscale",
+    "nl": "tskey-auth-… of Headscale-sleutel",
+    "pl": "tskey-auth-… lub klucz Headscale",
+    "uk": "tskey-auth-… або ключ Headscale",
+    "hi": "tskey-auth-… या Headscale कुंजी",
+    "ms": "tskey-auth-… atau kunci Headscale",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Enter an auth key.": {
+    "en": "Enter an auth key.",
+    "zh-Hans": "请输入授权密钥。",
+    "zh-Hant": "請輸入授權金鑰。",
+    "ja": "認証キーを入力してください。",
+    "fr": "Saisissez une clé d’authentification.",
+    "de": "Geben Sie einen Auth-Schlüssel ein.",
+    "ar": "أدخل مفتاح المصادقة.",
+    "ko": "인증 키를 입력하세요.",
+    "pt": "Informe uma chave de autenticação.",
+    "es": "Introduce una clave de autenticación.",
+    "bo": "དཔང་ཡིག་ལྡེ་མིག་ཅིག་འཇུག",
+    "it": "Inserisci una chiave di autenticazione.",
+    "ru": "Введите ключ авторизации.",
+    "id": "Masukkan kunci autentikasi.",
+    "tr": "Bir kimlik doğrulama anahtarı girin.",
+    "vi": "Nhập khóa xác thực.",
+    "th": "กรอกคีย์ยืนยันตัวตน",
+    "nl": "Voer een authenticatiesleutel in.",
+    "pl": "Wpisz klucz uwierzytelniania.",
+    "uk": "Введіть ключ автентифікації.",
+    "hi": "ऑथ कुंजी दर्ज करें।",
+    "ms": "Masukkan kunci pengesahan.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Sign in": {
+    "en": "Sign in",
+    "zh-Hans": "登录",
+    "zh-Hant": "登入",
+    "ja": "サインイン",
+    "fr": "Se connecter",
+    "de": "Anmelden",
+    "ar": "تسجيل الدخول",
+    "ko": "로그인",
+    "pt": "Entrar",
+    "es": "Iniciar sesión",
+    "bo": "ནང་འཇུག",
+    "it": "Accedi",
+    "ru": "Войти",
+    "id": "Masuk",
+    "tr": "Oturum aç",
+    "vi": "Đăng nhập",
+    "th": "ลงชื่อเข้าใช้",
+    "nl": "Aanmelden",
+    "pl": "Zaloguj się",
+    "uk": "Увійти",
+    "hi": "साइन इन करें",
+    "ms": "Log masuk",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Refresh status": {
+    "en": "Refresh status",
+    "zh-Hans": "刷新状态",
+    "zh-Hant": "重新整理狀態",
+    "ja": "ステータスを更新",
+    "fr": "Actualiser l’état",
+    "de": "Status aktualisieren",
+    "ar": "تحديث الحالة",
+    "ko": "상태 새로고침",
+    "pt": "Atualizar status",
+    "es": "Actualizar estado",
+    "bo": "གནས་བབ་གསར་སྒྱུར།",
+    "it": "Aggiorna stato",
+    "ru": "Обновить состояние",
+    "id": "Muat ulang status",
+    "tr": "Durumu yenile",
+    "vi": "Làm mới trạng thái",
+    "th": "รีเฟรชสถานะ",
+    "nl": "Status vernieuwen",
+    "pl": "Odśwież stan",
+    "uk": "Оновити стан",
+    "hi": "स्थिति रीफ़्रेश करें",
+    "ms": "Segar semula status",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Sign out": {
+    "en": "Sign out",
+    "zh-Hans": "退出登录",
+    "zh-Hant": "登出",
+    "ja": "サインアウト",
+    "fr": "Se déconnecter",
+    "de": "Abmelden",
+    "ar": "تسجيل الخروج",
+    "ko": "로그아웃",
+    "pt": "Sair",
+    "es": "Cerrar sesión",
+    "bo": "ཕྱིར་འཐོན།",
+    "it": "Esci",
+    "ru": "Выйти",
+    "id": "Keluar",
+    "tr": "Oturumu kapat",
+    "vi": "Đăng xuất",
+    "th": "ลงชื่อออก",
+    "nl": "Afmelden",
+    "pl": "Wyloguj się",
+    "uk": "Вийти",
+    "hi": "साइन आउट करें",
+    "ms": "Log keluar",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Sign out & reset node": {
+    "en": "Sign out & reset node",
+    "zh-Hans": "退出登录并重置节点",
+    "zh-Hant": "登出並重設節點",
+    "ja": "サインアウトしてノードをリセット",
+    "fr": "Se déconnecter et réinitialiser le nœud",
+    "de": "Abmelden und Knoten zurücksetzen",
+    "ar": "تسجيل الخروج وإعادة تعيين العقدة",
+    "ko": "로그아웃 및 노드 재설정",
+    "pt": "Sair e redefinir nó",
+    "es": "Cerrar sesión y restablecer nodo",
+    "bo": "ཕྱིར་འཐོན་དང་མདུད་ཚིགས་བསྐྱར་སྒྲིག",
+    "it": "Esci e reimposta il nodo",
+    "ru": "Выйти и сбросить узел",
+    "id": "Keluar & atur ulang simpul",
+    "tr": "Oturumu kapat ve düğümü sıfırla",
+    "vi": "Đăng xuất và đặt lại nút",
+    "th": "ลงชื่อออกและรีเซ็ตโหนด",
+    "nl": "Afmelden en knooppunt resetten",
+    "pl": "Wyloguj się i zresetuj węzeł",
+    "uk": "Вийти та скинути вузол",
+    "hi": "साइन आउट करें और नोड रीसेट करें",
+    "ms": "Log keluar & tetapkan semula nod",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Sign out of Tailscale?": {
+    "en": "Sign out of Tailscale?",
+    "zh-Hans": "退出 Tailscale 登录？",
+    "zh-Hant": "登出 Tailscale？",
+    "ja": "Tailscale からサインアウトしますか？",
+    "fr": "Se déconnecter de Tailscale ?",
+    "de": "Von Tailscale abmelden?",
+    "ar": "تسجيل الخروج من Tailscale؟",
+    "ko": "Tailscale에서 로그아웃할까요?",
+    "pt": "Sair do Tailscale?",
+    "es": "¿Cerrar sesión de Tailscale?",
+    "bo": "Tailscale ནས་ཕྱིར་འཐོན་ནམ།",
+    "it": "Uscire da Tailscale?",
+    "ru": "Выйти из Tailscale?",
+    "id": "Keluar dari Tailscale?",
+    "tr": "Tailscale oturumu kapatılsın mı?",
+    "vi": "Đăng xuất khỏi Tailscale?",
+    "th": "ลงชื่อออกจาก Tailscale หรือไม่?",
+    "nl": "Afmelden bij Tailscale?",
+    "pl": "Wylogować się z Tailscale?",
+    "uk": "Вийти з Tailscale?",
+    "hi": "Tailscale से साइन आउट करें?",
+    "ms": "Log keluar daripada Tailscale?",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Removes this app's saved Tailscale node identity from this device.": {
+    "en": "Removes this app's saved Tailscale node identity from this device.",
+    "zh-Hans": "将从此设备移除本应用保存的 Tailscale 节点身份。",
+    "zh-Hant": "將從此裝置移除本應用程式儲存的 Tailscale 節點身分。",
+    "ja": "このアプリに保存された Tailscale ノードの認証情報をこのデバイスから削除します。",
+    "fr": "Supprime l’identité du nœud Tailscale enregistrée par cette application sur cet appareil.",
+    "de": "Entfernt die gespeicherte Tailscale-Knotenidentität dieser App von diesem Gerät.",
+    "ar": "يزيل هوية عقدة Tailscale المحفوظة لهذا التطبيق من هذا الجهاز.",
+    "ko": "이 기기에서 앱에 저장된 Tailscale 노드 ID를 제거합니다.",
+    "pt": "Remove a identidade do nó Tailscale salva por este aplicativo neste dispositivo.",
+    "es": "Elimina la identidad del nodo Tailscale guardada por esta aplicación en este dispositivo.",
+    "bo": "ཡོ་བྱད་འདི་ནས་མཉེན་ཆས་འདིས་ཉར་བའི་ Tailscale མདུད་ཚིགས་ངོ་བོ་སུབ་ཀྱི་རེད།",
+    "it": "Rimuove l’identità del nodo Tailscale salvata da questa app su questo dispositivo.",
+    "ru": "Удаляет сохранённые учётные данные узла Tailscale этого приложения с устройства.",
+    "id": "Menghapus identitas simpul Tailscale yang tersimpan oleh aplikasi ini dari perangkat ini.",
+    "tr": "Bu uygulamanın bu cihazda kayıtlı Tailscale düğüm kimliğini kaldırır.",
+    "vi": "Xóa danh tính nút Tailscale đã lưu của ứng dụng này khỏi thiết bị.",
+    "th": "ลบข้อมูลประจำตัวโหนด Tailscale ที่แอปนี้บันทึกไว้ออกจากอุปกรณ์นี้",
+    "nl": "Verwijdert de opgeslagen Tailscale-knooppuntidentiteit van deze app op dit apparaat.",
+    "pl": "Usuwa zapisaną tożsamość węzła Tailscale tej aplikacji z tego urządzenia.",
+    "uk": "Видаляє збережену ідентичність вузла Tailscale цієї програми з цього пристрою.",
+    "hi": "इस डिवाइस से इस ऐप की सहेजी गई Tailscale नोड पहचान हटा देता है।",
+    "ms": "Membuang identiti nod Tailscale yang disimpan oleh aplikasi ini daripada peranti ini.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Tailnet devices": {
+    "en": "Tailnet devices",
+    "zh-Hans": "Tailnet 设备",
+    "zh-Hant": "Tailnet 裝置",
+    "ja": "Tailnet デバイス",
+    "fr": "Appareils Tailnet",
+    "de": "Tailnet-Geräte",
+    "ar": "أجهزة Tailnet",
+    "ko": "Tailnet 기기",
+    "pt": "Dispositivos Tailnet",
+    "es": "Dispositivos de Tailnet",
+    "bo": "Tailnet ཡོ་བྱད།",
+    "it": "Dispositivi Tailnet",
+    "ru": "Устройства Tailnet",
+    "id": "Perangkat Tailnet",
+    "tr": "Tailnet cihazları",
+    "vi": "Thiết bị Tailnet",
+    "th": "อุปกรณ์ใน Tailnet",
+    "nl": "Tailnet-apparaten",
+    "pl": "Urządzenia Tailnet",
+    "uk": "Пристрої Tailnet",
+    "hi": "Tailnet डिवाइस",
+    "ms": "Peranti Tailnet",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Tailnet devices (%1)": {
+    "en": "Tailnet devices (%1)",
+    "zh-Hans": "Tailnet 设备（%1）",
+    "zh-Hant": "Tailnet 裝置（%1）",
+    "ja": "Tailnet デバイス（%1）",
+    "fr": "Appareils Tailnet (%1)",
+    "de": "Tailnet-Geräte (%1)",
+    "ar": "أجهزة Tailnet (%1)",
+    "ko": "Tailnet 기기 (%1)",
+    "pt": "Dispositivos Tailnet (%1)",
+    "es": "Dispositivos de Tailnet (%1)",
+    "bo": "Tailnet ཡོ་བྱད (%1)",
+    "it": "Dispositivi Tailnet (%1)",
+    "ru": "Устройства Tailnet (%1)",
+    "id": "Perangkat Tailnet (%1)",
+    "tr": "Tailnet cihazları (%1)",
+    "vi": "Thiết bị Tailnet (%1)",
+    "th": "อุปกรณ์ใน Tailnet (%1)",
+    "nl": "Tailnet-apparaten (%1)",
+    "pl": "Urządzenia Tailnet (%1)",
+    "uk": "Пристрої Tailnet (%1)",
+    "hi": "Tailnet डिवाइस (%1)",
+    "ms": "Peranti Tailnet (%1)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "No other devices found on your tailnet yet.": {
+    "en": "No other devices found on your tailnet yet.",
+    "zh-Hans": "当前 tailnet 中暂未发现其他设备。",
+    "zh-Hant": "目前 tailnet 中尚未發現其他裝置。",
+    "ja": "tailnet 上に他のデバイスはまだ見つかりません。",
+    "fr": "Aucun autre appareil n’a encore été détecté sur votre tailnet.",
+    "de": "Noch keine weiteren Geräte in Ihrem Tailnet gefunden.",
+    "ar": "لم يتم العثور على أجهزة أخرى في شبكة tailnet بعد.",
+    "ko": "tailnet에서 아직 다른 기기를 찾지 못했습니다.",
+    "pt": "Nenhum outro dispositivo encontrado na sua tailnet ainda.",
+    "es": "Todavía no se encontraron otros dispositivos en tu tailnet.",
+    "bo": "ཁྱེད་ཀྱི་ tailnet ནང་ད་དུང་ཡོ་བྱད་གཞན་མ་རྙེད།",
+    "it": "Nessun altro dispositivo trovato nella tua tailnet finora.",
+    "ru": "Другие устройства в вашей сети tailnet пока не найдены.",
+    "id": "Belum ada perangkat lain yang ditemukan di tailnet Anda.",
+    "tr": "Tailnet ağınızda henüz başka cihaz bulunamadı.",
+    "vi": "Chưa tìm thấy thiết bị nào khác trong tailnet của bạn.",
+    "th": "ยังไม่พบอุปกรณ์อื่นใน tailnet ของคุณ",
+    "nl": "Nog geen andere apparaten gevonden in je tailnet.",
+    "pl": "Nie znaleziono jeszcze innych urządzeń w sieci tailnet.",
+    "uk": "Інших пристроїв у вашій мережі tailnet поки не знайдено.",
+    "hi": "आपके tailnet पर अभी तक कोई अन्य डिवाइस नहीं मिला।",
+    "ms": "Tiada peranti lain ditemui pada tailnet anda lagi.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Online · Direct": {
+    "en": "Online · Direct",
+    "zh-Hans": "在线 · 直连",
+    "zh-Hant": "線上 · 直連",
+    "ja": "オンライン · 直接接続",
+    "fr": "En ligne · Direct",
+    "de": "Online · Direkt",
+    "ar": "متصل · مباشر",
+    "ko": "온라인 · 직접 연결",
+    "pt": "Online · Direto",
+    "es": "En línea · Directo",
+    "bo": "དྲ་ཐོག · ཐད་འབྲེལ།",
+    "it": "Online · Diretto",
+    "ru": "В сети · Напрямую",
+    "id": "Online · Langsung",
+    "tr": "Çevrimiçi · Doğrudan",
+    "vi": "Trực tuyến · Trực tiếp",
+    "th": "ออนไลน์ · เชื่อมต่อตรง",
+    "nl": "Online · Direct",
+    "pl": "Online · Bezpośrednio",
+    "uk": "У мережі · Напряму",
+    "hi": "ऑनलाइन · प्रत्यक्ष",
+    "ms": "Dalam talian · Terus",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Online · DERP (%1)": {
+    "en": "Online · DERP (%1)",
+    "zh-Hans": "在线 · DERP 中继（%1）",
+    "zh-Hant": "線上 · DERP 中繼（%1）",
+    "ja": "オンライン · DERP（%1）",
+    "fr": "En ligne · DERP (%1)",
+    "de": "Online · DERP (%1)",
+    "ar": "متصل · DERP (%1)",
+    "ko": "온라인 · DERP (%1)",
+    "pt": "Online · DERP (%1)",
+    "es": "En línea · DERP (%1)",
+    "bo": "དྲ་ཐོག · DERP (%1)",
+    "it": "Online · DERP (%1)",
+    "ru": "В сети · DERP (%1)",
+    "id": "Online · DERP (%1)",
+    "tr": "Çevrimiçi · DERP (%1)",
+    "vi": "Trực tuyến · DERP (%1)",
+    "th": "ออนไลน์ · DERP (%1)",
+    "nl": "Online · DERP (%1)",
+    "pl": "Online · DERP (%1)",
+    "uk": "У мережі · DERP (%1)",
+    "hi": "ऑनलाइन · DERP (%1)",
+    "ms": "Dalam talian · DERP (%1)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Add to DeskPort Devices": {
+    "en": "Add to DeskPort Devices",
+    "zh-Hans": "添加到 DeskPort 设备",
+    "zh-Hant": "加入 DeskPort 裝置",
+    "ja": "DeskPort デバイスに追加",
+    "fr": "Ajouter aux appareils DeskPort",
+    "de": "Zu DeskPort-Geräten hinzufügen",
+    "ar": "إضافة إلى أجهزة DeskPort",
+    "ko": "DeskPort 기기에 추가",
+    "pt": "Adicionar aos dispositivos DeskPort",
+    "es": "Añadir a dispositivos de DeskPort",
+    "bo": "DeskPort ཡོ་བྱད་ནང་སྣོན།",
+    "it": "Aggiungi ai dispositivi DeskPort",
+    "ru": "Добавить в устройства DeskPort",
+    "id": "Tambahkan ke Perangkat DeskPort",
+    "tr": "DeskPort Cihazlarına ekle",
+    "vi": "Thêm vào Thiết bị DeskPort",
+    "th": "เพิ่มไปยังอุปกรณ์ DeskPort",
+    "nl": "Toevoegen aan DeskPort-apparaten",
+    "pl": "Dodaj do urządzeń DeskPort",
+    "uk": "Додати до пристроїв DeskPort",
+    "hi": "DeskPort डिवाइस में जोड़ें",
+    "ms": "Tambah ke Peranti DeskPort",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Test connection (Ping)": {
+    "en": "Test connection (Ping)",
+    "zh-Hans": "测试连接（Ping）",
+    "zh-Hant": "測試連線（Ping）",
+    "ja": "接続をテスト（Ping）",
+    "fr": "Tester la connexion (Ping)",
+    "de": "Verbindung testen (Ping)",
+    "ar": "اختبار الاتصال (Ping)",
+    "ko": "연결 테스트 (Ping)",
+    "pt": "Testar conexão (Ping)",
+    "es": "Probar conexión (Ping)",
+    "bo": "འབྲེལ་མཐུད་ཚོད་ལྟ (Ping)",
+    "it": "Testa connessione (Ping)",
+    "ru": "Проверить соединение (Ping)",
+    "id": "Uji koneksi (Ping)",
+    "tr": "Bağlantıyı test et (Ping)",
+    "vi": "Kiểm tra kết nối (Ping)",
+    "th": "ทดสอบการเชื่อมต่อ (Ping)",
+    "nl": "Verbinding testen (Ping)",
+    "pl": "Testuj połączenie (Ping)",
+    "uk": "Перевірити з’єднання (Ping)",
+    "hi": "कनेक्शन जांचें (Ping)",
+    "ms": "Uji sambungan (Ping)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Ping": {
+    "en": "Ping",
+    "zh-Hans": "测速",
+    "zh-Hant": "測試",
+    "ja": "Ping",
+    "fr": "Ping",
+    "de": "Ping",
+    "ar": "Ping",
+    "ko": "Ping",
+    "pt": "Ping",
+    "es": "Ping",
+    "bo": "Ping",
+    "it": "Ping",
+    "ru": "Пинг",
+    "id": "Ping",
+    "tr": "Ping",
+    "vi": "Ping",
+    "th": "Ping",
+    "nl": "Ping",
+    "pl": "Ping",
+    "uk": "Пінг",
+    "hi": "Ping",
+    "ms": "Ping",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Testing connection…": {
+    "en": "Testing connection…",
+    "zh-Hans": "正在测试连接…",
+    "zh-Hant": "正在測試連線…",
+    "ja": "接続をテストしています…",
+    "fr": "Test de la connexion…",
+    "de": "Verbindung wird getestet…",
+    "ar": "جارٍ اختبار الاتصال…",
+    "ko": "연결 테스트 중…",
+    "pt": "Testando conexão…",
+    "es": "Probando conexión…",
+    "bo": "འབྲེལ་མཐུད་ཚོད་ལྟ་བྱེད་བཞིན་པ…",
+    "it": "Verifica della connessione…",
+    "ru": "Проверка соединения…",
+    "id": "Menguji koneksi…",
+    "tr": "Bağlantı test ediliyor…",
+    "vi": "Đang kiểm tra kết nối…",
+    "th": "กำลังทดสอบการเชื่อมต่อ…",
+    "nl": "Verbinding testen…",
+    "pl": "Testowanie połączenia…",
+    "uk": "Перевірка з’єднання…",
+    "hi": "कनेक्शन जांचा जा रहा है…",
+    "ms": "Menguji sambungan…",
+    "_platforms": {
+      "desktop": [
+        "TailscaleDialog"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Direct P2P": {
+    "en": "Direct P2P",
+    "zh-Hans": "P2P 直连",
+    "zh-Hant": "P2P 直連",
+    "ja": "直接 P2P",
+    "fr": "P2P direct",
+    "de": "Direkt-P2P",
+    "ar": "اتصال P2P مباشر",
+    "ko": "직접 P2P",
+    "pt": "P2P direto",
+    "es": "P2P directo",
+    "bo": "ཐད་འབྲེལ་ P2P",
+    "it": "P2P diretto",
+    "ru": "Прямое P2P",
+    "id": "P2P langsung",
+    "tr": "Doğrudan P2P",
+    "vi": "P2P trực tiếp",
+    "th": "P2P โดยตรง",
+    "nl": "Direct P2P",
+    "pl": "Bezpośrednie P2P",
+    "uk": "Пряме P2P",
+    "hi": "प्रत्यक्ष P2P",
+    "ms": "P2P terus",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Direct P2P (%1)": {
+    "en": "Direct P2P (%1)",
+    "zh-Hans": "P2P 直连（%1）",
+    "zh-Hant": "P2P 直連（%1）",
+    "ja": "直接 P2P（%1）",
+    "fr": "P2P direct (%1)",
+    "de": "Direkt-P2P (%1)",
+    "ar": "اتصال P2P مباشر (%1)",
+    "ko": "직접 P2P (%1)",
+    "pt": "P2P direto (%1)",
+    "es": "P2P directo (%1)",
+    "bo": "ཐད་འབྲེལ་ P2P (%1)",
+    "it": "P2P diretto (%1)",
+    "ru": "Прямое P2P (%1)",
+    "id": "P2P langsung (%1)",
+    "tr": "Doğrudan P2P (%1)",
+    "vi": "P2P trực tiếp (%1)",
+    "th": "P2P โดยตรง (%1)",
+    "nl": "Direct P2P (%1)",
+    "pl": "Bezpośrednie P2P (%1)",
+    "uk": "Пряме P2P (%1)",
+    "hi": "प्रत्यक्ष P2P (%1)",
+    "ms": "P2P terus (%1)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "DERP relay": {
+    "en": "DERP relay",
+    "zh-Hans": "DERP 中继",
+    "zh-Hant": "DERP 中繼",
+    "ja": "DERP リレー",
+    "fr": "Relais DERP",
+    "de": "DERP-Relay",
+    "ar": "مرحل DERP",
+    "ko": "DERP 릴레이",
+    "pt": "Retransmissão DERP",
+    "es": "Retransmisión DERP",
+    "bo": "DERP བརྒྱུད་གཏོང་།",
+    "it": "Relay DERP",
+    "ru": "Ретранслятор DERP",
+    "id": "Relai DERP",
+    "tr": "DERP aktarması",
+    "vi": "Chuyển tiếp DERP",
+    "th": "รีเลย์ DERP",
+    "nl": "DERP-relay",
+    "pl": "Przekaźnik DERP",
+    "uk": "Ретранслятор DERP",
+    "hi": "DERP रिले",
+    "ms": "Geganti DERP",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "DERP relay (%1)": {
+    "en": "DERP relay (%1)",
+    "zh-Hans": "DERP 中继（%1）",
+    "zh-Hant": "DERP 中繼（%1）",
+    "ja": "DERP リレー（%1）",
+    "fr": "Relais DERP (%1)",
+    "de": "DERP-Relay (%1)",
+    "ar": "مرحل DERP (%1)",
+    "ko": "DERP 릴레이 (%1)",
+    "pt": "Retransmissão DERP (%1)",
+    "es": "Retransmisión DERP (%1)",
+    "bo": "DERP བརྒྱུད་གཏོང་ (%1)",
+    "it": "Relay DERP (%1)",
+    "ru": "Ретранслятор DERP (%1)",
+    "id": "Relai DERP (%1)",
+    "tr": "DERP aktarması (%1)",
+    "vi": "Chuyển tiếp DERP (%1)",
+    "th": "รีเลย์ DERP (%1)",
+    "nl": "DERP-relay (%1)",
+    "pl": "Przekaźnik DERP (%1)",
+    "uk": "Ретранслятор DERP (%1)",
+    "hi": "DERP रिले (%1)",
+    "ms": "Geganti DERP (%1)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Ping failed.": {
+    "en": "Ping failed.",
+    "zh-Hans": "Ping 测试失败。",
+    "zh-Hant": "Ping 測試失敗。",
+    "ja": "Ping に失敗しました。",
+    "fr": "Échec du ping.",
+    "de": "Ping fehlgeschlagen.",
+    "ar": "فشل اختبار Ping.",
+    "ko": "Ping에 실패했습니다.",
+    "pt": "Falha no ping.",
+    "es": "Error en el ping.",
+    "bo": "Ping ཚོད་ལྟ་ཕམ་སོང་།",
+    "it": "Ping non riuscito.",
+    "ru": "Ошибка пинга.",
+    "id": "Ping gagal.",
+    "tr": "Ping başarısız oldu.",
+    "vi": "Ping thất bại.",
+    "th": "การทดสอบ Ping ล้มเหลว",
+    "nl": "Ping mislukt.",
+    "pl": "Ping nie powiódł się.",
+    "uk": "Помилка пінгу.",
+    "hi": "Ping विफल रहा।",
+    "ms": "Ping gagal.",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "RTT: %1 ms": {
+    "en": "RTT: %1 ms",
+    "zh-Hans": "往返延迟：%1 ms",
+    "zh-Hant": "往返延遲：%1 ms",
+    "ja": "RTT: %1 ms",
+    "fr": "RTT : %1 ms",
+    "de": "RTT: %1 ms",
+    "ar": "زمن الاستجابة: %1 مللي ثانية",
+    "ko": "RTT: %1 ms",
+    "pt": "RTT: %1 ms",
+    "es": "RTT: %1 ms",
+    "bo": "RTT: %1 ms",
+    "it": "RTT: %1 ms",
+    "ru": "RTT: %1 мс",
+    "id": "RTT: %1 ms",
+    "tr": "RTT: %1 ms",
+    "vi": "RTT: %1 ms",
+    "th": "RTT: %1 ms",
+    "nl": "RTT: %1 ms",
+    "pl": "RTT: %1 ms",
+    "uk": "RTT: %1 мс",
+    "hi": "RTT: %1 ms",
+    "ms": "RTT: %1 ms",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Route": {
+    "en": "Route",
+    "zh-Hans": "连接路由",
+    "zh-Hant": "連線路由",
+    "ja": "ルート",
+    "fr": "Itinéraire",
+    "de": "Route",
+    "ar": "المسار",
+    "ko": "경로",
+    "pt": "Rota",
+    "es": "Ruta",
+    "bo": "ལམ་བུ།",
+    "it": "Percorso",
+    "ru": "Маршрут",
+    "id": "Rute",
+    "tr": "Rota",
+    "vi": "Tuyến đường",
+    "th": "เส้นทาง",
+    "nl": "Route",
+    "pl": "Trasa",
+    "uk": "Маршрут",
+    "hi": "मार्ग",
+    "ms": "Laluan",
+    "_platforms": {
+      "desktop": [
+        "DevicePanel"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Direct": {
+    "en": "Direct",
+    "zh-Hans": "直连",
+    "zh-Hant": "直連",
+    "ja": "直接接続",
+    "fr": "Direct",
+    "de": "Direkt",
+    "ar": "مباشر",
+    "ko": "직접 연결",
+    "pt": "Direto",
+    "es": "Directo",
+    "bo": "ཐད་འབྲེལ།",
+    "it": "Diretto",
+    "ru": "Напрямую",
+    "id": "Langsung",
+    "tr": "Doğrudan",
+    "vi": "Trực tiếp",
+    "th": "เชื่อมต่อตรง",
+    "nl": "Direct",
+    "pl": "Bezpośrednio",
+    "uk": "Напряму",
+    "hi": "प्रत्यक्ष",
+    "ms": "Terus",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Tailscale": {
+    "en": "Tailscale",
+    "zh-Hans": "Tailscale",
+    "zh-Hant": "Tailscale",
+    "ja": "Tailscale",
+    "fr": "Tailscale",
+    "de": "Tailscale",
+    "ar": "Tailscale",
+    "ko": "Tailscale",
+    "pt": "Tailscale",
+    "es": "Tailscale",
+    "bo": "Tailscale",
+    "it": "Tailscale",
+    "ru": "Tailscale",
+    "id": "Tailscale",
+    "tr": "Tailscale",
+    "vi": "Tailscale",
+    "th": "Tailscale",
+    "nl": "Tailscale",
+    "pl": "Tailscale",
+    "uk": "Tailscale",
+    "hi": "Tailscale",
+    "ms": "Tailscale",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Tailscale Direct": {
+    "en": "Tailscale Direct",
+    "zh-Hans": "Tailscale 直连",
+    "zh-Hant": "Tailscale 直連",
+    "ja": "Tailscale 直接接続",
+    "fr": "Tailscale direct",
+    "de": "Tailscale direkt",
+    "ar": "Tailscale مباشر",
+    "ko": "Tailscale 직접 연결",
+    "pt": "Tailscale direto",
+    "es": "Tailscale directo",
+    "bo": "Tailscale ཐད་འབྲེལ།",
+    "it": "Tailscale diretto",
+    "ru": "Tailscale напрямую",
+    "id": "Tailscale langsung",
+    "tr": "Tailscale doğrudan",
+    "vi": "Tailscale trực tiếp",
+    "th": "Tailscale เชื่อมต่อตรง",
+    "nl": "Tailscale direct",
+    "pl": "Tailscale bezpośrednio",
+    "uk": "Tailscale напряму",
+    "hi": "Tailscale प्रत्यक्ष",
+    "ms": "Tailscale terus",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Tailscale Relay (%1)": {
+    "en": "Tailscale Relay (%1)",
+    "zh-Hans": "Tailscale 中继（%1）",
+    "zh-Hant": "Tailscale 中繼（%1）",
+    "ja": "Tailscale リレー（%1）",
+    "fr": "Relais Tailscale (%1)",
+    "de": "Tailscale-Relay (%1)",
+    "ar": "مرحل Tailscale (%1)",
+    "ko": "Tailscale 릴레이 (%1)",
+    "pt": "Retransmissão Tailscale (%1)",
+    "es": "Retransmisión Tailscale (%1)",
+    "bo": "Tailscale བརྒྱུད་གཏོང་ (%1)",
+    "it": "Relay Tailscale (%1)",
+    "ru": "Ретранслятор Tailscale (%1)",
+    "id": "Relai Tailscale (%1)",
+    "tr": "Tailscale aktarması (%1)",
+    "vi": "Chuyển tiếp Tailscale (%1)",
+    "th": "รีเลย์ Tailscale (%1)",
+    "nl": "Tailscale-relay (%1)",
+    "pl": "Przekaźnik Tailscale (%1)",
+    "uk": "Ретранслятор Tailscale (%1)",
+    "hi": "Tailscale रिले (%1)",
+    "ms": "Geganti Tailscale (%1)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "System Tailscale Direct": {
+    "en": "System Tailscale Direct",
+    "zh-Hans": "系统 Tailscale 直连",
+    "zh-Hant": "系統 Tailscale 直連",
+    "ja": "システム Tailscale 直接接続",
+    "fr": "Tailscale système direct",
+    "de": "System-Tailscale direkt",
+    "ar": "Tailscale النظام مباشر",
+    "ko": "시스템 Tailscale 직접 연결",
+    "pt": "Tailscale do sistema direto",
+    "es": "Tailscale del sistema directo",
+    "bo": "མ་ལག་ Tailscale ཐད་འབྲེལ།",
+    "it": "Tailscale di sistema diretto",
+    "ru": "Системный Tailscale напрямую",
+    "id": "Tailscale sistem langsung",
+    "tr": "Sistem Tailscale doğrudan",
+    "vi": "Tailscale hệ thống trực tiếp",
+    "th": "Tailscale ของระบบเชื่อมต่อตรง",
+    "nl": "Systeem-Tailscale direct",
+    "pl": "Systemowy Tailscale bezpośrednio",
+    "uk": "Системний Tailscale напряму",
+    "hi": "सिस्टम Tailscale प्रत्यक्ष",
+    "ms": "Tailscale sistem terus",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "System Tailscale Relay (%1)": {
+    "en": "System Tailscale Relay (%1)",
+    "zh-Hans": "系统 Tailscale 中继（%1）",
+    "zh-Hant": "系統 Tailscale 中繼（%1）",
+    "ja": "システム Tailscale リレー（%1）",
+    "fr": "Relais Tailscale système (%1)",
+    "de": "System-Tailscale-Relay (%1)",
+    "ar": "مرحل Tailscale النظام (%1)",
+    "ko": "시스템 Tailscale 릴레이 (%1)",
+    "pt": "Retransmissão Tailscale do sistema (%1)",
+    "es": "Retransmisión Tailscale del sistema (%1)",
+    "bo": "མ་ལག་ Tailscale བརྒྱུད་གཏོང་ (%1)",
+    "it": "Relay Tailscale di sistema (%1)",
+    "ru": "Системный ретранслятор Tailscale (%1)",
+    "id": "Relai Tailscale sistem (%1)",
+    "tr": "Sistem Tailscale aktarması (%1)",
+    "vi": "Chuyển tiếp Tailscale hệ thống (%1)",
+    "th": "รีเลย์ Tailscale ของระบบ (%1)",
+    "nl": "Systeem-Tailscale-relay (%1)",
+    "pl": "Systemowy przekaźnik Tailscale (%1)",
+    "uk": "Системний ретранслятор Tailscale (%1)",
+    "hi": "सिस्टम Tailscale रिले (%1)",
+    "ms": "Geganti Tailscale sistem (%1)",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "System Tailscale VPN": {
+    "en": "System Tailscale VPN",
+    "zh-Hans": "系统 Tailscale VPN",
+    "zh-Hant": "系統 Tailscale VPN",
+    "ja": "システム Tailscale VPN",
+    "fr": "VPN Tailscale du système",
+    "de": "System-Tailscale-VPN",
+    "ar": "Tailscale VPN للنظام",
+    "ko": "시스템 Tailscale VPN",
+    "pt": "VPN Tailscale do sistema",
+    "es": "VPN Tailscale del sistema",
+    "bo": "མ་ལག་ Tailscale VPN",
+    "it": "VPN Tailscale di sistema",
+    "ru": "Системный VPN Tailscale",
+    "id": "VPN Tailscale sistem",
+    "tr": "Sistem Tailscale VPN",
+    "vi": "VPN Tailscale hệ thống",
+    "th": "Tailscale VPN ของระบบ",
+    "nl": "Systeem-Tailscale-VPN",
+    "pl": "Systemowy VPN Tailscale",
+    "uk": "Системний VPN Tailscale",
+    "hi": "सिस्टम Tailscale VPN",
+    "ms": "VPN Tailscale sistem",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
+      ],
+      "apple": true,
+      "android": true
+    }
+  },
+  "Tailscale Offline": {
+    "en": "Tailscale Offline",
+    "zh-Hans": "Tailscale 离线",
+    "zh-Hant": "Tailscale 離線",
+    "ja": "Tailscale オフライン",
+    "fr": "Tailscale hors ligne",
+    "de": "Tailscale offline",
+    "ar": "Tailscale غير متصل",
+    "ko": "Tailscale 오프라인",
+    "pt": "Tailscale offline",
+    "es": "Tailscale sin conexión",
+    "bo": "Tailscale དྲ་བྲལ།",
+    "it": "Tailscale offline",
+    "ru": "Tailscale не в сети",
+    "id": "Tailscale offline",
+    "tr": "Tailscale çevrimdışı",
+    "vi": "Tailscale ngoại tuyến",
+    "th": "Tailscale ออฟไลน์",
+    "nl": "Tailscale offline",
+    "pl": "Tailscale offline",
+    "uk": "Tailscale офлайн",
+    "hi": "Tailscale ऑफ़लाइन",
+    "ms": "Tailscale luar talian",
+    "_platforms": {
+      "desktop": [
+        "TailscaleManager"
       ],
       "apple": true,
       "android": true
