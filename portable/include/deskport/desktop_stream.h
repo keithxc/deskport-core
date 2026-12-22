@@ -23,12 +23,13 @@ static inline int dp_desktop_bitrate_automatic(int width, int height, int fps, i
 }
 
 /* Desktop saver uses the same pixel-frame price at an eight-frame cadence,
- * bounded to 500..4000 kbps. It does not divide an automatic estimate by four. */
+ * bounded to 500..8000 kbps so native 2x HiDPI desktops up to 5K retain full
+ * per-frame clarity without triggering blurry encoder drops. */
 static inline int dp_desktop_bitrate_saver(int width, int height) {
     const uint64_t area = (uint64_t)(width > 0 ? width : 1) * (uint64_t)(height > 0 ? height : 1);
     const uint64_t unit = (uint64_t)DP_BITRATE_BASE_WIDTH * DP_BITRATE_BASE_HEIGHT * DP_BITRATE_BASE_FPS;
     const uint64_t weight = (uint64_t)DP_DESKTOP_SAVER_FPS * DP_BITRATE_BASE_KBPS;
-    if (area > UINT64_C(4000) * unit / weight) return 4000;
+    if (area > UINT64_C(8000) * unit / weight) return 8000;
     const uint64_t kbps = area * weight / unit;
     return kbps < 500 ? 500 : (int)kbps;
 }

@@ -43028,5 +43028,36 @@
       "apple": true,
       "android": true
     }
+  },
+  "Native HiDPI, ≤8 fps, audio muted": {
+    "_platforms": {
+      "desktop": [
+        "main"
+      ],
+      "apple": false,
+      "android": false
+    },
+    "en": "Native HiDPI, ≤8 fps, audio muted",
+    "zh-Hans": "原生 HiDPI、≤8 fps、静音省流",
+    "zh-Hant": "原生 HiDPI、≤8 fps、靜音省流",
+    "ja": "ネイティブ HiDPI、≤8 fps、音声ミュート",
+    "fr": "HiDPI natif, ≤8 fps, audio coupé",
+    "de": "Natives HiDPI, ≤8 fps, Ton stumm",
+    "ar": "دقة HiDPI أصلية، ‏≤8 fps، كتم الصوت",
+    "ko": "네이티브 HiDPI, ≤8 fps, 오디오 음소거",
+    "pt": "HiDPI nativo, ≤8 fps, áudio silenciado",
+    "es": "HiDPI nativo, ≤8 fps, audio silenciado",
+    "bo": "རང་བྱུང་ HiDPI། ≤8 fps སྒྲ་མེད།",
+    "it": "HiDPI nativo, ≤8 fps, audio disattivato",
+    "ru": "Нативный HiDPI, ≤8 fps, без звука",
+    "id": "HiDPI asli, ≤8 fps, audio dibisukan",
+    "tr": "Yerel HiDPI, ≤8 fps, ses kapalı",
+    "vi": "HiDPI gốc, ≤8 fps, tắt âm thanh",
+    "th": "HiDPI ดั้งเดิม, ≤8 fps, ปิดเสียง",
+    "nl": "Native HiDPI, ≤8 fps, geluid gedempt",
+    "pl": "Natywne HiDPI, ≤8 fps, dźwięk wyciszony",
+    "uk": "Нативний HiDPI, ≤8 fps, без звуку",
+    "hi": "नेटिव HiDPI, ≤8 fps, ऑडियो बंद",
+    "ms": "HiDPI asli, ≤8 fps, audio dibisukan"
   }
 }

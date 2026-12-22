@@ -69,13 +69,12 @@ static inline DPWorkspace dp_desktop_workspace_for_host(DPWorkspace base) {
     return dp_desktop_workspace_scaled(base, factor);
 }
 
+/* Desktop data saver preserves native HiDPI clarity (including scale 2) and
+ * relies on 8 fps content cadence, idle downclocking, and muted audio to save
+ * bandwidth without blurring static Retina text. */
 static inline DPWorkspace dp_desktop_workspace_for_saver(DPWorkspace base) {
     DPWorkspace invalid = {0, 0, 0};
-    if (!dp_workspace_valid(base)) return invalid;
-    if (base.scale == 1) return base;
-    double factor = fmax(0.5, fmax(640.0 / base.width, 360.0 / base.height));
-    base.scale = 1;
-    return dp_desktop_workspace_scaled(base, factor);
+    return dp_workspace_valid(base) ? base : invalid;
 }
 
 /* Validate the entire table before ranking; strict improvement preserves ties.
