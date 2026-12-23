@@ -7719,6 +7719,12 @@
       "attributes": {},
       "elements": [],
       "translationType": null
+    },
+    "8c785e2d9e6838c1": {
+      "source": "Native HiDPI, ≤8 fps, audio on demand",
+      "attributes": {},
+      "elements": [],
+      "translationType": null
     }
   },
   "catalogs": {
@@ -12470,7 +12476,8 @@
             "ec2197607af72def",
             "40a786fa5ce5b018",
             "37823d2659b98d36",
-            "92cfc7ce8194ee18"
+            "92cfc7ce8194ee18",
+            "8c785e2d9e6838c1"
           ]
         },
         {

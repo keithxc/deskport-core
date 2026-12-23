@@ -43059,5 +43059,36 @@
     "uk": "Нативний HiDPI, ≤8 fps, без звуку",
     "hi": "नेटिव HiDPI, ≤8 fps, ऑडियो बंद",
     "ms": "HiDPI asli, ≤8 fps, audio dibisukan"
+  },
+  "Native HiDPI, ≤8 fps, audio on demand": {
+    "_platforms": {
+      "desktop": [
+        "main"
+      ],
+      "apple": false,
+      "android": false
+    },
+    "en": "Native HiDPI, ≤8 fps, audio on demand",
+    "zh-Hans": "原生 HiDPI、≤8 fps、按需音频",
+    "zh-Hant": "原生 HiDPI、≤8 fps、按需音訊",
+    "ja": "ネイティブ HiDPI、≤8 fps、オンデマンド音声",
+    "fr": "HiDPI natif, ≤8 fps, audio à la demande",
+    "de": "Natives HiDPI, ≤8 fps, Ton bei Bedarf",
+    "ar": "دقة HiDPI أصلية، ‏≤8 fps، صوت عند الطلب",
+    "ko": "네이티브 HiDPI, ≤8 fps, 필요 시 오디오",
+    "pt": "HiDPI nativo, ≤8 fps, áudio sob demanda",
+    "es": "HiDPI nativo, ≤8 fps, audio bajo demanda",
+    "bo": "རང་བྱུང་ HiDPI། ≤8 fps དགོས་མཁོ་ལྟར་སྒྲ།",
+    "it": "HiDPI nativo, ≤8 fps, audio su richiesta",
+    "ru": "Нативный HiDPI, ≤8 fps, звук по запросу",
+    "id": "HiDPI asli, ≤8 fps, audio sesuai kebutuhan",
+    "tr": "Yerel HiDPI, ≤8 fps, isteğe bağlı ses",
+    "vi": "HiDPI gốc, ≤8 fps, âm thanh theo nhu cầu",
+    "th": "HiDPI ดั้งเดิม, ≤8 fps, เสียงตามต้องการ",
+    "nl": "Native HiDPI, ≤8 fps, audio op aanvraag",
+    "pl": "Natywne HiDPI, ≤8 fps, dźwięk na żądanie",
+    "uk": "Нативний HiDPI, ≤8 fps, звук за потребою",
+    "hi": "नेटिव HiDPI, ≤8 fps, आवश्यकतानुसार ऑडियो",
+    "ms": "HiDPI asli, ≤8 fps, audio atas permintaan"
   }
 }
